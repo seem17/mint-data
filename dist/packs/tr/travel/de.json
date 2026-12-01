@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "tr",
+  "native": "de",
+  "name": "Reisen",
+  "level": "A2",
+  "items": [
+    {
+      "id": "tr_travel_havalimani",
+      "term": "havalimanı",
+      "phonetic": "/havaˈlimanɯ/",
+      "meaning": "Flughafen",
+      "example": "Havalimanına saat altıda varıyoruz."
+    },
+    {
+      "id": "tr_travel_pasaport",
+      "term": "pasaport",
+      "phonetic": "/pasaˈpoɾt/",
+      "meaning": "Reisepass",
+      "example": "Pasaportunu unutma!"
+    },
+    {
+      "id": "tr_travel_bilet",
+      "term": "bilet",
+      "phonetic": "/biˈlet/",
+      "meaning": "Fahrkarte, Ticket",
+      "example": "Tren biletini internetten aldım."
+    },
+    {
+      "id": "tr_travel_bavul",
+      "term": "bavul",
+      "phonetic": "/baˈvul/",
+      "meaning": "Koffer",
+      "example": "Bavulum çok ağır."
+    },
+    {
+      "id": "tr_travel_ucus",
+      "term": "uçuş",
+      "phonetic": "/uˈtʃuʃ/",
+      "meaning": "Flug",
+      "example": "Uçuşumuz bir saat rötarlı."
+    },
+    {
+      "id": "tr_travel_istasyon",
+      "term": "istasyon",
+      "phonetic": "/istasˈjon/",
+      "meaning": "Bahnhof",
+      "example": "İstasyon otelin yakınında."
+    },
+    {
+      "id": "tr_travel_harita",
+      "term": "harita",
+      "phonetic": "/haˈɾita/",
+      "meaning": "Karte, Stadtplan",
+      "example": "Bana haritada gösterebilir misiniz?"
+    },
+    {
+      "id": "tr_travel_sokak",
+      "term": "sokak",
+      "phonetic": "/soˈkak/",
+      "meaning": "Straße",
+      "example": "Müze bu sokakta."
+    },
+    {
+      "id": "tr_travel_sol",
+      "term": "sol",
+      "phonetic": "/sol/",
+      "meaning": "links",
+      "example": "Bir sonraki köşeden sola dönün."
+    },
+    {
+      "id": "tr_travel_sag",
+      "term": "sağ",
+      "phonetic": "/saː/",
+      "meaning": "rechts",
+      "example": "Banka sağ tarafta."
+    },
+    {
+      "id": "tr_travel_oda",
+      "term": "oda",
+      "phonetic": "/oˈda/",
+      "meaning": "Zimmer",
+      "example": "Odamız deniz manzaralı."
+    },
+    {
+      "id": "tr_travel_anahtar",
+      "term": "anahtar",
+      "phonetic": "/anahˈtaɾ/",
+      "meaning": "Schlüssel",
+      "example": "Odamın anahtarını kaybettim."
+    },
+    {
+      "id": "tr_travel_kahvalti",
+      "term": "kahvaltı",
+      "phonetic": "/kahvalˈtɯ/",
+      "meaning": "Frühstück",
+      "example": "Kahvaltı saat yediden itibaren veriliyor."
+    },
+    {
+      "id": "tr_travel_nerede",
+      "term": "…nerede?",
+      "phonetic": "/ˈneɾede/",
+      "meaning": "Wo ist…?",
+      "example": "En yakın otobüs durağı nerede?"
+    },
+    {
+      "id": "tr_travel_ne_kadar",
+      "term": "Ne kadar?",
+      "phonetic": "/ne kaˈdaɾ/",
+      "meaning": "Was kostet das?",
+      "example": "Bu bilet ne kadar?"
+    }
+  ]
+}

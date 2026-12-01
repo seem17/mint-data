@@ -6,109 +6,109 @@
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "ko_top300_annyeonghaseyo",
+      "term": "안녕하세요",
+      "phonetic": "/an.ɲʌŋ.ɦa.se.jo/",
       "meaning": "hello, hi",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "안녕하세요! 오늘 어떻게 지내세요?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "ko_top300_gamsahamnida",
+      "term": "감사합니다",
+      "phonetic": "/kam.sa.ɦam.ni.da/",
       "meaning": "thank you, thanks",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "도와주셔서 감사합니다."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "ko_top300_joeun_achim",
+      "term": "좋은 아침이에요",
+      "phonetic": "/tɕo.ɯn a.tɕʰi.mi.e.jo/",
       "meaning": "good morning",
-      "example": "Buenos días a todos."
+      "example": "좋은 아침이에요! 잘 잤어요?"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "please",
-      "example": "Un café solo, por favor."
+      "id": "ko_top300_juseyo",
+      "term": "주세요",
+      "phonetic": "/tɕu.se.jo/",
+      "meaning": "please (give me)",
+      "example": "커피 한 잔 주세요."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "ko_top300_annyeonghi_gaseyo",
+      "term": "안녕히 가세요",
+      "phonetic": "/an.ɲʌŋ.ɦi ka.se.jo/",
       "meaning": "goodbye, bye",
-      "example": "Adiós, nos vemos mañana."
+      "example": "안녕히 가세요, 내일 봐요!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "ko_top300_ne",
+      "term": "네",
+      "phonetic": "/ne/",
       "meaning": "yes",
-      "example": "Sí, estoy de acuerdo."
+      "example": "네, 동의합니다."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "ko_top300_aniyo",
+      "term": "아니요",
+      "phonetic": "/a.ni.jo/",
       "meaning": "no",
-      "example": "No, no tengo tiempo ahora."
+      "example": "아니요, 지금은 시간이 없어요."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "ko_top300_chingu",
+      "term": "친구",
+      "phonetic": "/tɕʰin.ɡu/",
       "meaning": "friend",
-      "example": "Él es mi mejor amigo."
+      "example": "그는 제 가장 친한 친구예요."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "time, weather",
-      "example": "El tiempo pasa muy rápido."
+      "id": "ko_top300_sigan",
+      "term": "시간",
+      "phonetic": "/ɕi.ɡan/",
+      "meaning": "time",
+      "example": "시간이 정말 빨리 지나가요."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "ko_top300_salm",
+      "term": "삶",
+      "phonetic": "/sam/",
       "meaning": "life",
-      "example": "La vida es una aventura."
+      "example": "삶은 모험이에요."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "ko_top300_jip",
+      "term": "집",
+      "phonetic": "/tɕip̚/",
       "meaning": "house, home",
-      "example": "Mi casa tiene un jardín."
+      "example": "우리 집에는 작은 정원이 있어요."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "ko_top300_mul",
+      "term": "물",
+      "phonetic": "/mul/",
       "meaning": "water",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "차가운 물을 한 잔 마셔요."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "food, meal",
-      "example": "La comida española es deliciosa."
+      "id": "ko_top300_eumsik",
+      "term": "음식",
+      "phonetic": "/ɯm.ɕik̚/",
+      "meaning": "food",
+      "example": "여기 음식은 정말 맛있어요."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "ko_top300_il",
+      "term": "일",
+      "phonetic": "/il/",
       "meaning": "work, job",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "오늘은 일이 많아요."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "night, evening",
-      "example": "Buenas noches, que descanses."
+      "id": "ko_top300_bam",
+      "term": "밤",
+      "phonetic": "/pam/",
+      "meaning": "night",
+      "example": "밤이 아주 조용했어요."
     }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "ru",
+  "native": "it",
+  "name": "Viaggi",
+  "level": "A2",
+  "items": [
+    {
+      "id": "ru_travel_aeroport",
+      "term": "аэропорт",
+      "phonetic": "/ɐɛrɐˈport/",
+      "meaning": "aeroporto",
+      "example": "Мы приедем в аэропорт в шесть."
+    },
+    {
+      "id": "ru_travel_pasport",
+      "term": "паспорт",
+      "phonetic": "/ˈpaspərt/",
+      "meaning": "passaporto",
+      "example": "Не забудь свой паспорт!"
+    },
+    {
+      "id": "ru_travel_bilet",
+      "term": "билет",
+      "phonetic": "/bʲɪˈlʲet/",
+      "meaning": "biglietto",
+      "example": "Я купил билет на поезд онлайн."
+    },
+    {
+      "id": "ru_travel_chemodan",
+      "term": "чемодан",
+      "phonetic": "/tɕɪmɐˈdan/",
+      "meaning": "valigia",
+      "example": "Мой чемодан очень тяжёлый."
+    },
+    {
+      "id": "ru_travel_reys",
+      "term": "рейс",
+      "phonetic": "/rʲejs/",
+      "meaning": "volo",
+      "example": "Наш рейс задерживается на час."
+    },
+    {
+      "id": "ru_travel_vokzal",
+      "term": "вокзал",
+      "phonetic": "/vɐˈkzal/",
+      "meaning": "stazione",
+      "example": "Вокзал находится рядом с гостиницей."
+    },
+    {
+      "id": "ru_travel_karta",
+      "term": "карта",
+      "phonetic": "/ˈkartə/",
+      "meaning": "mappa, cartina",
+      "example": "Покажите мне, пожалуйста, на карте."
+    },
+    {
+      "id": "ru_travel_ulitsa",
+      "term": "улица",
+      "phonetic": "/ˈulʲɪtsə/",
+      "meaning": "strada, via",
+      "example": "Музей находится на этой улице."
+    },
+    {
+      "id": "ru_travel_nalevo",
+      "term": "налево",
+      "phonetic": "/nɐˈlʲevə/",
+      "meaning": "a sinistra",
+      "example": "На следующем углу поверните налево."
+    },
+    {
+      "id": "ru_travel_napravo",
+      "term": "направо",
+      "phonetic": "/nɐˈpravə/",
+      "meaning": "a destra",
+      "example": "Идите прямо, а потом направо."
+    },
+    {
+      "id": "ru_travel_komnata",
+      "term": "комната",
+      "phonetic": "/ˈkomnətə/",
+      "meaning": "camera, stanza",
+      "example": "Из нашей комнаты видно море."
+    },
+    {
+      "id": "ru_travel_klyuch",
+      "term": "ключ",
+      "phonetic": "/klʲutɕ/",
+      "meaning": "chiave",
+      "example": "Я потерял ключ от комнаты."
+    },
+    {
+      "id": "ru_travel_zavtrak",
+      "term": "завтрак",
+      "phonetic": "/ˈzaftrək/",
+      "meaning": "colazione",
+      "example": "Завтрак подают с семи часов."
+    },
+    {
+      "id": "ru_travel_gde",
+      "term": "Где…?",
+      "phonetic": "/ɡdʲe/",
+      "meaning": "Dov'è…?",
+      "example": "Где ближайшая автобусная остановка?"
+    },
+    {
+      "id": "ru_travel_skolko_stoit",
+      "term": "Сколько стоит?",
+      "phonetic": "/ˈskolʲkə ˈstoɪt/",
+      "meaning": "Quanto costa?",
+      "example": "Сколько стоит этот билет?"
+    }
+  ]
+}

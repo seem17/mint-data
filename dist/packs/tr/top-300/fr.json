@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "tr",
+  "native": "fr",
+  "name": "L'essentiel",
+  "level": "A1",
+  "items": [
+    {
+      "id": "tr_top300_merhaba",
+      "term": "merhaba",
+      "phonetic": "/ˈmeɾhaba/",
+      "meaning": "bonjour, salut",
+      "example": "Merhaba! Bugün nasılsın?"
+    },
+    {
+      "id": "tr_top300_tesekkurler",
+      "term": "teşekkürler",
+      "phonetic": "/teʃecːyɾˈleɾ/",
+      "meaning": "merci",
+      "example": "Yardımın için teşekkürler."
+    },
+    {
+      "id": "tr_top300_gunaydin",
+      "term": "günaydın",
+      "phonetic": "/ɟynajˈdɯn/",
+      "meaning": "bonjour",
+      "example": "Herkese günaydın!"
+    },
+    {
+      "id": "tr_top300_lutfen",
+      "term": "lütfen",
+      "phonetic": "/ˈlytfen/",
+      "meaning": "s'il vous plaît",
+      "example": "Bir kahve, lütfen."
+    },
+    {
+      "id": "tr_top300_hosca_kal",
+      "term": "hoşça kal",
+      "phonetic": "/ˈhoʃtʃa kal/",
+      "meaning": "au revoir",
+      "example": "Hoşça kal, yarın görüşürüz!"
+    },
+    {
+      "id": "tr_top300_evet",
+      "term": "evet",
+      "phonetic": "/eˈvet/",
+      "meaning": "oui",
+      "example": "Evet, katılıyorum."
+    },
+    {
+      "id": "tr_top300_hayir",
+      "term": "hayır",
+      "phonetic": "/ˈhajɯɾ/",
+      "meaning": "non",
+      "example": "Hayır, şimdi vaktim yok."
+    },
+    {
+      "id": "tr_top300_arkadas",
+      "term": "arkadaş",
+      "phonetic": "/aɾkaˈdaʃ/",
+      "meaning": "ami",
+      "example": "O benim en iyi arkadaşım."
+    },
+    {
+      "id": "tr_top300_zaman",
+      "term": "zaman",
+      "phonetic": "/zaˈman/",
+      "meaning": "temps",
+      "example": "Zaman çok hızlı geçiyor."
+    },
+    {
+      "id": "tr_top300_hayat",
+      "term": "hayat",
+      "phonetic": "/haˈjat/",
+      "meaning": "vie",
+      "example": "Hayat bir maceradır."
+    },
+    {
+      "id": "tr_top300_ev",
+      "term": "ev",
+      "phonetic": "/ev/",
+      "meaning": "maison",
+      "example": "Evimizin küçük bir bahçesi var."
+    },
+    {
+      "id": "tr_top300_su",
+      "term": "su",
+      "phonetic": "/su/",
+      "meaning": "eau",
+      "example": "Bir bardak soğuk su içiyorum."
+    },
+    {
+      "id": "tr_top300_yemek",
+      "term": "yemek",
+      "phonetic": "/jeˈmek/",
+      "meaning": "nourriture, repas",
+      "example": "Buradaki yemekler çok lezzetli."
+    },
+    {
+      "id": "tr_top300_is",
+      "term": "iş",
+      "phonetic": "/iʃ/",
+      "meaning": "travail",
+      "example": "Bugün çok işim var."
+    },
+    {
+      "id": "tr_top300_gece",
+      "term": "gece",
+      "phonetic": "/ɟeˈdʒe/",
+      "meaning": "nuit",
+      "example": "Gece çok sessizdi."
+    }
+  ]
+}

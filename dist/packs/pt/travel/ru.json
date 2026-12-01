@@ -2,113 +2,113 @@
   "id": "travel",
   "learning": "pt",
   "native": "ru",
-  "name": "Travel",
+  "name": "Путешествия",
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "привет, здравствуйте",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "pt_travel_aeroporto",
+      "term": "o aeroporto",
+      "phonetic": "/u a.e.ɾoˈpoʁ.tu/",
+      "meaning": "аэропорт",
+      "example": "Chegamos ao aeroporto às seis."
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "спасибо, благодарю",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "pt_travel_passaporte",
+      "term": "o passaporte",
+      "phonetic": "/u pa.saˈpɔʁ.tʃi/",
+      "meaning": "паспорт",
+      "example": "Não esqueça o seu passaporte!"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "доброе утро",
-      "example": "Buenos días a todos."
+      "id": "pt_travel_passagem",
+      "term": "a passagem",
+      "phonetic": "/a paˈsa.ʒẽj̃/",
+      "meaning": "билет",
+      "example": "Comprei a passagem de trem pela internet."
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "пожалуйста",
-      "example": "Un café solo, por favor."
+      "id": "pt_travel_mala",
+      "term": "a mala",
+      "phonetic": "/a ˈma.lɐ/",
+      "meaning": "чемодан",
+      "example": "Minha mala está muito pesada."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "до свидания, пока",
-      "example": "Adiós, nos vemos mañana."
+      "id": "pt_travel_voo",
+      "term": "o voo",
+      "phonetic": "/u ˈvo.u/",
+      "meaning": "рейс, полёт",
+      "example": "Nosso voo está uma hora atrasado."
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "да",
-      "example": "Sí, estoy de acuerdo."
+      "id": "pt_travel_estacao",
+      "term": "a estação",
+      "phonetic": "/a is.taˈsɐ̃w̃/",
+      "meaning": "вокзал, станция",
+      "example": "A estação fica perto do hotel."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "нет",
-      "example": "No, no tengo tiempo ahora."
+      "id": "pt_travel_mapa",
+      "term": "o mapa",
+      "phonetic": "/u ˈma.pɐ/",
+      "meaning": "карта",
+      "example": "Pode me mostrar no mapa?"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "друг",
-      "example": "Él es mi mejor amigo."
+      "id": "pt_travel_rua",
+      "term": "a rua",
+      "phonetic": "/a ˈʁu.ɐ/",
+      "meaning": "улица",
+      "example": "O museu fica nesta rua."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "время, погода",
-      "example": "El tiempo pasa muy rápido."
+      "id": "pt_travel_a_esquerda",
+      "term": "à esquerda",
+      "phonetic": "/a isˈkeʁ.dɐ/",
+      "meaning": "налево, слева",
+      "example": "Vire à esquerda na próxima esquina."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "жизнь",
-      "example": "La vida es una aventura."
+      "id": "pt_travel_a_direita",
+      "term": "à direita",
+      "phonetic": "/a dʒiˈɾej.tɐ/",
+      "meaning": "направо, справа",
+      "example": "O banco fica à direita."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "дом",
-      "example": "Mi casa tiene un jardín."
+      "id": "pt_travel_quarto",
+      "term": "o quarto",
+      "phonetic": "/u ˈkwaʁ.tu/",
+      "meaning": "комната, номер",
+      "example": "Nosso quarto tem vista para o mar."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "вода",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "pt_travel_chave",
+      "term": "a chave",
+      "phonetic": "/a ˈʃa.vi/",
+      "meaning": "ключ",
+      "example": "Perdi a chave do meu quarto."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "еда, пища",
-      "example": "La comida española es deliciosa."
+      "id": "pt_travel_cafe_da_manha",
+      "term": "o café da manhã",
+      "phonetic": "/u kaˈfɛ da mɐˈɲɐ̃/",
+      "meaning": "завтрак",
+      "example": "O café da manhã é servido a partir das sete."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "работа",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "pt_travel_onde_fica",
+      "term": "Onde fica…?",
+      "phonetic": "/ˈõ.dʒi ˈfi.kɐ/",
+      "meaning": "Где…?",
+      "example": "Onde fica o ponto de ônibus mais próximo?"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "ночь, вечер",
-      "example": "Buenas noches, que descanses."
+      "id": "pt_travel_quanto_custa",
+      "term": "Quanto custa?",
+      "phonetic": "/ˈkwɐ̃.tu ˈkus.tɐ/",
+      "meaning": "Сколько стоит?",
+      "example": "Quanto custa esta passagem?"
     }
   ]
 }

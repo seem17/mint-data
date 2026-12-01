@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "uz",
+  "native": "fr",
+  "name": "L'essentiel",
+  "level": "A1",
+  "items": [
+    {
+      "id": "uz_top300_salom",
+      "term": "salom",
+      "phonetic": "/sɑˈlɔm/",
+      "meaning": "bonjour, salut",
+      "example": "Salom! Bugun ahvolingiz qanday?"
+    },
+    {
+      "id": "uz_top300_rahmat",
+      "term": "rahmat",
+      "phonetic": "/rɑχˈmɑt/",
+      "meaning": "merci",
+      "example": "Yordamingiz uchun rahmat."
+    },
+    {
+      "id": "uz_top300_xayrli_tong",
+      "term": "xayrli tong",
+      "phonetic": "/χɑjrˈli tɔŋ/",
+      "meaning": "bonjour",
+      "example": "Hammaga xayrli tong!"
+    },
+    {
+      "id": "uz_top300_iltimos",
+      "term": "iltimos",
+      "phonetic": "/iltiˈmɔs/",
+      "meaning": "s'il vous plaît",
+      "example": "Bitta kofe, iltimos."
+    },
+    {
+      "id": "uz_top300_xayr",
+      "term": "xayr",
+      "phonetic": "/χɑjr/",
+      "meaning": "au revoir",
+      "example": "Xayr, ertagacha!"
+    },
+    {
+      "id": "uz_top300_ha",
+      "term": "ha",
+      "phonetic": "/hɑ/",
+      "meaning": "oui",
+      "example": "Ha, men roziman."
+    },
+    {
+      "id": "uz_top300_yoq",
+      "term": "yo'q",
+      "phonetic": "/jɔq/",
+      "meaning": "non",
+      "example": "Yo'q, hozir vaqtim yo'q."
+    },
+    {
+      "id": "uz_top300_dost",
+      "term": "do'st",
+      "phonetic": "/dɔst/",
+      "meaning": "ami",
+      "example": "U mening eng yaqin do'stim."
+    },
+    {
+      "id": "uz_top300_vaqt",
+      "term": "vaqt",
+      "phonetic": "/vɑqt/",
+      "meaning": "temps",
+      "example": "Vaqt juda tez o'tadi."
+    },
+    {
+      "id": "uz_top300_hayot",
+      "term": "hayot",
+      "phonetic": "/hɑˈjɔt/",
+      "meaning": "vie",
+      "example": "Hayot go'zal."
+    },
+    {
+      "id": "uz_top300_uy",
+      "term": "uy",
+      "phonetic": "/uj/",
+      "meaning": "maison",
+      "example": "Uyimizning kichik bog'i bor."
+    },
+    {
+      "id": "uz_top300_suv",
+      "term": "suv",
+      "phonetic": "/suv/",
+      "meaning": "eau",
+      "example": "Men bir stakan sovuq suv ichaman."
+    },
+    {
+      "id": "uz_top300_ovqat",
+      "term": "ovqat",
+      "phonetic": "/ɔvˈqɑt/",
+      "meaning": "nourriture, repas",
+      "example": "Bu yerdagi ovqat juda mazali."
+    },
+    {
+      "id": "uz_top300_ish",
+      "term": "ish",
+      "phonetic": "/iʃ/",
+      "meaning": "travail",
+      "example": "Bugun ishim ko'p."
+    },
+    {
+      "id": "uz_top300_tun",
+      "term": "tun",
+      "phonetic": "/tun/",
+      "meaning": "nuit",
+      "example": "Tun juda sokin edi."
+    }
+  ]
+}

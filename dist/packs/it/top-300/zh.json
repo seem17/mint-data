@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "it",
+  "native": "zh",
+  "name": "基础词汇",
+  "level": "A1",
+  "items": [
+    {
+      "id": "it_top300_ciao",
+      "term": "ciao",
+      "phonetic": "/ˈtʃa.o/",
+      "meaning": "你好，再见",
+      "example": "Ciao! Come stai oggi?"
+    },
+    {
+      "id": "it_top300_grazie",
+      "term": "grazie",
+      "phonetic": "/ˈɡrat.tsje/",
+      "meaning": "谢谢",
+      "example": "Grazie per il tuo aiuto."
+    },
+    {
+      "id": "it_top300_buongiorno",
+      "term": "buongiorno",
+      "phonetic": "/bwonˈdʒor.no/",
+      "meaning": "早上好",
+      "example": "Buongiorno a tutti!"
+    },
+    {
+      "id": "it_top300_per_favore",
+      "term": "per favore",
+      "phonetic": "/per faˈvo.re/",
+      "meaning": "请",
+      "example": "Un caffè, per favore."
+    },
+    {
+      "id": "it_top300_arrivederci",
+      "term": "arrivederci",
+      "phonetic": "/ar.ri.veˈder.tʃi/",
+      "meaning": "再见",
+      "example": "Arrivederci, a domani!"
+    },
+    {
+      "id": "it_top300_si",
+      "term": "sì",
+      "phonetic": "/si/",
+      "meaning": "是的，对",
+      "example": "Sì, sono d'accordo."
+    },
+    {
+      "id": "it_top300_no",
+      "term": "no",
+      "phonetic": "/nɔ/",
+      "meaning": "不，不是",
+      "example": "No, adesso non ho tempo."
+    },
+    {
+      "id": "it_top300_amico",
+      "term": "l'amico",
+      "phonetic": "/laˈmi.ko/",
+      "meaning": "朋友",
+      "example": "Lui è il mio migliore amico."
+    },
+    {
+      "id": "it_top300_tempo",
+      "term": "il tempo",
+      "phonetic": "/il ˈtɛm.po/",
+      "meaning": "时间，天气",
+      "example": "Il tempo passa molto in fretta."
+    },
+    {
+      "id": "it_top300_vita",
+      "term": "la vita",
+      "phonetic": "/la ˈvi.ta/",
+      "meaning": "生活，生命",
+      "example": "La vita è un'avventura."
+    },
+    {
+      "id": "it_top300_casa",
+      "term": "la casa",
+      "phonetic": "/la ˈka.sa/",
+      "meaning": "家，房子",
+      "example": "La nostra casa ha un piccolo giardino."
+    },
+    {
+      "id": "it_top300_acqua",
+      "term": "l'acqua",
+      "phonetic": "/ˈlak.kwa/",
+      "meaning": "水",
+      "example": "Bevo un bicchiere d'acqua fresca."
+    },
+    {
+      "id": "it_top300_cibo",
+      "term": "il cibo",
+      "phonetic": "/il ˈtʃi.bo/",
+      "meaning": "食物",
+      "example": "Il cibo qui è delizioso."
+    },
+    {
+      "id": "it_top300_lavoro",
+      "term": "il lavoro",
+      "phonetic": "/il laˈvo.ro/",
+      "meaning": "工作",
+      "example": "Oggi ho molto lavoro."
+    },
+    {
+      "id": "it_top300_notte",
+      "term": "la notte",
+      "phonetic": "/la ˈnɔt.te/",
+      "meaning": "夜晚",
+      "example": "La notte era molto tranquilla."
+    }
+  ]
+}

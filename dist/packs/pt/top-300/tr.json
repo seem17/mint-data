@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "pt",
+  "native": "tr",
+  "name": "Temel kelimeler",
+  "level": "A1",
+  "items": [
+    {
+      "id": "pt_top300_ola",
+      "term": "olá",
+      "phonetic": "/oˈla/",
+      "meaning": "merhaba, selam",
+      "example": "Olá! Como você está hoje?"
+    },
+    {
+      "id": "pt_top300_obrigado",
+      "term": "obrigado",
+      "phonetic": "/o.bɾiˈɡa.du/",
+      "meaning": "teşekkürler, sağ ol",
+      "example": "Obrigado pela sua ajuda."
+    },
+    {
+      "id": "pt_top300_bom_dia",
+      "term": "bom dia",
+      "phonetic": "/bõ ˈdʒi.ɐ/",
+      "meaning": "günaydın",
+      "example": "Bom dia a todos!"
+    },
+    {
+      "id": "pt_top300_por_favor",
+      "term": "por favor",
+      "phonetic": "/puʁ faˈvoʁ/",
+      "meaning": "lütfen",
+      "example": "Um café, por favor."
+    },
+    {
+      "id": "pt_top300_tchau",
+      "term": "tchau",
+      "phonetic": "/ˈtʃaw/",
+      "meaning": "hoşça kal, görüşürüz",
+      "example": "Tchau, até amanhã!"
+    },
+    {
+      "id": "pt_top300_sim",
+      "term": "sim",
+      "phonetic": "/sĩ/",
+      "meaning": "evet",
+      "example": "Sim, eu concordo."
+    },
+    {
+      "id": "pt_top300_nao",
+      "term": "não",
+      "phonetic": "/nɐ̃w̃/",
+      "meaning": "hayır",
+      "example": "Não, agora não tenho tempo."
+    },
+    {
+      "id": "pt_top300_amigo",
+      "term": "o amigo",
+      "phonetic": "/u aˈmi.ɡu/",
+      "meaning": "arkadaş",
+      "example": "Ele é o meu melhor amigo."
+    },
+    {
+      "id": "pt_top300_tempo",
+      "term": "o tempo",
+      "phonetic": "/u ˈtẽ.pu/",
+      "meaning": "zaman, hava",
+      "example": "O tempo passa muito rápido."
+    },
+    {
+      "id": "pt_top300_vida",
+      "term": "a vida",
+      "phonetic": "/a ˈvi.dɐ/",
+      "meaning": "hayat",
+      "example": "A vida é uma aventura."
+    },
+    {
+      "id": "pt_top300_casa",
+      "term": "a casa",
+      "phonetic": "/a ˈka.zɐ/",
+      "meaning": "ev",
+      "example": "A nossa casa tem um pequeno jardim."
+    },
+    {
+      "id": "pt_top300_agua",
+      "term": "a água",
+      "phonetic": "/a ˈa.ɡwɐ/",
+      "meaning": "su",
+      "example": "Eu bebo um copo de água gelada."
+    },
+    {
+      "id": "pt_top300_comida",
+      "term": "a comida",
+      "phonetic": "/a koˈmi.dɐ/",
+      "meaning": "yemek",
+      "example": "A comida aqui é deliciosa."
+    },
+    {
+      "id": "pt_top300_trabalho",
+      "term": "o trabalho",
+      "phonetic": "/u tɾaˈba.ʎu/",
+      "meaning": "iş",
+      "example": "Hoje tenho muito trabalho."
+    },
+    {
+      "id": "pt_top300_noite",
+      "term": "a noite",
+      "phonetic": "/a ˈnoj.tʃi/",
+      "meaning": "gece, akşam",
+      "example": "Boa noite, durma bem."
+    }
+  ]
+}

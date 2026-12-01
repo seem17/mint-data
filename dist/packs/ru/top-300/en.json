@@ -6,109 +6,109 @@
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "ru_top300_privet",
+      "term": "привет",
+      "phonetic": "/prʲɪˈvʲet/",
       "meaning": "hello, hi",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "Привет! Как у тебя дела?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "ru_top300_spasibo",
+      "term": "спасибо",
+      "phonetic": "/spɐˈsʲibə/",
       "meaning": "thank you, thanks",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "Спасибо за помощь."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "ru_top300_dobroe_utro",
+      "term": "доброе утро",
+      "phonetic": "/ˈdobrəjə ˈutrə/",
       "meaning": "good morning",
-      "example": "Buenos días a todos."
+      "example": "Доброе утро всем!"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "ru_top300_pozhaluysta",
+      "term": "пожалуйста",
+      "phonetic": "/pɐˈʐaləstə/",
       "meaning": "please",
-      "example": "Un café solo, por favor."
+      "example": "Кофе, пожалуйста."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "ru_top300_do_svidaniya",
+      "term": "до свидания",
+      "phonetic": "/də svʲɪˈdanʲɪjə/",
       "meaning": "goodbye, bye",
-      "example": "Adiós, nos vemos mañana."
+      "example": "До свидания, до завтра!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "ru_top300_da",
+      "term": "да",
+      "phonetic": "/da/",
       "meaning": "yes",
-      "example": "Sí, estoy de acuerdo."
+      "example": "Да, я согласен."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "ru_top300_net",
+      "term": "нет",
+      "phonetic": "/nʲet/",
       "meaning": "no",
-      "example": "No, no tengo tiempo ahora."
+      "example": "Нет, у меня сейчас нет времени."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "ru_top300_drug",
+      "term": "друг",
+      "phonetic": "/druk/",
       "meaning": "friend",
-      "example": "Él es mi mejor amigo."
+      "example": "Он мой лучший друг."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "time, weather",
-      "example": "El tiempo pasa muy rápido."
+      "id": "ru_top300_vremya",
+      "term": "время",
+      "phonetic": "/ˈvrʲemʲə/",
+      "meaning": "time",
+      "example": "Время летит очень быстро."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "ru_top300_zhizn",
+      "term": "жизнь",
+      "phonetic": "/ʐɨzʲnʲ/",
       "meaning": "life",
-      "example": "La vida es una aventura."
+      "example": "Жизнь — это приключение."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "ru_top300_dom",
+      "term": "дом",
+      "phonetic": "/dom/",
       "meaning": "house, home",
-      "example": "Mi casa tiene un jardín."
+      "example": "У нашего дома есть маленький сад."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "ru_top300_voda",
+      "term": "вода",
+      "phonetic": "/vɐˈda/",
       "meaning": "water",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "Я пью стакан холодной воды."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "food, meal",
-      "example": "La comida española es deliciosa."
+      "id": "ru_top300_eda",
+      "term": "еда",
+      "phonetic": "/jɪˈda/",
+      "meaning": "food",
+      "example": "Еда здесь очень вкусная."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "ru_top300_rabota",
+      "term": "работа",
+      "phonetic": "/rɐˈbotə/",
       "meaning": "work, job",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "Сегодня у меня много работы."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "night, evening",
-      "example": "Buenas noches, que descanses."
+      "id": "ru_top300_noch",
+      "term": "ночь",
+      "phonetic": "/notɕ/",
+      "meaning": "night",
+      "example": "Ночь была очень тихой."
     }
   ]
 }

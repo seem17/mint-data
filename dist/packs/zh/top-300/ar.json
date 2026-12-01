@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "zh",
+  "native": "ar",
+  "name": "الأساسيات",
+  "level": "A1",
+  "items": [
+    {
+      "id": "zh_top300_ni_hao",
+      "term": "你好",
+      "phonetic": "/ni˨˩˦ xɑʊ˨˩˦/",
+      "meaning": "مرحبًا",
+      "example": "你好！你今天怎么样？"
+    },
+    {
+      "id": "zh_top300_xiexie",
+      "term": "谢谢",
+      "phonetic": "/ɕjɛ˥˩ ɕjɛ/",
+      "meaning": "شكرًا",
+      "example": "谢谢你的帮助。"
+    },
+    {
+      "id": "zh_top300_zaoshang_hao",
+      "term": "早上好",
+      "phonetic": "/tsɑʊ˨˩˦ ʂɑŋ xɑʊ˨˩˦/",
+      "meaning": "صباح الخير",
+      "example": "大家早上好！"
+    },
+    {
+      "id": "zh_top300_qing",
+      "term": "请",
+      "phonetic": "/tɕʰiŋ˨˩˦/",
+      "meaning": "من فضلك",
+      "example": "请给我一杯咖啡。"
+    },
+    {
+      "id": "zh_top300_zaijian",
+      "term": "再见",
+      "phonetic": "/tsaɪ˥˩ tɕjɛn˥˩/",
+      "meaning": "مع السلامة",
+      "example": "再见，明天见！"
+    },
+    {
+      "id": "zh_top300_shi_de",
+      "term": "是的",
+      "phonetic": "/ʂʐ̩˥˩ tə/",
+      "meaning": "نعم",
+      "example": "是的，我同意。"
+    },
+    {
+      "id": "zh_top300_bu",
+      "term": "不",
+      "phonetic": "/pu˥˩/",
+      "meaning": "لا، ليس",
+      "example": "不，我现在没有时间。"
+    },
+    {
+      "id": "zh_top300_pengyou",
+      "term": "朋友",
+      "phonetic": "/pʰəŋ˧˥ joʊ/",
+      "meaning": "صديق",
+      "example": "他是我最好的朋友。"
+    },
+    {
+      "id": "zh_top300_shijian",
+      "term": "时间",
+      "phonetic": "/ʂʐ̩˧˥ tɕjɛn˥/",
+      "meaning": "وقت",
+      "example": "时间过得真快。"
+    },
+    {
+      "id": "zh_top300_shenghuo",
+      "term": "生活",
+      "phonetic": "/ʂəŋ˥ xwɔ˧˥/",
+      "meaning": "حياة",
+      "example": "生活是一场冒险。"
+    },
+    {
+      "id": "zh_top300_jia",
+      "term": "家",
+      "phonetic": "/tɕja˥/",
+      "meaning": "بيت، أسرة",
+      "example": "我家有一个小花园。"
+    },
+    {
+      "id": "zh_top300_shui",
+      "term": "水",
+      "phonetic": "/ʂweɪ˨˩˦/",
+      "meaning": "ماء",
+      "example": "我喝一杯凉水。"
+    },
+    {
+      "id": "zh_top300_shiwu",
+      "term": "食物",
+      "phonetic": "/ʂʐ̩˧˥ u˥˩/",
+      "meaning": "طعام",
+      "example": "这里的食物很好吃。"
+    },
+    {
+      "id": "zh_top300_gongzuo",
+      "term": "工作",
+      "phonetic": "/kʊŋ˥ tswɔ˥˩/",
+      "meaning": "عمل، وظيفة",
+      "example": "我今天有很多工作。"
+    },
+    {
+      "id": "zh_top300_wanshang",
+      "term": "晚上",
+      "phonetic": "/wan˨˩˦ ʂɑŋ/",
+      "meaning": "ليل، مساء",
+      "example": "晚上很安静。"
+    }
+  ]
+}

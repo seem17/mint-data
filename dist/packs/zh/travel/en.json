@@ -6,109 +6,109 @@
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "hello, hi",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "zh_travel_jichang",
+      "term": "机场",
+      "phonetic": "/tɕi˥ tʂʰɑŋ˨˩˦/",
+      "meaning": "airport",
+      "example": "我们六点到机场。"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "thank you, thanks",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "zh_travel_huzhao",
+      "term": "护照",
+      "phonetic": "/xu˥˩ tʂɑʊ˥˩/",
+      "meaning": "passport",
+      "example": "别忘了带护照！"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "good morning",
-      "example": "Buenos días a todos."
+      "id": "zh_travel_piao",
+      "term": "票",
+      "phonetic": "/pʰjɑʊ˥˩/",
+      "meaning": "ticket",
+      "example": "我在网上买了火车票。"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "please",
-      "example": "Un café solo, por favor."
+      "id": "zh_travel_xinglixiang",
+      "term": "行李箱",
+      "phonetic": "/ɕiŋ˧˥ li˨˩˦ ɕjɑŋ˥/",
+      "meaning": "suitcase",
+      "example": "我的行李箱很重。"
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "goodbye, bye",
-      "example": "Adiós, nos vemos mañana."
+      "id": "zh_travel_hangban",
+      "term": "航班",
+      "phonetic": "/xɑŋ˧˥ pan˥/",
+      "meaning": "flight",
+      "example": "我们的航班晚点了一个小时。"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "yes",
-      "example": "Sí, estoy de acuerdo."
+      "id": "zh_travel_chezhan",
+      "term": "车站",
+      "phonetic": "/tʂʰɤ˥ tʂan˥˩/",
+      "meaning": "station",
+      "example": "车站离酒店很近。"
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "no",
-      "example": "No, no tengo tiempo ahora."
+      "id": "zh_travel_ditu",
+      "term": "地图",
+      "phonetic": "/ti˥˩ tʰu˧˥/",
+      "meaning": "map",
+      "example": "你能在地图上指给我看吗？"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "friend",
-      "example": "Él es mi mejor amigo."
+      "id": "zh_travel_jiedao",
+      "term": "街道",
+      "phonetic": "/tɕjɛ˥ tɑʊ˥˩/",
+      "meaning": "street",
+      "example": "这条街道很安静。"
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "time, weather",
-      "example": "El tiempo pasa muy rápido."
+      "id": "zh_travel_zuobian",
+      "term": "左边",
+      "phonetic": "/tswɔ˨˩˦ pjɛn/",
+      "meaning": "left, to the left",
+      "example": "超市在左边。"
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "life",
-      "example": "La vida es una aventura."
+      "id": "zh_travel_youbian",
+      "term": "右边",
+      "phonetic": "/joʊ˥˩ pjɛn/",
+      "meaning": "right, to the right",
+      "example": "银行在右边。"
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "house, home",
-      "example": "Mi casa tiene un jardín."
+      "id": "zh_travel_fangjian",
+      "term": "房间",
+      "phonetic": "/fɑŋ˧˥ tɕjɛn˥/",
+      "meaning": "room",
+      "example": "我们的房间能看到大海。"
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "water",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "zh_travel_yaoshi",
+      "term": "钥匙",
+      "phonetic": "/jɑʊ˥˩ ʂʐ̩/",
+      "meaning": "key",
+      "example": "我把房间钥匙丢了。"
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "food, meal",
-      "example": "La comida española es deliciosa."
+      "id": "zh_travel_zaocan",
+      "term": "早餐",
+      "phonetic": "/tsɑʊ˨˩˦ tsʰan˥/",
+      "meaning": "breakfast",
+      "example": "早餐七点开始供应。"
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "work, job",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "zh_travel_zai_nar",
+      "term": "…在哪儿？",
+      "phonetic": "/tsaɪ˥˩ nɑɻ˨˩˦/",
+      "meaning": "Where is…?",
+      "example": "最近的公交车站在哪儿？"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "night, evening",
-      "example": "Buenas noches, que descanses."
+      "id": "zh_travel_duoshao_qian",
+      "term": "多少钱？",
+      "phonetic": "/twɔ˥ ʂɑʊ tɕʰjɛn˧˥/",
+      "meaning": "How much is it?",
+      "example": "这张票多少钱？"
     }
   ]
 }

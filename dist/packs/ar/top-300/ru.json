@@ -2,113 +2,113 @@
   "id": "top-300",
   "learning": "ar",
   "native": "ru",
-  "name": "Essentials",
+  "name": "Основные слова",
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "ar_top300_marhaban",
+      "term": "مرحبًا",
+      "phonetic": "/mar.ħa.ban/",
       "meaning": "привет, здравствуйте",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "مرحبًا! كيف حالك اليوم؟"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "ar_top300_shukran",
+      "term": "شكرًا",
+      "phonetic": "/ʃuk.ran/",
       "meaning": "спасибо, благодарю",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "شكرًا على مساعدتك."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "ar_top300_sabah_al_khayr",
+      "term": "صباح الخير",
+      "phonetic": "/sˤa.baːħ al.xajr/",
       "meaning": "доброе утро",
-      "example": "Buenos días a todos."
+      "example": "صباح الخير للجميع!"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "ar_top300_min_fadlik",
+      "term": "من فضلك",
+      "phonetic": "/min fadˤ.lik/",
       "meaning": "пожалуйста",
-      "example": "Un café solo, por favor."
+      "example": "قهوة من فضلك."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "ar_top300_maa_as_salama",
+      "term": "مع السلامة",
+      "phonetic": "/ma.ʕa s.sa.laː.ma/",
       "meaning": "до свидания, пока",
-      "example": "Adiós, nos vemos mañana."
+      "example": "مع السلامة، أراك غدًا!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "ar_top300_naam",
+      "term": "نعم",
+      "phonetic": "/na.ʕam/",
       "meaning": "да",
-      "example": "Sí, estoy de acuerdo."
+      "example": "نعم، أنا موافق."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "ar_top300_la",
+      "term": "لا",
+      "phonetic": "/laː/",
       "meaning": "нет",
-      "example": "No, no tengo tiempo ahora."
+      "example": "لا، ليس لدي وقت الآن."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "ar_top300_sadiq",
+      "term": "صديق",
+      "phonetic": "/sˤa.diːq/",
       "meaning": "друг",
-      "example": "Él es mi mejor amigo."
+      "example": "هو أفضل صديق لي."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "время, погода",
-      "example": "El tiempo pasa muy rápido."
+      "id": "ar_top300_waqt",
+      "term": "وقت",
+      "phonetic": "/waqt/",
+      "meaning": "время",
+      "example": "الوقت يمر بسرعة كبيرة."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "ar_top300_hayah",
+      "term": "حياة",
+      "phonetic": "/ħa.jaː/",
       "meaning": "жизнь",
-      "example": "La vida es una aventura."
+      "example": "الحياة مغامرة."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "ar_top300_bayt",
+      "term": "بيت",
+      "phonetic": "/bajt/",
       "meaning": "дом",
-      "example": "Mi casa tiene un jardín."
+      "example": "بيتنا فيه حديقة صغيرة."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "ar_top300_maa",
+      "term": "ماء",
+      "phonetic": "/maːʔ/",
       "meaning": "вода",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "أشرب كوبًا من الماء البارد."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "еда, пища",
-      "example": "La comida española es deliciosa."
+      "id": "ar_top300_taam",
+      "term": "طعام",
+      "phonetic": "/tˤa.ʕaːm/",
+      "meaning": "еда",
+      "example": "الطعام هنا لذيذ جدًا."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "ar_top300_amal",
+      "term": "عمل",
+      "phonetic": "/ʕa.mal/",
       "meaning": "работа",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "عندي عمل كثير اليوم."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "ночь, вечер",
-      "example": "Buenas noches, que descanses."
+      "id": "ar_top300_layl",
+      "term": "ليل",
+      "phonetic": "/lajl/",
+      "meaning": "ночь",
+      "example": "كان الليل هادئًا جدًا."
     }
   ]
 }

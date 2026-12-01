@@ -2,113 +2,113 @@
   "id": "travel",
   "learning": "ko",
   "native": "uz",
-  "name": "Travel",
+  "name": "Sayohat",
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "salom",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "ko_travel_gonghang",
+      "term": "공항",
+      "phonetic": "/koŋ.ɦaŋ/",
+      "meaning": "aeroport",
+      "example": "여섯 시에 공항에 도착해요."
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "rahmat, tashakkur",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "ko_travel_yeogwon",
+      "term": "여권",
+      "phonetic": "/jʌ.k͈wʌn/",
+      "meaning": "pasport",
+      "example": "여권을 잊지 마세요!"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "xayrli tong",
-      "example": "Buenos días a todos."
+      "id": "ko_travel_pyo",
+      "term": "표",
+      "phonetic": "/pʰjo/",
+      "meaning": "chipta",
+      "example": "역에서 기차표를 샀어요."
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "iltimos",
-      "example": "Un café solo, por favor."
+      "id": "ko_travel_yeohaeng_gabang",
+      "term": "여행 가방",
+      "phonetic": "/jʌ.ɦɛŋ ka.baŋ/",
+      "meaning": "chamadon",
+      "example": "제 여행 가방은 아주 무거워요."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "xayr, ko'rishguncha",
-      "example": "Adiós, nos vemos mañana."
+      "id": "ko_travel_hanggongpyeon",
+      "term": "항공편",
+      "phonetic": "/haŋ.ɡoŋ.pʰjʌn/",
+      "meaning": "reys, parvoz",
+      "example": "우리 항공편이 한 시간 늦어요."
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "ha",
-      "example": "Sí, estoy de acuerdo."
+      "id": "ko_travel_yeok",
+      "term": "역",
+      "phonetic": "/jʌk̚/",
+      "meaning": "vokzal, bekat",
+      "example": "역은 호텔 근처에 있어요."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "yo'q",
-      "example": "No, no tengo tiempo ahora."
+      "id": "ko_travel_jido",
+      "term": "지도",
+      "phonetic": "/tɕi.do/",
+      "meaning": "xarita",
+      "example": "지도에서 보여 주시겠어요?"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "do'st",
-      "example": "Él es mi mejor amigo."
+      "id": "ko_travel_geori",
+      "term": "거리",
+      "phonetic": "/kʌ.ɾi/",
+      "meaning": "ko'cha",
+      "example": "박물관은 이 거리에 있어요."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "vaqt, ob-havo",
-      "example": "El tiempo pasa muy rápido."
+      "id": "ko_travel_oenjjok",
+      "term": "왼쪽",
+      "phonetic": "/wen.t͈ɕok̚/",
+      "meaning": "chap, chapga",
+      "example": "다음 모퉁이에서 왼쪽으로 도세요."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "hayot",
-      "example": "La vida es una aventura."
+      "id": "ko_travel_oreunjjok",
+      "term": "오른쪽",
+      "phonetic": "/o.ɾɯn.t͈ɕok̚/",
+      "meaning": "o'ng, o'ngga",
+      "example": "은행은 오른쪽에 있어요."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "uy",
-      "example": "Mi casa tiene un jardín."
+      "id": "ko_travel_bang",
+      "term": "방",
+      "phonetic": "/paŋ/",
+      "meaning": "xona",
+      "example": "방에서 바다가 보여요."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "suv",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "ko_travel_yeolsoe",
+      "term": "열쇠",
+      "phonetic": "/jʌl.s͈we/",
+      "meaning": "kalit",
+      "example": "방 열쇠를 잃어버렸어요."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "ovqat, taom",
-      "example": "La comida española es deliciosa."
+      "id": "ko_travel_achim_siksa",
+      "term": "아침 식사",
+      "phonetic": "/a.tɕʰim ɕik̚.s͈a/",
+      "meaning": "nonushta",
+      "example": "아침 식사는 일곱 시부터예요."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "ish, mehnat",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "ko_travel_eodiyeyo",
+      "term": "…어디예요?",
+      "phonetic": "/ʌ.di.je.jo/",
+      "meaning": "…qayerda?",
+      "example": "가장 가까운 버스 정류장이 어디예요?"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "tun, kecha",
-      "example": "Buenas noches, que descanses."
+      "id": "ko_travel_eolmayeyo",
+      "term": "얼마예요?",
+      "phonetic": "/ʌl.ma.je.jo/",
+      "meaning": "Qancha turadi?",
+      "example": "이 표는 얼마예요?"
     }
   ]
 }

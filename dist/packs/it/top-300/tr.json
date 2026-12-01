@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "it",
+  "native": "tr",
+  "name": "Temel kelimeler",
+  "level": "A1",
+  "items": [
+    {
+      "id": "it_top300_ciao",
+      "term": "ciao",
+      "phonetic": "/ˈtʃa.o/",
+      "meaning": "selam, hoşça kal",
+      "example": "Ciao! Come stai oggi?"
+    },
+    {
+      "id": "it_top300_grazie",
+      "term": "grazie",
+      "phonetic": "/ˈɡrat.tsje/",
+      "meaning": "teşekkürler, sağ ol",
+      "example": "Grazie per il tuo aiuto."
+    },
+    {
+      "id": "it_top300_buongiorno",
+      "term": "buongiorno",
+      "phonetic": "/bwonˈdʒor.no/",
+      "meaning": "günaydın",
+      "example": "Buongiorno a tutti!"
+    },
+    {
+      "id": "it_top300_per_favore",
+      "term": "per favore",
+      "phonetic": "/per faˈvo.re/",
+      "meaning": "lütfen",
+      "example": "Un caffè, per favore."
+    },
+    {
+      "id": "it_top300_arrivederci",
+      "term": "arrivederci",
+      "phonetic": "/ar.ri.veˈder.tʃi/",
+      "meaning": "hoşça kal, görüşürüz",
+      "example": "Arrivederci, a domani!"
+    },
+    {
+      "id": "it_top300_si",
+      "term": "sì",
+      "phonetic": "/si/",
+      "meaning": "evet",
+      "example": "Sì, sono d'accordo."
+    },
+    {
+      "id": "it_top300_no",
+      "term": "no",
+      "phonetic": "/nɔ/",
+      "meaning": "hayır",
+      "example": "No, adesso non ho tempo."
+    },
+    {
+      "id": "it_top300_amico",
+      "term": "l'amico",
+      "phonetic": "/laˈmi.ko/",
+      "meaning": "arkadaş",
+      "example": "Lui è il mio migliore amico."
+    },
+    {
+      "id": "it_top300_tempo",
+      "term": "il tempo",
+      "phonetic": "/il ˈtɛm.po/",
+      "meaning": "zaman, hava",
+      "example": "Il tempo passa molto in fretta."
+    },
+    {
+      "id": "it_top300_vita",
+      "term": "la vita",
+      "phonetic": "/la ˈvi.ta/",
+      "meaning": "hayat",
+      "example": "La vita è un'avventura."
+    },
+    {
+      "id": "it_top300_casa",
+      "term": "la casa",
+      "phonetic": "/la ˈka.sa/",
+      "meaning": "ev",
+      "example": "La nostra casa ha un piccolo giardino."
+    },
+    {
+      "id": "it_top300_acqua",
+      "term": "l'acqua",
+      "phonetic": "/ˈlak.kwa/",
+      "meaning": "su",
+      "example": "Bevo un bicchiere d'acqua fresca."
+    },
+    {
+      "id": "it_top300_cibo",
+      "term": "il cibo",
+      "phonetic": "/il ˈtʃi.bo/",
+      "meaning": "yemek",
+      "example": "Il cibo qui è delizioso."
+    },
+    {
+      "id": "it_top300_lavoro",
+      "term": "il lavoro",
+      "phonetic": "/il laˈvo.ro/",
+      "meaning": "iş",
+      "example": "Oggi ho molto lavoro."
+    },
+    {
+      "id": "it_top300_notte",
+      "term": "la notte",
+      "phonetic": "/la ˈnɔt.te/",
+      "meaning": "gece",
+      "example": "La notte era molto tranquilla."
+    }
+  ]
+}

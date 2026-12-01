@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "en",
+  "native": "ja",
+  "name": "旅行",
+  "level": "A2",
+  "items": [
+    {
+      "id": "en_travel_airport",
+      "term": "airport",
+      "phonetic": "/ˈɛrpɔːrt/",
+      "meaning": "空港",
+      "example": "We arrive at the airport at six."
+    },
+    {
+      "id": "en_travel_passport",
+      "term": "passport",
+      "phonetic": "/ˈpæspɔːrt/",
+      "meaning": "パスポート",
+      "example": "Don't forget your passport!"
+    },
+    {
+      "id": "en_travel_ticket",
+      "term": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "meaning": "切符、チケット",
+      "example": "I bought a train ticket online."
+    },
+    {
+      "id": "en_travel_suitcase",
+      "term": "suitcase",
+      "phonetic": "/ˈsuːtkeɪs/",
+      "meaning": "スーツケース",
+      "example": "My suitcase is very heavy."
+    },
+    {
+      "id": "en_travel_flight",
+      "term": "flight",
+      "phonetic": "/flaɪt/",
+      "meaning": "便、フライト",
+      "example": "Our flight is an hour late."
+    },
+    {
+      "id": "en_travel_station",
+      "term": "station",
+      "phonetic": "/ˈsteɪʃən/",
+      "meaning": "駅",
+      "example": "The station is near the hotel."
+    },
+    {
+      "id": "en_travel_map",
+      "term": "map",
+      "phonetic": "/mæp/",
+      "meaning": "地図",
+      "example": "Can you show me on the map?"
+    },
+    {
+      "id": "en_travel_street",
+      "term": "street",
+      "phonetic": "/striːt/",
+      "meaning": "通り",
+      "example": "The museum is on this street."
+    },
+    {
+      "id": "en_travel_left",
+      "term": "left",
+      "phonetic": "/lɛft/",
+      "meaning": "左",
+      "example": "Turn left at the next corner."
+    },
+    {
+      "id": "en_travel_right",
+      "term": "right",
+      "phonetic": "/raɪt/",
+      "meaning": "右",
+      "example": "The bank is on the right."
+    },
+    {
+      "id": "en_travel_room",
+      "term": "room",
+      "phonetic": "/ruːm/",
+      "meaning": "部屋",
+      "example": "Our room has a view of the sea."
+    },
+    {
+      "id": "en_travel_key",
+      "term": "key",
+      "phonetic": "/kiː/",
+      "meaning": "鍵",
+      "example": "I lost the key to my room."
+    },
+    {
+      "id": "en_travel_breakfast",
+      "term": "breakfast",
+      "phonetic": "/ˈbrɛkfəst/",
+      "meaning": "朝ご飯、朝食",
+      "example": "Breakfast is served from seven."
+    },
+    {
+      "id": "en_travel_where_is",
+      "term": "Where is…?",
+      "phonetic": "/wɛr ɪz/",
+      "meaning": "…はどこですか",
+      "example": "Where is the nearest bus stop?"
+    },
+    {
+      "id": "en_travel_how_much",
+      "term": "How much is it?",
+      "phonetic": "/haʊ ˈmʌtʃ ɪz ɪt/",
+      "meaning": "いくらですか",
+      "example": "How much is this ticket?"
+    }
+  ]
+}

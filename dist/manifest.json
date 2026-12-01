@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-02T03:16:35.838Z",
+  "generatedAt": "2026-11-30T17:46:02.231Z",
   "packs": [
     {
       "id": "top-300",
@@ -11,12 +11,32 @@
       "natives": [
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -28,12 +48,32 @@
       "natives": [
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -46,13 +86,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -65,13 +123,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -84,13 +160,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -103,13 +197,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -122,13 +234,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -141,13 +271,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -160,13 +308,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -179,13 +345,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -198,13 +382,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -217,13 +419,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -235,12 +455,32 @@
       "natives": [
         "en",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -252,12 +492,32 @@
       "natives": [
         "en",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -270,13 +530,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -289,13 +567,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -308,13 +604,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -327,13 +641,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -346,13 +678,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -365,13 +715,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -384,13 +752,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -403,13 +789,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "ar": "السفر"
       }
     },
     {
@@ -422,13 +826,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇"
       }
     },
     {
@@ -441,13 +863,31 @@
         "en",
         "ru",
         "uz",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行"
       }
     },
     {
@@ -459,12 +899,32 @@
       "natives": [
         "en",
         "ru",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "tg": "Essentials"
+        "ru": "Основные слова",
+        "tg": "Калимаҳои асосӣ",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -476,12 +936,32 @@
       "natives": [
         "en",
         "ru",
-        "tg"
+        "tg",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "tg": "Travel"
+        "ru": "Путешествия",
+        "tg": "Сафар",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     },
     {
@@ -493,12 +973,32 @@
       "natives": [
         "en",
         "ru",
-        "uz"
+        "uz",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Essentials",
-        "ru": "Essentials",
-        "uz": "Essentials"
+        "ru": "Основные слова",
+        "uz": "Asosiy so'zlar",
+        "es": "Lo esencial",
+        "de": "Grundwortschatz",
+        "fr": "L'essentiel",
+        "it": "L'essenziale",
+        "pt": "O essencial",
+        "tr": "Temel kelimeler",
+        "ja": "基本単語",
+        "ko": "필수 단어",
+        "zh": "基础词汇",
+        "ar": "الأساسيات"
       }
     },
     {
@@ -510,12 +1010,32 @@
       "natives": [
         "en",
         "ru",
-        "uz"
+        "uz",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "tr",
+        "ja",
+        "ko",
+        "zh",
+        "ar"
       ],
       "names": {
         "en": "Travel",
-        "ru": "Travel",
-        "uz": "Travel"
+        "ru": "Путешествия",
+        "uz": "Sayohat",
+        "es": "Viajes",
+        "de": "Reisen",
+        "fr": "Voyage",
+        "it": "Viaggi",
+        "pt": "Viagem",
+        "tr": "Seyahat",
+        "ja": "旅行",
+        "ko": "여행",
+        "zh": "旅行",
+        "ar": "السفر"
       }
     }
   ]

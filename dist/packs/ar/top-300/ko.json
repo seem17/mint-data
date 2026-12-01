@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "ar",
+  "native": "ko",
+  "name": "필수 단어",
+  "level": "A1",
+  "items": [
+    {
+      "id": "ar_top300_marhaban",
+      "term": "مرحبًا",
+      "phonetic": "/mar.ħa.ban/",
+      "meaning": "안녕하세요",
+      "example": "مرحبًا! كيف حالك اليوم؟"
+    },
+    {
+      "id": "ar_top300_shukran",
+      "term": "شكرًا",
+      "phonetic": "/ʃuk.ran/",
+      "meaning": "감사합니다, 고마워요",
+      "example": "شكرًا على مساعدتك."
+    },
+    {
+      "id": "ar_top300_sabah_al_khayr",
+      "term": "صباح الخير",
+      "phonetic": "/sˤa.baːħ al.xajr/",
+      "meaning": "좋은 아침이에요",
+      "example": "صباح الخير للجميع!"
+    },
+    {
+      "id": "ar_top300_min_fadlik",
+      "term": "من فضلك",
+      "phonetic": "/min fadˤ.lik/",
+      "meaning": "주세요, 부탁해요",
+      "example": "قهوة من فضلك."
+    },
+    {
+      "id": "ar_top300_maa_as_salama",
+      "term": "مع السلامة",
+      "phonetic": "/ma.ʕa s.sa.laː.ma/",
+      "meaning": "안녕히 가세요",
+      "example": "مع السلامة، أراك غدًا!"
+    },
+    {
+      "id": "ar_top300_naam",
+      "term": "نعم",
+      "phonetic": "/na.ʕam/",
+      "meaning": "네, 예",
+      "example": "نعم، أنا موافق."
+    },
+    {
+      "id": "ar_top300_la",
+      "term": "لا",
+      "phonetic": "/laː/",
+      "meaning": "아니요",
+      "example": "لا، ليس لدي وقت الآن."
+    },
+    {
+      "id": "ar_top300_sadiq",
+      "term": "صديق",
+      "phonetic": "/sˤa.diːq/",
+      "meaning": "친구",
+      "example": "هو أفضل صديق لي."
+    },
+    {
+      "id": "ar_top300_waqt",
+      "term": "وقت",
+      "phonetic": "/waqt/",
+      "meaning": "시간",
+      "example": "الوقت يمر بسرعة كبيرة."
+    },
+    {
+      "id": "ar_top300_hayah",
+      "term": "حياة",
+      "phonetic": "/ħa.jaː/",
+      "meaning": "삶, 인생",
+      "example": "الحياة مغامرة."
+    },
+    {
+      "id": "ar_top300_bayt",
+      "term": "بيت",
+      "phonetic": "/bajt/",
+      "meaning": "집",
+      "example": "بيتنا فيه حديقة صغيرة."
+    },
+    {
+      "id": "ar_top300_maa",
+      "term": "ماء",
+      "phonetic": "/maːʔ/",
+      "meaning": "물",
+      "example": "أشرب كوبًا من الماء البارد."
+    },
+    {
+      "id": "ar_top300_taam",
+      "term": "طعام",
+      "phonetic": "/tˤa.ʕaːm/",
+      "meaning": "음식",
+      "example": "الطعام هنا لذيذ جدًا."
+    },
+    {
+      "id": "ar_top300_amal",
+      "term": "عمل",
+      "phonetic": "/ʕa.mal/",
+      "meaning": "일, 직업",
+      "example": "عندي عمل كثير اليوم."
+    },
+    {
+      "id": "ar_top300_layl",
+      "term": "ليل",
+      "phonetic": "/lajl/",
+      "meaning": "밤",
+      "example": "كان الليل هادئًا جدًا."
+    }
+  ]
+}

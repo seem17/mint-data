@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "ko",
+  "native": "fr",
+  "name": "Voyage",
+  "level": "A2",
+  "items": [
+    {
+      "id": "ko_travel_gonghang",
+      "term": "공항",
+      "phonetic": "/koŋ.ɦaŋ/",
+      "meaning": "aéroport",
+      "example": "여섯 시에 공항에 도착해요."
+    },
+    {
+      "id": "ko_travel_yeogwon",
+      "term": "여권",
+      "phonetic": "/jʌ.k͈wʌn/",
+      "meaning": "passeport",
+      "example": "여권을 잊지 마세요!"
+    },
+    {
+      "id": "ko_travel_pyo",
+      "term": "표",
+      "phonetic": "/pʰjo/",
+      "meaning": "billet",
+      "example": "역에서 기차표를 샀어요."
+    },
+    {
+      "id": "ko_travel_yeohaeng_gabang",
+      "term": "여행 가방",
+      "phonetic": "/jʌ.ɦɛŋ ka.baŋ/",
+      "meaning": "valise",
+      "example": "제 여행 가방은 아주 무거워요."
+    },
+    {
+      "id": "ko_travel_hanggongpyeon",
+      "term": "항공편",
+      "phonetic": "/haŋ.ɡoŋ.pʰjʌn/",
+      "meaning": "vol",
+      "example": "우리 항공편이 한 시간 늦어요."
+    },
+    {
+      "id": "ko_travel_yeok",
+      "term": "역",
+      "phonetic": "/jʌk̚/",
+      "meaning": "gare",
+      "example": "역은 호텔 근처에 있어요."
+    },
+    {
+      "id": "ko_travel_jido",
+      "term": "지도",
+      "phonetic": "/tɕi.do/",
+      "meaning": "carte, plan",
+      "example": "지도에서 보여 주시겠어요?"
+    },
+    {
+      "id": "ko_travel_geori",
+      "term": "거리",
+      "phonetic": "/kʌ.ɾi/",
+      "meaning": "rue",
+      "example": "박물관은 이 거리에 있어요."
+    },
+    {
+      "id": "ko_travel_oenjjok",
+      "term": "왼쪽",
+      "phonetic": "/wen.t͈ɕok̚/",
+      "meaning": "à gauche",
+      "example": "다음 모퉁이에서 왼쪽으로 도세요."
+    },
+    {
+      "id": "ko_travel_oreunjjok",
+      "term": "오른쪽",
+      "phonetic": "/o.ɾɯn.t͈ɕok̚/",
+      "meaning": "à droite",
+      "example": "은행은 오른쪽에 있어요."
+    },
+    {
+      "id": "ko_travel_bang",
+      "term": "방",
+      "phonetic": "/paŋ/",
+      "meaning": "chambre",
+      "example": "방에서 바다가 보여요."
+    },
+    {
+      "id": "ko_travel_yeolsoe",
+      "term": "열쇠",
+      "phonetic": "/jʌl.s͈we/",
+      "meaning": "clé",
+      "example": "방 열쇠를 잃어버렸어요."
+    },
+    {
+      "id": "ko_travel_achim_siksa",
+      "term": "아침 식사",
+      "phonetic": "/a.tɕʰim ɕik̚.s͈a/",
+      "meaning": "petit-déjeuner",
+      "example": "아침 식사는 일곱 시부터예요."
+    },
+    {
+      "id": "ko_travel_eodiyeyo",
+      "term": "…어디예요?",
+      "phonetic": "/ʌ.di.je.jo/",
+      "meaning": "Où est… ?",
+      "example": "가장 가까운 버스 정류장이 어디예요?"
+    },
+    {
+      "id": "ko_travel_eolmayeyo",
+      "term": "얼마예요?",
+      "phonetic": "/ʌl.ma.je.jo/",
+      "meaning": "Combien ça coûte ?",
+      "example": "이 표는 얼마예요?"
+    }
+  ]
+}

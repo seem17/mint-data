@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "it",
+  "native": "ko",
+  "name": "필수 단어",
+  "level": "A1",
+  "items": [
+    {
+      "id": "it_top300_ciao",
+      "term": "ciao",
+      "phonetic": "/ˈtʃa.o/",
+      "meaning": "안녕",
+      "example": "Ciao! Come stai oggi?"
+    },
+    {
+      "id": "it_top300_grazie",
+      "term": "grazie",
+      "phonetic": "/ˈɡrat.tsje/",
+      "meaning": "감사합니다, 고마워요",
+      "example": "Grazie per il tuo aiuto."
+    },
+    {
+      "id": "it_top300_buongiorno",
+      "term": "buongiorno",
+      "phonetic": "/bwonˈdʒor.no/",
+      "meaning": "좋은 아침이에요",
+      "example": "Buongiorno a tutti!"
+    },
+    {
+      "id": "it_top300_per_favore",
+      "term": "per favore",
+      "phonetic": "/per faˈvo.re/",
+      "meaning": "주세요, 부탁해요",
+      "example": "Un caffè, per favore."
+    },
+    {
+      "id": "it_top300_arrivederci",
+      "term": "arrivederci",
+      "phonetic": "/ar.ri.veˈder.tʃi/",
+      "meaning": "안녕히 가세요",
+      "example": "Arrivederci, a domani!"
+    },
+    {
+      "id": "it_top300_si",
+      "term": "sì",
+      "phonetic": "/si/",
+      "meaning": "네, 예",
+      "example": "Sì, sono d'accordo."
+    },
+    {
+      "id": "it_top300_no",
+      "term": "no",
+      "phonetic": "/nɔ/",
+      "meaning": "아니요",
+      "example": "No, adesso non ho tempo."
+    },
+    {
+      "id": "it_top300_amico",
+      "term": "l'amico",
+      "phonetic": "/laˈmi.ko/",
+      "meaning": "친구",
+      "example": "Lui è il mio migliore amico."
+    },
+    {
+      "id": "it_top300_tempo",
+      "term": "il tempo",
+      "phonetic": "/il ˈtɛm.po/",
+      "meaning": "시간, 날씨",
+      "example": "Il tempo passa molto in fretta."
+    },
+    {
+      "id": "it_top300_vita",
+      "term": "la vita",
+      "phonetic": "/la ˈvi.ta/",
+      "meaning": "삶, 인생",
+      "example": "La vita è un'avventura."
+    },
+    {
+      "id": "it_top300_casa",
+      "term": "la casa",
+      "phonetic": "/la ˈka.sa/",
+      "meaning": "집",
+      "example": "La nostra casa ha un piccolo giardino."
+    },
+    {
+      "id": "it_top300_acqua",
+      "term": "l'acqua",
+      "phonetic": "/ˈlak.kwa/",
+      "meaning": "물",
+      "example": "Bevo un bicchiere d'acqua fresca."
+    },
+    {
+      "id": "it_top300_cibo",
+      "term": "il cibo",
+      "phonetic": "/il ˈtʃi.bo/",
+      "meaning": "음식",
+      "example": "Il cibo qui è delizioso."
+    },
+    {
+      "id": "it_top300_lavoro",
+      "term": "il lavoro",
+      "phonetic": "/il laˈvo.ro/",
+      "meaning": "일, 직업",
+      "example": "Oggi ho molto lavoro."
+    },
+    {
+      "id": "it_top300_notte",
+      "term": "la notte",
+      "phonetic": "/la ˈnɔt.te/",
+      "meaning": "밤",
+      "example": "La notte era molto tranquilla."
+    }
+  ]
+}

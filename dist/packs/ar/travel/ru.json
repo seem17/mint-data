@@ -2,113 +2,113 @@
   "id": "travel",
   "learning": "ar",
   "native": "ru",
-  "name": "Travel",
+  "name": "Путешествия",
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "привет, здравствуйте",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "ar_travel_matar",
+      "term": "مطار",
+      "phonetic": "/ma.tˤaːr/",
+      "meaning": "аэропорт",
+      "example": "نصل إلى المطار في الساعة السادسة."
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "спасибо, благодарю",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "ar_travel_jawaz_safar",
+      "term": "جواز سفر",
+      "phonetic": "/ʒa.waːz sa.far/",
+      "meaning": "паспорт",
+      "example": "لا تنسَ جواز سفرك!"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "доброе утро",
-      "example": "Buenos días a todos."
+      "id": "ar_travel_tadhkira",
+      "term": "تذكرة",
+      "phonetic": "/taδ.ki.ra/",
+      "meaning": "билет",
+      "example": "اشتريت تذكرة القطار عبر الإنترنت."
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "пожалуйста",
-      "example": "Un café solo, por favor."
+      "id": "ar_travel_haqibat_safar",
+      "term": "حقيبة سفر",
+      "phonetic": "/ħa.qiː.bat sa.far/",
+      "meaning": "чемодан",
+      "example": "حقيبة سفري ثقيلة جدًا."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "до свидания, пока",
-      "example": "Adiós, nos vemos mañana."
+      "id": "ar_travel_rihla_jawwiyya",
+      "term": "رحلة جوية",
+      "phonetic": "/riħ.la ʒaw.wij.ja/",
+      "meaning": "рейс, полёт",
+      "example": "تأخرت رحلتنا الجوية ساعة."
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "да",
-      "example": "Sí, estoy de acuerdo."
+      "id": "ar_travel_mahatta",
+      "term": "محطة",
+      "phonetic": "/ma.ħatˤ.tˤa/",
+      "meaning": "вокзал, станция",
+      "example": "المحطة قريبة من الفندق."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "нет",
-      "example": "No, no tengo tiempo ahora."
+      "id": "ar_travel_kharita",
+      "term": "خريطة",
+      "phonetic": "/xa.riː.tˤa/",
+      "meaning": "карта",
+      "example": "هل يمكنك أن تريني على الخريطة؟"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "друг",
-      "example": "Él es mi mejor amigo."
+      "id": "ar_travel_shari",
+      "term": "شارع",
+      "phonetic": "/ʃaː.riʕ/",
+      "meaning": "улица",
+      "example": "المتحف في هذا الشارع."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "время, погода",
-      "example": "El tiempo pasa muy rápido."
+      "id": "ar_travel_yasar",
+      "term": "يسار",
+      "phonetic": "/ja.saːr/",
+      "meaning": "налево, слева",
+      "example": "انعطف يسارًا عند الزاوية التالية."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "жизнь",
-      "example": "La vida es una aventura."
+      "id": "ar_travel_yamin",
+      "term": "يمين",
+      "phonetic": "/ja.miːn/",
+      "meaning": "направо, справа",
+      "example": "البنك على اليمين."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "дом",
-      "example": "Mi casa tiene un jardín."
+      "id": "ar_travel_ghurfa",
+      "term": "غرفة",
+      "phonetic": "/ɣur.fa/",
+      "meaning": "комната, номер",
+      "example": "غرفتنا تطل على البحر."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "вода",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "ar_travel_miftah",
+      "term": "مفتاح",
+      "phonetic": "/mif.taːħ/",
+      "meaning": "ключ",
+      "example": "فقدت مفتاح غرفتي."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "еда, пища",
-      "example": "La comida española es deliciosa."
+      "id": "ar_travel_futur",
+      "term": "فطور",
+      "phonetic": "/fu.tˤuːr/",
+      "meaning": "завтрак",
+      "example": "يُقدَّم الفطور من الساعة السابعة."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "работа",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "ar_travel_ayna",
+      "term": "أين…؟",
+      "phonetic": "/ʔaj.na/",
+      "meaning": "Где…?",
+      "example": "أين أقرب موقف للحافلات؟"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "ночь, вечер",
-      "example": "Buenas noches, que descanses."
+      "id": "ar_travel_bikam",
+      "term": "بكم؟",
+      "phonetic": "/bi.kam/",
+      "meaning": "Сколько стоит?",
+      "example": "بكم هذه التذكرة؟"
     }
   ]
 }

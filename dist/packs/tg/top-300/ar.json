@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "tg",
+  "native": "ar",
+  "name": "الأساسيات",
+  "level": "A1",
+  "items": [
+    {
+      "id": "tg_top300_salom",
+      "term": "салом",
+      "phonetic": "/sɑˈlɔm/",
+      "meaning": "مرحبًا",
+      "example": "Салом! Имрӯз аҳволатон чӣ хел?"
+    },
+    {
+      "id": "tg_top300_tashakkur",
+      "term": "ташаккур",
+      "phonetic": "/tɑʃɑkˈkur/",
+      "meaning": "شكرًا",
+      "example": "Барои ёриатон ташаккур."
+    },
+    {
+      "id": "tg_top300_subh_ba_khayr",
+      "term": "субҳ ба хайр",
+      "phonetic": "/subh bɑ χɑjr/",
+      "meaning": "صباح الخير",
+      "example": "Субҳ ба хайр, дӯстон!"
+    },
+    {
+      "id": "tg_top300_iltimos",
+      "term": "илтимос",
+      "phonetic": "/iltiˈmɔs/",
+      "meaning": "من فضلك",
+      "example": "Як қаҳва, илтимос."
+    },
+    {
+      "id": "tg_top300_khayr",
+      "term": "хайр",
+      "phonetic": "/χɑjr/",
+      "meaning": "مع السلامة",
+      "example": "Хайр, то фардо!"
+    },
+    {
+      "id": "tg_top300_ha",
+      "term": "ҳа",
+      "phonetic": "/hɑ/",
+      "meaning": "نعم",
+      "example": "Ҳа, ман розӣ ҳастам."
+    },
+    {
+      "id": "tg_top300_ne",
+      "term": "не",
+      "phonetic": "/nɛ/",
+      "meaning": "لا",
+      "example": "Не, ҳозир вақт надорам."
+    },
+    {
+      "id": "tg_top300_dust",
+      "term": "дӯст",
+      "phonetic": "/dɵst/",
+      "meaning": "صديق",
+      "example": "Ӯ дӯсти беҳтарини ман аст."
+    },
+    {
+      "id": "tg_top300_vaqt",
+      "term": "вақт",
+      "phonetic": "/vɑqt/",
+      "meaning": "وقت",
+      "example": "Вақт хеле зуд мегузарад."
+    },
+    {
+      "id": "tg_top300_zindagi",
+      "term": "зиндагӣ",
+      "phonetic": "/zindɑˈɡi/",
+      "meaning": "حياة",
+      "example": "Зиндагӣ зебост."
+    },
+    {
+      "id": "tg_top300_khona",
+      "term": "хона",
+      "phonetic": "/χɔˈnɑ/",
+      "meaning": "بيت، منزل",
+      "example": "Хонаи мо боғчаи хурд дорад."
+    },
+    {
+      "id": "tg_top300_ob",
+      "term": "об",
+      "phonetic": "/ɔb/",
+      "meaning": "ماء",
+      "example": "Ман як стакан оби хунук менӯшам."
+    },
+    {
+      "id": "tg_top300_khurok",
+      "term": "хӯрок",
+      "phonetic": "/χɵˈrɔk/",
+      "meaning": "طعام",
+      "example": "Хӯроки ин ҷо хеле болаззат аст."
+    },
+    {
+      "id": "tg_top300_kor",
+      "term": "кор",
+      "phonetic": "/kɔr/",
+      "meaning": "عمل، وظيفة",
+      "example": "Имрӯз кори ман бисёр аст."
+    },
+    {
+      "id": "tg_top300_shab",
+      "term": "шаб",
+      "phonetic": "/ʃɑb/",
+      "meaning": "ليل",
+      "example": "Шаб хеле ором буд."
+    }
+  ]
+}

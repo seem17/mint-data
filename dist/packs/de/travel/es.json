@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "de",
+  "native": "es",
+  "name": "Viajes",
+  "level": "A2",
+  "items": [
+    {
+      "id": "de_travel_flughafen",
+      "term": "der Flughafen",
+      "phonetic": "/deːɐ̯ ˈfluːkˌhaːfn̩/",
+      "meaning": "aeropuerto",
+      "example": "Wir kommen um sechs am Flughafen an."
+    },
+    {
+      "id": "de_travel_reisepass",
+      "term": "der Reisepass",
+      "phonetic": "/deːɐ̯ ˈʁaɪ̯zəˌpas/",
+      "meaning": "pasaporte",
+      "example": "Vergiss deinen Reisepass nicht!"
+    },
+    {
+      "id": "de_travel_fahrkarte",
+      "term": "die Fahrkarte",
+      "phonetic": "/diː ˈfaːɐ̯ˌkaʁtə/",
+      "meaning": "billete",
+      "example": "Ich habe die Fahrkarte online gekauft."
+    },
+    {
+      "id": "de_travel_koffer",
+      "term": "der Koffer",
+      "phonetic": "/deːɐ̯ ˈkɔfɐ/",
+      "meaning": "maleta",
+      "example": "Mein Koffer ist sehr schwer."
+    },
+    {
+      "id": "de_travel_flug",
+      "term": "der Flug",
+      "phonetic": "/deːɐ̯ fluːk/",
+      "meaning": "vuelo",
+      "example": "Unser Flug hat eine Stunde Verspätung."
+    },
+    {
+      "id": "de_travel_bahnhof",
+      "term": "der Bahnhof",
+      "phonetic": "/deːɐ̯ ˈbaːnˌhoːf/",
+      "meaning": "estación",
+      "example": "Der Bahnhof ist in der Nähe des Hotels."
+    },
+    {
+      "id": "de_travel_karte",
+      "term": "die Karte",
+      "phonetic": "/diː ˈkaʁtə/",
+      "meaning": "mapa",
+      "example": "Können Sie mir das auf der Karte zeigen?"
+    },
+    {
+      "id": "de_travel_strasse",
+      "term": "die Straße",
+      "phonetic": "/diː ˈʃtʁaːsə/",
+      "meaning": "calle",
+      "example": "Das Museum ist in dieser Straße."
+    },
+    {
+      "id": "de_travel_links",
+      "term": "links",
+      "phonetic": "/lɪŋks/",
+      "meaning": "izquierda",
+      "example": "Biegen Sie an der nächsten Ecke links ab."
+    },
+    {
+      "id": "de_travel_rechts",
+      "term": "rechts",
+      "phonetic": "/ʁɛçts/",
+      "meaning": "derecha",
+      "example": "Die Bank ist auf der rechten Seite."
+    },
+    {
+      "id": "de_travel_zimmer",
+      "term": "das Zimmer",
+      "phonetic": "/das ˈt͡sɪmɐ/",
+      "meaning": "habitación",
+      "example": "Unser Zimmer hat Blick aufs Meer."
+    },
+    {
+      "id": "de_travel_schluessel",
+      "term": "der Schlüssel",
+      "phonetic": "/deːɐ̯ ˈʃlʏsl̩/",
+      "meaning": "llave",
+      "example": "Ich habe meinen Zimmerschlüssel verloren."
+    },
+    {
+      "id": "de_travel_fruehstueck",
+      "term": "das Frühstück",
+      "phonetic": "/das ˈfʁyːˌʃtʏk/",
+      "meaning": "desayuno",
+      "example": "Das Frühstück gibt es ab sieben Uhr."
+    },
+    {
+      "id": "de_travel_wo_ist",
+      "term": "Wo ist…?",
+      "phonetic": "/voː ɪst/",
+      "meaning": "¿Dónde está…?",
+      "example": "Wo ist die nächste Bushaltestelle?"
+    },
+    {
+      "id": "de_travel_was_kostet_das",
+      "term": "Was kostet das?",
+      "phonetic": "/vas ˈkɔstət das/",
+      "meaning": "¿Cuánto cuesta?",
+      "example": "Was kostet diese Fahrkarte?"
+    }
+  ]
+}

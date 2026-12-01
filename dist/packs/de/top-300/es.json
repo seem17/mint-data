@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "de",
+  "native": "es",
+  "name": "Lo esencial",
+  "level": "A1",
+  "items": [
+    {
+      "id": "de_top300_hallo",
+      "term": "hallo",
+      "phonetic": "/haˈloː/",
+      "meaning": "hola",
+      "example": "Hallo! Wie geht es dir heute?"
+    },
+    {
+      "id": "de_top300_danke",
+      "term": "danke",
+      "phonetic": "/ˈdaŋkə/",
+      "meaning": "gracias",
+      "example": "Danke für deine Hilfe."
+    },
+    {
+      "id": "de_top300_guten_morgen",
+      "term": "guten Morgen",
+      "phonetic": "/ˈɡuːtn̩ ˈmɔʁɡn̩/",
+      "meaning": "buenos días",
+      "example": "Guten Morgen, alle zusammen!"
+    },
+    {
+      "id": "de_top300_bitte",
+      "term": "bitte",
+      "phonetic": "/ˈbɪtə/",
+      "meaning": "por favor",
+      "example": "Einen Kaffee, bitte."
+    },
+    {
+      "id": "de_top300_auf_wiedersehen",
+      "term": "auf Wiedersehen",
+      "phonetic": "/aʊ̯f ˈviːdɐˌzeːən/",
+      "meaning": "adiós",
+      "example": "Auf Wiedersehen und bis morgen!"
+    },
+    {
+      "id": "de_top300_ja",
+      "term": "ja",
+      "phonetic": "/jaː/",
+      "meaning": "sí",
+      "example": "Ja, ich bin einverstanden."
+    },
+    {
+      "id": "de_top300_nein",
+      "term": "nein",
+      "phonetic": "/naɪ̯n/",
+      "meaning": "no",
+      "example": "Nein, ich habe jetzt keine Zeit."
+    },
+    {
+      "id": "de_top300_freund",
+      "term": "der Freund",
+      "phonetic": "/deːɐ̯ fʁɔʏ̯nt/",
+      "meaning": "amigo",
+      "example": "Er ist mein bester Freund."
+    },
+    {
+      "id": "de_top300_zeit",
+      "term": "die Zeit",
+      "phonetic": "/diː t͡saɪ̯t/",
+      "meaning": "tiempo",
+      "example": "Die Zeit vergeht sehr schnell."
+    },
+    {
+      "id": "de_top300_leben",
+      "term": "das Leben",
+      "phonetic": "/das ˈleːbn̩/",
+      "meaning": "vida",
+      "example": "Das Leben ist ein Abenteuer."
+    },
+    {
+      "id": "de_top300_haus",
+      "term": "das Haus",
+      "phonetic": "/das haʊ̯s/",
+      "meaning": "casa",
+      "example": "Unser Haus hat einen kleinen Garten."
+    },
+    {
+      "id": "de_top300_wasser",
+      "term": "das Wasser",
+      "phonetic": "/das ˈvasɐ/",
+      "meaning": "agua",
+      "example": "Ich trinke ein Glas kaltes Wasser."
+    },
+    {
+      "id": "de_top300_essen",
+      "term": "das Essen",
+      "phonetic": "/das ˈɛsn̩/",
+      "meaning": "comida",
+      "example": "Das Essen hier ist sehr lecker."
+    },
+    {
+      "id": "de_top300_arbeit",
+      "term": "die Arbeit",
+      "phonetic": "/diː ˈaʁbaɪ̯t/",
+      "meaning": "trabajo",
+      "example": "Ich habe heute viel Arbeit."
+    },
+    {
+      "id": "de_top300_nacht",
+      "term": "die Nacht",
+      "phonetic": "/diː naxt/",
+      "meaning": "noche",
+      "example": "Die Nacht war sehr ruhig."
+    }
+  ]
+}

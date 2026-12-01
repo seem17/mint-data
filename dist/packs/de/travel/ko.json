@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "de",
+  "native": "ko",
+  "name": "여행",
+  "level": "A2",
+  "items": [
+    {
+      "id": "de_travel_flughafen",
+      "term": "der Flughafen",
+      "phonetic": "/deːɐ̯ ˈfluːkˌhaːfn̩/",
+      "meaning": "공항",
+      "example": "Wir kommen um sechs am Flughafen an."
+    },
+    {
+      "id": "de_travel_reisepass",
+      "term": "der Reisepass",
+      "phonetic": "/deːɐ̯ ˈʁaɪ̯zəˌpas/",
+      "meaning": "여권",
+      "example": "Vergiss deinen Reisepass nicht!"
+    },
+    {
+      "id": "de_travel_fahrkarte",
+      "term": "die Fahrkarte",
+      "phonetic": "/diː ˈfaːɐ̯ˌkaʁtə/",
+      "meaning": "표, 티켓",
+      "example": "Ich habe die Fahrkarte online gekauft."
+    },
+    {
+      "id": "de_travel_koffer",
+      "term": "der Koffer",
+      "phonetic": "/deːɐ̯ ˈkɔfɐ/",
+      "meaning": "여행 가방",
+      "example": "Mein Koffer ist sehr schwer."
+    },
+    {
+      "id": "de_travel_flug",
+      "term": "der Flug",
+      "phonetic": "/deːɐ̯ fluːk/",
+      "meaning": "항공편",
+      "example": "Unser Flug hat eine Stunde Verspätung."
+    },
+    {
+      "id": "de_travel_bahnhof",
+      "term": "der Bahnhof",
+      "phonetic": "/deːɐ̯ ˈbaːnˌhoːf/",
+      "meaning": "역",
+      "example": "Der Bahnhof ist in der Nähe des Hotels."
+    },
+    {
+      "id": "de_travel_karte",
+      "term": "die Karte",
+      "phonetic": "/diː ˈkaʁtə/",
+      "meaning": "지도",
+      "example": "Können Sie mir das auf der Karte zeigen?"
+    },
+    {
+      "id": "de_travel_strasse",
+      "term": "die Straße",
+      "phonetic": "/diː ˈʃtʁaːsə/",
+      "meaning": "거리, 길",
+      "example": "Das Museum ist in dieser Straße."
+    },
+    {
+      "id": "de_travel_links",
+      "term": "links",
+      "phonetic": "/lɪŋks/",
+      "meaning": "왼쪽",
+      "example": "Biegen Sie an der nächsten Ecke links ab."
+    },
+    {
+      "id": "de_travel_rechts",
+      "term": "rechts",
+      "phonetic": "/ʁɛçts/",
+      "meaning": "오른쪽",
+      "example": "Die Bank ist auf der rechten Seite."
+    },
+    {
+      "id": "de_travel_zimmer",
+      "term": "das Zimmer",
+      "phonetic": "/das ˈt͡sɪmɐ/",
+      "meaning": "방",
+      "example": "Unser Zimmer hat Blick aufs Meer."
+    },
+    {
+      "id": "de_travel_schluessel",
+      "term": "der Schlüssel",
+      "phonetic": "/deːɐ̯ ˈʃlʏsl̩/",
+      "meaning": "열쇠",
+      "example": "Ich habe meinen Zimmerschlüssel verloren."
+    },
+    {
+      "id": "de_travel_fruehstueck",
+      "term": "das Frühstück",
+      "phonetic": "/das ˈfʁyːˌʃtʏk/",
+      "meaning": "아침 식사",
+      "example": "Das Frühstück gibt es ab sieben Uhr."
+    },
+    {
+      "id": "de_travel_wo_ist",
+      "term": "Wo ist…?",
+      "phonetic": "/voː ɪst/",
+      "meaning": "…어디예요?",
+      "example": "Wo ist die nächste Bushaltestelle?"
+    },
+    {
+      "id": "de_travel_was_kostet_das",
+      "term": "Was kostet das?",
+      "phonetic": "/vas ˈkɔstət das/",
+      "meaning": "얼마예요?",
+      "example": "Was kostet diese Fahrkarte?"
+    }
+  ]
+}

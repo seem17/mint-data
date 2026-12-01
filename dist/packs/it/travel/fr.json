@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "it",
+  "native": "fr",
+  "name": "Voyage",
+  "level": "A2",
+  "items": [
+    {
+      "id": "it_travel_aeroporto",
+      "term": "l'aeroporto",
+      "phonetic": "/la.e.roˈpɔr.to/",
+      "meaning": "aéroport",
+      "example": "Arriviamo all'aeroporto alle sei."
+    },
+    {
+      "id": "it_travel_passaporto",
+      "term": "il passaporto",
+      "phonetic": "/il pas.saˈpɔr.to/",
+      "meaning": "passeport",
+      "example": "Non dimenticare il passaporto!"
+    },
+    {
+      "id": "it_travel_biglietto",
+      "term": "il biglietto",
+      "phonetic": "/il biʎˈʎet.to/",
+      "meaning": "billet",
+      "example": "Ho comprato il biglietto del treno online."
+    },
+    {
+      "id": "it_travel_valigia",
+      "term": "la valigia",
+      "phonetic": "/la vaˈli.dʒa/",
+      "meaning": "valise",
+      "example": "La mia valigia è molto pesante."
+    },
+    {
+      "id": "it_travel_volo",
+      "term": "il volo",
+      "phonetic": "/il ˈvo.lo/",
+      "meaning": "vol",
+      "example": "Il nostro volo ha un'ora di ritardo."
+    },
+    {
+      "id": "it_travel_stazione",
+      "term": "la stazione",
+      "phonetic": "/la statˈtsjo.ne/",
+      "meaning": "gare",
+      "example": "La stazione è vicino all'albergo."
+    },
+    {
+      "id": "it_travel_mappa",
+      "term": "la mappa",
+      "phonetic": "/la ˈmap.pa/",
+      "meaning": "carte, plan",
+      "example": "Me lo può mostrare sulla mappa?"
+    },
+    {
+      "id": "it_travel_strada",
+      "term": "la strada",
+      "phonetic": "/la ˈstra.da/",
+      "meaning": "rue",
+      "example": "Il museo è in questa strada."
+    },
+    {
+      "id": "it_travel_a_sinistra",
+      "term": "a sinistra",
+      "phonetic": "/a siˈni.stra/",
+      "meaning": "à gauche",
+      "example": "Giri a sinistra al prossimo incrocio."
+    },
+    {
+      "id": "it_travel_a_destra",
+      "term": "a destra",
+      "phonetic": "/a ˈdɛ.stra/",
+      "meaning": "à droite",
+      "example": "La banca è a destra."
+    },
+    {
+      "id": "it_travel_camera",
+      "term": "la camera",
+      "phonetic": "/la ˈka.me.ra/",
+      "meaning": "chambre",
+      "example": "La nostra camera ha vista sul mare."
+    },
+    {
+      "id": "it_travel_chiave",
+      "term": "la chiave",
+      "phonetic": "/la ˈkja.ve/",
+      "meaning": "clé",
+      "example": "Ho perso la chiave della camera."
+    },
+    {
+      "id": "it_travel_colazione",
+      "term": "la colazione",
+      "phonetic": "/la ko.latˈtsjo.ne/",
+      "meaning": "petit-déjeuner",
+      "example": "La colazione è servita dalle sette."
+    },
+    {
+      "id": "it_travel_dove",
+      "term": "Dov'è…?",
+      "phonetic": "/doˈvɛ/",
+      "meaning": "Où est… ?",
+      "example": "Dov'è la fermata dell'autobus più vicina?"
+    },
+    {
+      "id": "it_travel_quanto_costa",
+      "term": "Quanto costa?",
+      "phonetic": "/ˈkwan.to ˈkɔ.sta/",
+      "meaning": "Combien ça coûte ?",
+      "example": "Quanto costa questo biglietto?"
+    }
+  ]
+}

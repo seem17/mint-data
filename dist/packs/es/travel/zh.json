@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "es",
+  "native": "zh",
+  "name": "旅行",
+  "level": "A2",
+  "items": [
+    {
+      "id": "es_travel_aeropuerto",
+      "term": "el aeropuerto",
+      "phonetic": "/el a.e.ɾoˈpweɾ.to/",
+      "meaning": "机场",
+      "example": "Llegamos al aeropuerto a las seis."
+    },
+    {
+      "id": "es_travel_pasaporte",
+      "term": "el pasaporte",
+      "phonetic": "/el pa.saˈpoɾ.te/",
+      "meaning": "护照",
+      "example": "¡No olvides tu pasaporte!"
+    },
+    {
+      "id": "es_travel_billete",
+      "term": "el billete",
+      "phonetic": "/el biˈʎe.te/",
+      "meaning": "票",
+      "example": "Compré un billete de tren por internet."
+    },
+    {
+      "id": "es_travel_maleta",
+      "term": "la maleta",
+      "phonetic": "/la maˈle.ta/",
+      "meaning": "行李箱",
+      "example": "Mi maleta pesa mucho."
+    },
+    {
+      "id": "es_travel_vuelo",
+      "term": "el vuelo",
+      "phonetic": "/el ˈbwe.lo/",
+      "meaning": "航班",
+      "example": "Nuestro vuelo lleva una hora de retraso."
+    },
+    {
+      "id": "es_travel_estacion",
+      "term": "la estación",
+      "phonetic": "/la es.taˈθjon/",
+      "meaning": "车站",
+      "example": "La estación está cerca del hotel."
+    },
+    {
+      "id": "es_travel_mapa",
+      "term": "el mapa",
+      "phonetic": "/el ˈma.pa/",
+      "meaning": "地图",
+      "example": "¿Me lo puede mostrar en el mapa?"
+    },
+    {
+      "id": "es_travel_calle",
+      "term": "la calle",
+      "phonetic": "/la ˈka.ʎe/",
+      "meaning": "街道",
+      "example": "El museo está en esta calle."
+    },
+    {
+      "id": "es_travel_izquierda",
+      "term": "a la izquierda",
+      "phonetic": "/a la iθˈkjeɾ.ða/",
+      "meaning": "左边",
+      "example": "Gire a la izquierda en la próxima esquina."
+    },
+    {
+      "id": "es_travel_derecha",
+      "term": "a la derecha",
+      "phonetic": "/a la deˈɾe.tʃa/",
+      "meaning": "右边",
+      "example": "El banco está a la derecha."
+    },
+    {
+      "id": "es_travel_habitacion",
+      "term": "la habitación",
+      "phonetic": "/la a.βi.taˈθjon/",
+      "meaning": "房间",
+      "example": "Nuestra habitación tiene vista al mar."
+    },
+    {
+      "id": "es_travel_llave",
+      "term": "la llave",
+      "phonetic": "/la ˈʎa.βe/",
+      "meaning": "钥匙",
+      "example": "Perdí la llave de mi habitación."
+    },
+    {
+      "id": "es_travel_desayuno",
+      "term": "el desayuno",
+      "phonetic": "/el de.saˈʝu.no/",
+      "meaning": "早餐",
+      "example": "El desayuno se sirve desde las siete."
+    },
+    {
+      "id": "es_travel_donde_esta",
+      "term": "¿Dónde está…?",
+      "phonetic": "/ˈdon.de esˈta/",
+      "meaning": "…在哪儿？",
+      "example": "¿Dónde está la parada de autobús más cercana?"
+    },
+    {
+      "id": "es_travel_cuanto_cuesta",
+      "term": "¿Cuánto cuesta?",
+      "phonetic": "/ˈkwan.to ˈkwes.ta/",
+      "meaning": "多少钱？",
+      "example": "¿Cuánto cuesta este billete?"
+    }
+  ]
+}

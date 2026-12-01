@@ -6,109 +6,109 @@
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "tg_top300_salom",
+      "term": "салом",
+      "phonetic": "/sɑˈlɔm/",
       "meaning": "hello, hi",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "Салом! Имрӯз аҳволатон чӣ хел?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "tg_top300_tashakkur",
+      "term": "ташаккур",
+      "phonetic": "/tɑʃɑkˈkur/",
       "meaning": "thank you, thanks",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "Барои ёриатон ташаккур."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "tg_top300_subh_ba_khayr",
+      "term": "субҳ ба хайр",
+      "phonetic": "/subh bɑ χɑjr/",
       "meaning": "good morning",
-      "example": "Buenos días a todos."
+      "example": "Субҳ ба хайр, дӯстон!"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "tg_top300_iltimos",
+      "term": "илтимос",
+      "phonetic": "/iltiˈmɔs/",
       "meaning": "please",
-      "example": "Un café solo, por favor."
+      "example": "Як қаҳва, илтимос."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "tg_top300_khayr",
+      "term": "хайр",
+      "phonetic": "/χɑjr/",
       "meaning": "goodbye, bye",
-      "example": "Adiós, nos vemos mañana."
+      "example": "Хайр, то фардо!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "tg_top300_ha",
+      "term": "ҳа",
+      "phonetic": "/hɑ/",
       "meaning": "yes",
-      "example": "Sí, estoy de acuerdo."
+      "example": "Ҳа, ман розӣ ҳастам."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "tg_top300_ne",
+      "term": "не",
+      "phonetic": "/nɛ/",
       "meaning": "no",
-      "example": "No, no tengo tiempo ahora."
+      "example": "Не, ҳозир вақт надорам."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "tg_top300_dust",
+      "term": "дӯст",
+      "phonetic": "/dɵst/",
       "meaning": "friend",
-      "example": "Él es mi mejor amigo."
+      "example": "Ӯ дӯсти беҳтарини ман аст."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "time, weather",
-      "example": "El tiempo pasa muy rápido."
+      "id": "tg_top300_vaqt",
+      "term": "вақт",
+      "phonetic": "/vɑqt/",
+      "meaning": "time",
+      "example": "Вақт хеле зуд мегузарад."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "tg_top300_zindagi",
+      "term": "зиндагӣ",
+      "phonetic": "/zindɑˈɡi/",
       "meaning": "life",
-      "example": "La vida es una aventura."
+      "example": "Зиндагӣ зебост."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "tg_top300_khona",
+      "term": "хона",
+      "phonetic": "/χɔˈnɑ/",
       "meaning": "house, home",
-      "example": "Mi casa tiene un jardín."
+      "example": "Хонаи мо боғчаи хурд дорад."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "tg_top300_ob",
+      "term": "об",
+      "phonetic": "/ɔb/",
       "meaning": "water",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "Ман як стакан оби хунук менӯшам."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "food, meal",
-      "example": "La comida española es deliciosa."
+      "id": "tg_top300_khurok",
+      "term": "хӯрок",
+      "phonetic": "/χɵˈrɔk/",
+      "meaning": "food",
+      "example": "Хӯроки ин ҷо хеле болаззат аст."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "tg_top300_kor",
+      "term": "кор",
+      "phonetic": "/kɔr/",
       "meaning": "work, job",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "Имрӯз кори ман бисёр аст."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "night, evening",
-      "example": "Buenas noches, que descanses."
+      "id": "tg_top300_shab",
+      "term": "шаб",
+      "phonetic": "/ʃɑb/",
+      "meaning": "night",
+      "example": "Шаб хеле ором буд."
     }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "es",
+  "native": "zh",
+  "name": "基础词汇",
+  "level": "A1",
+  "items": [
+    {
+      "id": "es_top300_hola",
+      "term": "hola",
+      "phonetic": "/ˈo.la/",
+      "meaning": "你好",
+      "example": "¡Hola! ¿Cómo estás hoy?"
+    },
+    {
+      "id": "es_top300_gracias",
+      "term": "gracias",
+      "phonetic": "/ˈɡɾa.θjas/",
+      "meaning": "谢谢",
+      "example": "Muchas gracias por tu ayuda."
+    },
+    {
+      "id": "es_top300_buenos_dias",
+      "term": "buenos días",
+      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "meaning": "早上好",
+      "example": "Buenos días a todos."
+    },
+    {
+      "id": "es_top300_por_favor",
+      "term": "por favor",
+      "phonetic": "/poɾ faˈβoɾ/",
+      "meaning": "请",
+      "example": "Un café solo, por favor."
+    },
+    {
+      "id": "es_top300_adios",
+      "term": "adiós",
+      "phonetic": "/aˈðjos/",
+      "meaning": "再见",
+      "example": "Adiós, nos vemos mañana."
+    },
+    {
+      "id": "es_top300_si",
+      "term": "sí",
+      "phonetic": "/si/",
+      "meaning": "是的，对",
+      "example": "Sí, estoy de acuerdo."
+    },
+    {
+      "id": "es_top300_no",
+      "term": "no",
+      "phonetic": "/no/",
+      "meaning": "不，不是",
+      "example": "No, no tengo tiempo ahora."
+    },
+    {
+      "id": "es_top300_amigo",
+      "term": "el amigo",
+      "phonetic": "/el aˈmi.ɣo/",
+      "meaning": "朋友",
+      "example": "Él es mi mejor amigo."
+    },
+    {
+      "id": "es_top300_tiempo",
+      "term": "el tiempo",
+      "phonetic": "/el ˈtjem.po/",
+      "meaning": "时间，天气",
+      "example": "El tiempo pasa muy rápido."
+    },
+    {
+      "id": "es_top300_vida",
+      "term": "la vida",
+      "phonetic": "/la ˈβi.ða/",
+      "meaning": "生活，生命",
+      "example": "La vida es una aventura."
+    },
+    {
+      "id": "es_top300_casa",
+      "term": "la casa",
+      "phonetic": "/la ˈka.sa/",
+      "meaning": "家，房子",
+      "example": "Mi casa tiene un jardín."
+    },
+    {
+      "id": "es_top300_agua",
+      "term": "el agua",
+      "phonetic": "/el ˈa.ɣwa/",
+      "meaning": "水",
+      "example": "Bebo un vaso de agua fresca."
+    },
+    {
+      "id": "es_top300_comida",
+      "term": "la comida",
+      "phonetic": "/la koˈmi.ða/",
+      "meaning": "食物，饭菜",
+      "example": "La comida española es deliciosa."
+    },
+    {
+      "id": "es_top300_trabajo",
+      "term": "el trabajo",
+      "phonetic": "/el tɾaˈβa.xo/",
+      "meaning": "工作",
+      "example": "Tengo mucho trabajo hoy."
+    },
+    {
+      "id": "es_top300_noche",
+      "term": "la noche",
+      "phonetic": "/la ˈno.tʃe/",
+      "meaning": "晚上，夜晚",
+      "example": "Buenas noches, que descanses."
+    }
+  ]
+}

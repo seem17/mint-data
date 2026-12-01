@@ -2,113 +2,113 @@
   "id": "top-300",
   "learning": "zh",
   "native": "uz",
-  "name": "Essentials",
+  "name": "Asosiy so'zlar",
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "zh_top300_ni_hao",
+      "term": "你好",
+      "phonetic": "/ni˨˩˦ xɑʊ˨˩˦/",
       "meaning": "salom",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "你好！你今天怎么样？"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "zh_top300_xiexie",
+      "term": "谢谢",
+      "phonetic": "/ɕjɛ˥˩ ɕjɛ/",
       "meaning": "rahmat, tashakkur",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "谢谢你的帮助。"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "zh_top300_zaoshang_hao",
+      "term": "早上好",
+      "phonetic": "/tsɑʊ˨˩˦ ʂɑŋ xɑʊ˨˩˦/",
       "meaning": "xayrli tong",
-      "example": "Buenos días a todos."
+      "example": "大家早上好！"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "zh_top300_qing",
+      "term": "请",
+      "phonetic": "/tɕʰiŋ˨˩˦/",
       "meaning": "iltimos",
-      "example": "Un café solo, por favor."
+      "example": "请给我一杯咖啡。"
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "zh_top300_zaijian",
+      "term": "再见",
+      "phonetic": "/tsaɪ˥˩ tɕjɛn˥˩/",
       "meaning": "xayr, ko'rishguncha",
-      "example": "Adiós, nos vemos mañana."
+      "example": "再见，明天见！"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "zh_top300_shi_de",
+      "term": "是的",
+      "phonetic": "/ʂʐ̩˥˩ tə/",
       "meaning": "ha",
-      "example": "Sí, estoy de acuerdo."
+      "example": "是的，我同意。"
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "yo'q",
-      "example": "No, no tengo tiempo ahora."
+      "id": "zh_top300_bu",
+      "term": "不",
+      "phonetic": "/pu˥˩/",
+      "meaning": "yo'q, emas",
+      "example": "不，我现在没有时间。"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "zh_top300_pengyou",
+      "term": "朋友",
+      "phonetic": "/pʰəŋ˧˥ joʊ/",
       "meaning": "do'st",
-      "example": "Él es mi mejor amigo."
+      "example": "他是我最好的朋友。"
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "vaqt, ob-havo",
-      "example": "El tiempo pasa muy rápido."
+      "id": "zh_top300_shijian",
+      "term": "时间",
+      "phonetic": "/ʂʐ̩˧˥ tɕjɛn˥/",
+      "meaning": "vaqt",
+      "example": "时间过得真快。"
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "zh_top300_shenghuo",
+      "term": "生活",
+      "phonetic": "/ʂəŋ˥ xwɔ˧˥/",
       "meaning": "hayot",
-      "example": "La vida es una aventura."
+      "example": "生活是一场冒险。"
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "uy",
-      "example": "Mi casa tiene un jardín."
+      "id": "zh_top300_jia",
+      "term": "家",
+      "phonetic": "/tɕja˥/",
+      "meaning": "uy, oila",
+      "example": "我家有一个小花园。"
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "zh_top300_shui",
+      "term": "水",
+      "phonetic": "/ʂweɪ˨˩˦/",
       "meaning": "suv",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "我喝一杯凉水。"
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "ovqat, taom",
-      "example": "La comida española es deliciosa."
+      "id": "zh_top300_shiwu",
+      "term": "食物",
+      "phonetic": "/ʂʐ̩˧˥ u˥˩/",
+      "meaning": "ovqat",
+      "example": "这里的食物很好吃。"
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "zh_top300_gongzuo",
+      "term": "工作",
+      "phonetic": "/kʊŋ˥ tswɔ˥˩/",
       "meaning": "ish, mehnat",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "我今天有很多工作。"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
+      "id": "zh_top300_wanshang",
+      "term": "晚上",
+      "phonetic": "/wan˨˩˦ ʂɑŋ/",
       "meaning": "tun, kecha",
-      "example": "Buenas noches, que descanses."
+      "example": "晚上很安静。"
     }
   ]
 }

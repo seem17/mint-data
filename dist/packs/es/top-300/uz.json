@@ -2,7 +2,7 @@
   "id": "top-300",
   "learning": "es",
   "native": "uz",
-  "name": "Essentials",
+  "name": "Asosiy so'zlar",
   "level": "A1",
   "items": [
     {
@@ -57,56 +57,56 @@
     {
       "id": "es_top300_amigo",
       "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "phonetic": "/el aˈmi.ɣo/",
       "meaning": "do'st",
       "example": "Él es mi mejor amigo."
     },
     {
       "id": "es_top300_tiempo",
       "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
+      "phonetic": "/el ˈtjem.po/",
       "meaning": "vaqt, ob-havo",
       "example": "El tiempo pasa muy rápido."
     },
     {
       "id": "es_top300_vida",
       "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "phonetic": "/la ˈβi.ða/",
       "meaning": "hayot",
       "example": "La vida es una aventura."
     },
     {
       "id": "es_top300_casa",
       "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "phonetic": "/la ˈka.sa/",
       "meaning": "uy",
       "example": "Mi casa tiene un jardín."
     },
     {
       "id": "es_top300_agua",
       "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "phonetic": "/el ˈa.ɣwa/",
       "meaning": "suv",
       "example": "Bebo un vaso de agua fresca."
     },
     {
       "id": "es_top300_comida",
       "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
+      "phonetic": "/la koˈmi.ða/",
       "meaning": "ovqat, taom",
       "example": "La comida española es deliciosa."
     },
     {
       "id": "es_top300_trabajo",
       "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "phonetic": "/el tɾaˈβa.xo/",
       "meaning": "ish, mehnat",
       "example": "Tengo mucho trabajo hoy."
     },
     {
       "id": "es_top300_noche",
       "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
+      "phonetic": "/la ˈno.tʃe/",
       "meaning": "tun, kecha",
       "example": "Buenas noches, que descanses."
     }

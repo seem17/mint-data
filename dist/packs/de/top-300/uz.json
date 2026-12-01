@@ -2,113 +2,113 @@
   "id": "top-300",
   "learning": "de",
   "native": "uz",
-  "name": "Essentials",
+  "name": "Asosiy so'zlar",
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "de_top300_hallo",
+      "term": "hallo",
+      "phonetic": "/haˈloː/",
       "meaning": "salom",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "Hallo! Wie geht es dir heute?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "de_top300_danke",
+      "term": "danke",
+      "phonetic": "/ˈdaŋkə/",
       "meaning": "rahmat, tashakkur",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "Danke für deine Hilfe."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "de_top300_guten_morgen",
+      "term": "guten Morgen",
+      "phonetic": "/ˈɡuːtn̩ ˈmɔʁɡn̩/",
       "meaning": "xayrli tong",
-      "example": "Buenos días a todos."
+      "example": "Guten Morgen, alle zusammen!"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "de_top300_bitte",
+      "term": "bitte",
+      "phonetic": "/ˈbɪtə/",
       "meaning": "iltimos",
-      "example": "Un café solo, por favor."
+      "example": "Einen Kaffee, bitte."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "de_top300_auf_wiedersehen",
+      "term": "auf Wiedersehen",
+      "phonetic": "/aʊ̯f ˈviːdɐˌzeːən/",
       "meaning": "xayr, ko'rishguncha",
-      "example": "Adiós, nos vemos mañana."
+      "example": "Auf Wiedersehen und bis morgen!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "de_top300_ja",
+      "term": "ja",
+      "phonetic": "/jaː/",
       "meaning": "ha",
-      "example": "Sí, estoy de acuerdo."
+      "example": "Ja, ich bin einverstanden."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "de_top300_nein",
+      "term": "nein",
+      "phonetic": "/naɪ̯n/",
       "meaning": "yo'q",
-      "example": "No, no tengo tiempo ahora."
+      "example": "Nein, ich habe jetzt keine Zeit."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "de_top300_freund",
+      "term": "der Freund",
+      "phonetic": "/deːɐ̯ fʁɔʏ̯nt/",
       "meaning": "do'st",
-      "example": "Él es mi mejor amigo."
+      "example": "Er ist mein bester Freund."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "vaqt, ob-havo",
-      "example": "El tiempo pasa muy rápido."
+      "id": "de_top300_zeit",
+      "term": "die Zeit",
+      "phonetic": "/diː t͡saɪ̯t/",
+      "meaning": "vaqt",
+      "example": "Die Zeit vergeht sehr schnell."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "de_top300_leben",
+      "term": "das Leben",
+      "phonetic": "/das ˈleːbn̩/",
       "meaning": "hayot",
-      "example": "La vida es una aventura."
+      "example": "Das Leben ist ein Abenteuer."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "de_top300_haus",
+      "term": "das Haus",
+      "phonetic": "/das haʊ̯s/",
       "meaning": "uy",
-      "example": "Mi casa tiene un jardín."
+      "example": "Unser Haus hat einen kleinen Garten."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "de_top300_wasser",
+      "term": "das Wasser",
+      "phonetic": "/das ˈvasɐ/",
       "meaning": "suv",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "Ich trinke ein Glas kaltes Wasser."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
+      "id": "de_top300_essen",
+      "term": "das Essen",
+      "phonetic": "/das ˈɛsn̩/",
       "meaning": "ovqat, taom",
-      "example": "La comida española es deliciosa."
+      "example": "Das Essen hier ist sehr lecker."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "de_top300_arbeit",
+      "term": "die Arbeit",
+      "phonetic": "/diː ˈaʁbaɪ̯t/",
       "meaning": "ish, mehnat",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "Ich habe heute viel Arbeit."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "tun, kecha",
-      "example": "Buenas noches, que descanses."
+      "id": "de_top300_nacht",
+      "term": "die Nacht",
+      "phonetic": "/diː naxt/",
+      "meaning": "tun",
+      "example": "Die Nacht war sehr ruhig."
     }
   ]
 }

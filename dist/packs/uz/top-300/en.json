@@ -6,109 +6,109 @@
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "uz_top300_salom",
+      "term": "salom",
+      "phonetic": "/sɑˈlɔm/",
       "meaning": "hello, hi",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "Salom! Bugun ahvolingiz qanday?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "uz_top300_rahmat",
+      "term": "rahmat",
+      "phonetic": "/rɑχˈmɑt/",
       "meaning": "thank you, thanks",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "Yordamingiz uchun rahmat."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "uz_top300_xayrli_tong",
+      "term": "xayrli tong",
+      "phonetic": "/χɑjrˈli tɔŋ/",
       "meaning": "good morning",
-      "example": "Buenos días a todos."
+      "example": "Hammaga xayrli tong!"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "uz_top300_iltimos",
+      "term": "iltimos",
+      "phonetic": "/iltiˈmɔs/",
       "meaning": "please",
-      "example": "Un café solo, por favor."
+      "example": "Bitta kofe, iltimos."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "uz_top300_xayr",
+      "term": "xayr",
+      "phonetic": "/χɑjr/",
       "meaning": "goodbye, bye",
-      "example": "Adiós, nos vemos mañana."
+      "example": "Xayr, ertagacha!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "uz_top300_ha",
+      "term": "ha",
+      "phonetic": "/hɑ/",
       "meaning": "yes",
-      "example": "Sí, estoy de acuerdo."
+      "example": "Ha, men roziman."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "uz_top300_yoq",
+      "term": "yo'q",
+      "phonetic": "/jɔq/",
       "meaning": "no",
-      "example": "No, no tengo tiempo ahora."
+      "example": "Yo'q, hozir vaqtim yo'q."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "uz_top300_dost",
+      "term": "do'st",
+      "phonetic": "/dɔst/",
       "meaning": "friend",
-      "example": "Él es mi mejor amigo."
+      "example": "U mening eng yaqin do'stim."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "time, weather",
-      "example": "El tiempo pasa muy rápido."
+      "id": "uz_top300_vaqt",
+      "term": "vaqt",
+      "phonetic": "/vɑqt/",
+      "meaning": "time",
+      "example": "Vaqt juda tez o'tadi."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "uz_top300_hayot",
+      "term": "hayot",
+      "phonetic": "/hɑˈjɔt/",
       "meaning": "life",
-      "example": "La vida es una aventura."
+      "example": "Hayot go'zal."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "uz_top300_uy",
+      "term": "uy",
+      "phonetic": "/uj/",
       "meaning": "house, home",
-      "example": "Mi casa tiene un jardín."
+      "example": "Uyimizning kichik bog'i bor."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "uz_top300_suv",
+      "term": "suv",
+      "phonetic": "/suv/",
       "meaning": "water",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "Men bir stakan sovuq suv ichaman."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
+      "id": "uz_top300_ovqat",
+      "term": "ovqat",
+      "phonetic": "/ɔvˈqɑt/",
       "meaning": "food, meal",
-      "example": "La comida española es deliciosa."
+      "example": "Bu yerdagi ovqat juda mazali."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "uz_top300_ish",
+      "term": "ish",
+      "phonetic": "/iʃ/",
       "meaning": "work, job",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "Bugun ishim ko'p."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "night, evening",
-      "example": "Buenas noches, que descanses."
+      "id": "uz_top300_tun",
+      "term": "tun",
+      "phonetic": "/tun/",
+      "meaning": "night",
+      "example": "Tun juda sokin edi."
     }
   ]
 }

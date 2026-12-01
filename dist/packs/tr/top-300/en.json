@@ -6,109 +6,109 @@
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "tr_top300_merhaba",
+      "term": "merhaba",
+      "phonetic": "/ˈmeɾhaba/",
       "meaning": "hello, hi",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "Merhaba! Bugün nasılsın?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "tr_top300_tesekkurler",
+      "term": "teşekkürler",
+      "phonetic": "/teʃecːyɾˈleɾ/",
       "meaning": "thank you, thanks",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "Yardımın için teşekkürler."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "tr_top300_gunaydin",
+      "term": "günaydın",
+      "phonetic": "/ɟynajˈdɯn/",
       "meaning": "good morning",
-      "example": "Buenos días a todos."
+      "example": "Herkese günaydın!"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "tr_top300_lutfen",
+      "term": "lütfen",
+      "phonetic": "/ˈlytfen/",
       "meaning": "please",
-      "example": "Un café solo, por favor."
+      "example": "Bir kahve, lütfen."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "tr_top300_hosca_kal",
+      "term": "hoşça kal",
+      "phonetic": "/ˈhoʃtʃa kal/",
       "meaning": "goodbye, bye",
-      "example": "Adiós, nos vemos mañana."
+      "example": "Hoşça kal, yarın görüşürüz!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "tr_top300_evet",
+      "term": "evet",
+      "phonetic": "/eˈvet/",
       "meaning": "yes",
-      "example": "Sí, estoy de acuerdo."
+      "example": "Evet, katılıyorum."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "tr_top300_hayir",
+      "term": "hayır",
+      "phonetic": "/ˈhajɯɾ/",
       "meaning": "no",
-      "example": "No, no tengo tiempo ahora."
+      "example": "Hayır, şimdi vaktim yok."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "tr_top300_arkadas",
+      "term": "arkadaş",
+      "phonetic": "/aɾkaˈdaʃ/",
       "meaning": "friend",
-      "example": "Él es mi mejor amigo."
+      "example": "O benim en iyi arkadaşım."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "time, weather",
-      "example": "El tiempo pasa muy rápido."
+      "id": "tr_top300_zaman",
+      "term": "zaman",
+      "phonetic": "/zaˈman/",
+      "meaning": "time",
+      "example": "Zaman çok hızlı geçiyor."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "tr_top300_hayat",
+      "term": "hayat",
+      "phonetic": "/haˈjat/",
       "meaning": "life",
-      "example": "La vida es una aventura."
+      "example": "Hayat bir maceradır."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "tr_top300_ev",
+      "term": "ev",
+      "phonetic": "/ev/",
       "meaning": "house, home",
-      "example": "Mi casa tiene un jardín."
+      "example": "Evimizin küçük bir bahçesi var."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "tr_top300_su",
+      "term": "su",
+      "phonetic": "/su/",
       "meaning": "water",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "Bir bardak soğuk su içiyorum."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
+      "id": "tr_top300_yemek",
+      "term": "yemek",
+      "phonetic": "/jeˈmek/",
       "meaning": "food, meal",
-      "example": "La comida española es deliciosa."
+      "example": "Buradaki yemekler çok lezzetli."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "tr_top300_is",
+      "term": "iş",
+      "phonetic": "/iʃ/",
       "meaning": "work, job",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "Bugün çok işim var."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "night, evening",
-      "example": "Buenas noches, que descanses."
+      "id": "tr_top300_gece",
+      "term": "gece",
+      "phonetic": "/ɟeˈdʒe/",
+      "meaning": "night",
+      "example": "Gece çok sessizdi."
     }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "ar",
+  "native": "es",
+  "name": "Viajes",
+  "level": "A2",
+  "items": [
+    {
+      "id": "ar_travel_matar",
+      "term": "مطار",
+      "phonetic": "/ma.tˤaːr/",
+      "meaning": "aeropuerto",
+      "example": "نصل إلى المطار في الساعة السادسة."
+    },
+    {
+      "id": "ar_travel_jawaz_safar",
+      "term": "جواز سفر",
+      "phonetic": "/ʒa.waːz sa.far/",
+      "meaning": "pasaporte",
+      "example": "لا تنسَ جواز سفرك!"
+    },
+    {
+      "id": "ar_travel_tadhkira",
+      "term": "تذكرة",
+      "phonetic": "/taδ.ki.ra/",
+      "meaning": "billete",
+      "example": "اشتريت تذكرة القطار عبر الإنترنت."
+    },
+    {
+      "id": "ar_travel_haqibat_safar",
+      "term": "حقيبة سفر",
+      "phonetic": "/ħa.qiː.bat sa.far/",
+      "meaning": "maleta",
+      "example": "حقيبة سفري ثقيلة جدًا."
+    },
+    {
+      "id": "ar_travel_rihla_jawwiyya",
+      "term": "رحلة جوية",
+      "phonetic": "/riħ.la ʒaw.wij.ja/",
+      "meaning": "vuelo",
+      "example": "تأخرت رحلتنا الجوية ساعة."
+    },
+    {
+      "id": "ar_travel_mahatta",
+      "term": "محطة",
+      "phonetic": "/ma.ħatˤ.tˤa/",
+      "meaning": "estación",
+      "example": "المحطة قريبة من الفندق."
+    },
+    {
+      "id": "ar_travel_kharita",
+      "term": "خريطة",
+      "phonetic": "/xa.riː.tˤa/",
+      "meaning": "mapa",
+      "example": "هل يمكنك أن تريني على الخريطة؟"
+    },
+    {
+      "id": "ar_travel_shari",
+      "term": "شارع",
+      "phonetic": "/ʃaː.riʕ/",
+      "meaning": "calle",
+      "example": "المتحف في هذا الشارع."
+    },
+    {
+      "id": "ar_travel_yasar",
+      "term": "يسار",
+      "phonetic": "/ja.saːr/",
+      "meaning": "izquierda",
+      "example": "انعطف يسارًا عند الزاوية التالية."
+    },
+    {
+      "id": "ar_travel_yamin",
+      "term": "يمين",
+      "phonetic": "/ja.miːn/",
+      "meaning": "derecha",
+      "example": "البنك على اليمين."
+    },
+    {
+      "id": "ar_travel_ghurfa",
+      "term": "غرفة",
+      "phonetic": "/ɣur.fa/",
+      "meaning": "habitación",
+      "example": "غرفتنا تطل على البحر."
+    },
+    {
+      "id": "ar_travel_miftah",
+      "term": "مفتاح",
+      "phonetic": "/mif.taːħ/",
+      "meaning": "llave",
+      "example": "فقدت مفتاح غرفتي."
+    },
+    {
+      "id": "ar_travel_futur",
+      "term": "فطور",
+      "phonetic": "/fu.tˤuːr/",
+      "meaning": "desayuno",
+      "example": "يُقدَّم الفطور من الساعة السابعة."
+    },
+    {
+      "id": "ar_travel_ayna",
+      "term": "أين…؟",
+      "phonetic": "/ʔaj.na/",
+      "meaning": "¿Dónde está…?",
+      "example": "أين أقرب موقف للحافلات؟"
+    },
+    {
+      "id": "ar_travel_bikam",
+      "term": "بكم؟",
+      "phonetic": "/bi.kam/",
+      "meaning": "¿Cuánto cuesta?",
+      "example": "بكم هذه التذكرة؟"
+    }
+  ]
+}

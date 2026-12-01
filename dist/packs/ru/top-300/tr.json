@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "ru",
+  "native": "tr",
+  "name": "Temel kelimeler",
+  "level": "A1",
+  "items": [
+    {
+      "id": "ru_top300_privet",
+      "term": "привет",
+      "phonetic": "/prʲɪˈvʲet/",
+      "meaning": "merhaba, selam",
+      "example": "Привет! Как у тебя дела?"
+    },
+    {
+      "id": "ru_top300_spasibo",
+      "term": "спасибо",
+      "phonetic": "/spɐˈsʲibə/",
+      "meaning": "teşekkürler, sağ ol",
+      "example": "Спасибо за помощь."
+    },
+    {
+      "id": "ru_top300_dobroe_utro",
+      "term": "доброе утро",
+      "phonetic": "/ˈdobrəjə ˈutrə/",
+      "meaning": "günaydın",
+      "example": "Доброе утро всем!"
+    },
+    {
+      "id": "ru_top300_pozhaluysta",
+      "term": "пожалуйста",
+      "phonetic": "/pɐˈʐaləstə/",
+      "meaning": "lütfen",
+      "example": "Кофе, пожалуйста."
+    },
+    {
+      "id": "ru_top300_do_svidaniya",
+      "term": "до свидания",
+      "phonetic": "/də svʲɪˈdanʲɪjə/",
+      "meaning": "hoşça kal, görüşürüz",
+      "example": "До свидания, до завтра!"
+    },
+    {
+      "id": "ru_top300_da",
+      "term": "да",
+      "phonetic": "/da/",
+      "meaning": "evet",
+      "example": "Да, я согласен."
+    },
+    {
+      "id": "ru_top300_net",
+      "term": "нет",
+      "phonetic": "/nʲet/",
+      "meaning": "hayır",
+      "example": "Нет, у меня сейчас нет времени."
+    },
+    {
+      "id": "ru_top300_drug",
+      "term": "друг",
+      "phonetic": "/druk/",
+      "meaning": "arkadaş",
+      "example": "Он мой лучший друг."
+    },
+    {
+      "id": "ru_top300_vremya",
+      "term": "время",
+      "phonetic": "/ˈvrʲemʲə/",
+      "meaning": "zaman, vakit",
+      "example": "Время летит очень быстро."
+    },
+    {
+      "id": "ru_top300_zhizn",
+      "term": "жизнь",
+      "phonetic": "/ʐɨzʲnʲ/",
+      "meaning": "hayat",
+      "example": "Жизнь — это приключение."
+    },
+    {
+      "id": "ru_top300_dom",
+      "term": "дом",
+      "phonetic": "/dom/",
+      "meaning": "ev",
+      "example": "У нашего дома есть маленький сад."
+    },
+    {
+      "id": "ru_top300_voda",
+      "term": "вода",
+      "phonetic": "/vɐˈda/",
+      "meaning": "su",
+      "example": "Я пью стакан холодной воды."
+    },
+    {
+      "id": "ru_top300_eda",
+      "term": "еда",
+      "phonetic": "/jɪˈda/",
+      "meaning": "yemek",
+      "example": "Еда здесь очень вкусная."
+    },
+    {
+      "id": "ru_top300_rabota",
+      "term": "работа",
+      "phonetic": "/rɐˈbotə/",
+      "meaning": "iş",
+      "example": "Сегодня у меня много работы."
+    },
+    {
+      "id": "ru_top300_noch",
+      "term": "ночь",
+      "phonetic": "/notɕ/",
+      "meaning": "gece",
+      "example": "Ночь была очень тихой."
+    }
+  ]
+}

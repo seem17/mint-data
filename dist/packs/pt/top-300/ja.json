@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "pt",
+  "native": "ja",
+  "name": "基本単語",
+  "level": "A1",
+  "items": [
+    {
+      "id": "pt_top300_ola",
+      "term": "olá",
+      "phonetic": "/oˈla/",
+      "meaning": "こんにちは",
+      "example": "Olá! Como você está hoje?"
+    },
+    {
+      "id": "pt_top300_obrigado",
+      "term": "obrigado",
+      "phonetic": "/o.bɾiˈɡa.du/",
+      "meaning": "ありがとう",
+      "example": "Obrigado pela sua ajuda."
+    },
+    {
+      "id": "pt_top300_bom_dia",
+      "term": "bom dia",
+      "phonetic": "/bõ ˈdʒi.ɐ/",
+      "meaning": "おはようございます",
+      "example": "Bom dia a todos!"
+    },
+    {
+      "id": "pt_top300_por_favor",
+      "term": "por favor",
+      "phonetic": "/puʁ faˈvoʁ/",
+      "meaning": "お願いします、どうぞ",
+      "example": "Um café, por favor."
+    },
+    {
+      "id": "pt_top300_tchau",
+      "term": "tchau",
+      "phonetic": "/ˈtʃaw/",
+      "meaning": "さようなら",
+      "example": "Tchau, até amanhã!"
+    },
+    {
+      "id": "pt_top300_sim",
+      "term": "sim",
+      "phonetic": "/sĩ/",
+      "meaning": "はい",
+      "example": "Sim, eu concordo."
+    },
+    {
+      "id": "pt_top300_nao",
+      "term": "não",
+      "phonetic": "/nɐ̃w̃/",
+      "meaning": "いいえ",
+      "example": "Não, agora não tenho tempo."
+    },
+    {
+      "id": "pt_top300_amigo",
+      "term": "o amigo",
+      "phonetic": "/u aˈmi.ɡu/",
+      "meaning": "友達",
+      "example": "Ele é o meu melhor amigo."
+    },
+    {
+      "id": "pt_top300_tempo",
+      "term": "o tempo",
+      "phonetic": "/u ˈtẽ.pu/",
+      "meaning": "時間、天気",
+      "example": "O tempo passa muito rápido."
+    },
+    {
+      "id": "pt_top300_vida",
+      "term": "a vida",
+      "phonetic": "/a ˈvi.dɐ/",
+      "meaning": "人生、生活",
+      "example": "A vida é uma aventura."
+    },
+    {
+      "id": "pt_top300_casa",
+      "term": "a casa",
+      "phonetic": "/a ˈka.zɐ/",
+      "meaning": "家、うち",
+      "example": "A nossa casa tem um pequeno jardim."
+    },
+    {
+      "id": "pt_top300_agua",
+      "term": "a água",
+      "phonetic": "/a ˈa.ɡwɐ/",
+      "meaning": "水",
+      "example": "Eu bebo um copo de água gelada."
+    },
+    {
+      "id": "pt_top300_comida",
+      "term": "a comida",
+      "phonetic": "/a koˈmi.dɐ/",
+      "meaning": "食べ物、食事",
+      "example": "A comida aqui é deliciosa."
+    },
+    {
+      "id": "pt_top300_trabalho",
+      "term": "o trabalho",
+      "phonetic": "/u tɾaˈba.ʎu/",
+      "meaning": "仕事",
+      "example": "Hoje tenho muito trabalho."
+    },
+    {
+      "id": "pt_top300_noite",
+      "term": "a noite",
+      "phonetic": "/a ˈnoj.tʃi/",
+      "meaning": "夜、晩",
+      "example": "Boa noite, durma bem."
+    }
+  ]
+}

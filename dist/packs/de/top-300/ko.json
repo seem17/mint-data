@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "de",
+  "native": "ko",
+  "name": "필수 단어",
+  "level": "A1",
+  "items": [
+    {
+      "id": "de_top300_hallo",
+      "term": "hallo",
+      "phonetic": "/haˈloː/",
+      "meaning": "안녕하세요",
+      "example": "Hallo! Wie geht es dir heute?"
+    },
+    {
+      "id": "de_top300_danke",
+      "term": "danke",
+      "phonetic": "/ˈdaŋkə/",
+      "meaning": "감사합니다, 고마워요",
+      "example": "Danke für deine Hilfe."
+    },
+    {
+      "id": "de_top300_guten_morgen",
+      "term": "guten Morgen",
+      "phonetic": "/ˈɡuːtn̩ ˈmɔʁɡn̩/",
+      "meaning": "좋은 아침이에요",
+      "example": "Guten Morgen, alle zusammen!"
+    },
+    {
+      "id": "de_top300_bitte",
+      "term": "bitte",
+      "phonetic": "/ˈbɪtə/",
+      "meaning": "주세요, 부탁해요",
+      "example": "Einen Kaffee, bitte."
+    },
+    {
+      "id": "de_top300_auf_wiedersehen",
+      "term": "auf Wiedersehen",
+      "phonetic": "/aʊ̯f ˈviːdɐˌzeːən/",
+      "meaning": "안녕히 가세요",
+      "example": "Auf Wiedersehen und bis morgen!"
+    },
+    {
+      "id": "de_top300_ja",
+      "term": "ja",
+      "phonetic": "/jaː/",
+      "meaning": "네, 예",
+      "example": "Ja, ich bin einverstanden."
+    },
+    {
+      "id": "de_top300_nein",
+      "term": "nein",
+      "phonetic": "/naɪ̯n/",
+      "meaning": "아니요",
+      "example": "Nein, ich habe jetzt keine Zeit."
+    },
+    {
+      "id": "de_top300_freund",
+      "term": "der Freund",
+      "phonetic": "/deːɐ̯ fʁɔʏ̯nt/",
+      "meaning": "친구",
+      "example": "Er ist mein bester Freund."
+    },
+    {
+      "id": "de_top300_zeit",
+      "term": "die Zeit",
+      "phonetic": "/diː t͡saɪ̯t/",
+      "meaning": "시간",
+      "example": "Die Zeit vergeht sehr schnell."
+    },
+    {
+      "id": "de_top300_leben",
+      "term": "das Leben",
+      "phonetic": "/das ˈleːbn̩/",
+      "meaning": "삶, 인생",
+      "example": "Das Leben ist ein Abenteuer."
+    },
+    {
+      "id": "de_top300_haus",
+      "term": "das Haus",
+      "phonetic": "/das haʊ̯s/",
+      "meaning": "집",
+      "example": "Unser Haus hat einen kleinen Garten."
+    },
+    {
+      "id": "de_top300_wasser",
+      "term": "das Wasser",
+      "phonetic": "/das ˈvasɐ/",
+      "meaning": "물",
+      "example": "Ich trinke ein Glas kaltes Wasser."
+    },
+    {
+      "id": "de_top300_essen",
+      "term": "das Essen",
+      "phonetic": "/das ˈɛsn̩/",
+      "meaning": "음식, 식사",
+      "example": "Das Essen hier ist sehr lecker."
+    },
+    {
+      "id": "de_top300_arbeit",
+      "term": "die Arbeit",
+      "phonetic": "/diː ˈaʁbaɪ̯t/",
+      "meaning": "일, 직업",
+      "example": "Ich habe heute viel Arbeit."
+    },
+    {
+      "id": "de_top300_nacht",
+      "term": "die Nacht",
+      "phonetic": "/diː naxt/",
+      "meaning": "밤",
+      "example": "Die Nacht war sehr ruhig."
+    }
+  ]
+}

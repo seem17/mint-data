@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "fr",
+  "native": "zh",
+  "name": "旅行",
+  "level": "A2",
+  "items": [
+    {
+      "id": "fr_travel_aeroport",
+      "term": "l'aéroport",
+      "phonetic": "/la.e.ʁɔ.pɔʁ/",
+      "meaning": "机场",
+      "example": "Nous arrivons à l'aéroport à six heures."
+    },
+    {
+      "id": "fr_travel_passeport",
+      "term": "le passeport",
+      "phonetic": "/lə pas.pɔʁ/",
+      "meaning": "护照",
+      "example": "N'oublie pas ton passeport !"
+    },
+    {
+      "id": "fr_travel_billet",
+      "term": "le billet",
+      "phonetic": "/lə bi.jɛ/",
+      "meaning": "票",
+      "example": "J'ai acheté un billet de train en ligne."
+    },
+    {
+      "id": "fr_travel_valise",
+      "term": "la valise",
+      "phonetic": "/la va.liz/",
+      "meaning": "行李箱",
+      "example": "Ma valise est très lourde."
+    },
+    {
+      "id": "fr_travel_vol",
+      "term": "le vol",
+      "phonetic": "/lə vɔl/",
+      "meaning": "航班",
+      "example": "Notre vol a une heure de retard."
+    },
+    {
+      "id": "fr_travel_gare",
+      "term": "la gare",
+      "phonetic": "/la ɡaʁ/",
+      "meaning": "车站",
+      "example": "La gare est près de l'hôtel."
+    },
+    {
+      "id": "fr_travel_carte",
+      "term": "la carte",
+      "phonetic": "/la kaʁt/",
+      "meaning": "地图",
+      "example": "Vous pouvez me montrer sur la carte ?"
+    },
+    {
+      "id": "fr_travel_rue",
+      "term": "la rue",
+      "phonetic": "/la ʁy/",
+      "meaning": "街道",
+      "example": "Le musée est dans cette rue."
+    },
+    {
+      "id": "fr_travel_a_gauche",
+      "term": "à gauche",
+      "phonetic": "/a ɡoʃ/",
+      "meaning": "左边",
+      "example": "Tournez à gauche au prochain carrefour."
+    },
+    {
+      "id": "fr_travel_a_droite",
+      "term": "à droite",
+      "phonetic": "/a dʁwat/",
+      "meaning": "右边",
+      "example": "La banque est à droite."
+    },
+    {
+      "id": "fr_travel_chambre",
+      "term": "la chambre",
+      "phonetic": "/la ʃɑ̃bʁ/",
+      "meaning": "房间",
+      "example": "Notre chambre a vue sur la mer."
+    },
+    {
+      "id": "fr_travel_cle",
+      "term": "la clé",
+      "phonetic": "/la kle/",
+      "meaning": "钥匙",
+      "example": "J'ai perdu la clé de ma chambre."
+    },
+    {
+      "id": "fr_travel_petit_dejeuner",
+      "term": "le petit-déjeuner",
+      "phonetic": "/lə pə.ti de.ʒœ.ne/",
+      "meaning": "早餐",
+      "example": "Le petit-déjeuner est servi à partir de sept heures."
+    },
+    {
+      "id": "fr_travel_ou_est",
+      "term": "Où est… ?",
+      "phonetic": "/u ɛ/",
+      "meaning": "…在哪儿？",
+      "example": "Où est l'arrêt de bus le plus proche ?"
+    },
+    {
+      "id": "fr_travel_combien_ca_coute",
+      "term": "Combien ça coûte ?",
+      "phonetic": "/kɔ̃.bjɛ̃ sa kut/",
+      "meaning": "多少钱？",
+      "example": "Combien coûte ce billet ?"
+    }
+  ]
+}

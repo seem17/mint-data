@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "uz",
+  "native": "zh",
+  "name": "旅行",
+  "level": "A2",
+  "items": [
+    {
+      "id": "uz_travel_aeroport",
+      "term": "aeroport",
+      "phonetic": "/aɛrɔˈpɔrt/",
+      "meaning": "机场",
+      "example": "Biz aeroportga soat oltida yetib boramiz."
+    },
+    {
+      "id": "uz_travel_pasport",
+      "term": "pasport",
+      "phonetic": "/pɑsˈpɔrt/",
+      "meaning": "护照",
+      "example": "Pasportingizni unutmang!"
+    },
+    {
+      "id": "uz_travel_chipta",
+      "term": "chipta",
+      "phonetic": "/tʃipˈtɑ/",
+      "meaning": "票",
+      "example": "Men poyezd chiptasini internetdan sotib oldim."
+    },
+    {
+      "id": "uz_travel_chamadon",
+      "term": "chamadon",
+      "phonetic": "/tʃɑmɑˈdɔn/",
+      "meaning": "行李箱",
+      "example": "Mening chamadonim juda og'ir."
+    },
+    {
+      "id": "uz_travel_reys",
+      "term": "reys",
+      "phonetic": "/rɛjs/",
+      "meaning": "航班",
+      "example": "Reysimiz bir soatga kechikmoqda."
+    },
+    {
+      "id": "uz_travel_vokzal",
+      "term": "vokzal",
+      "phonetic": "/vɔkˈzɑl/",
+      "meaning": "车站",
+      "example": "Vokzal mehmonxonaga yaqin."
+    },
+    {
+      "id": "uz_travel_xarita",
+      "term": "xarita",
+      "phonetic": "/χɑriˈtɑ/",
+      "meaning": "地图",
+      "example": "Menga xaritada ko'rsata olasizmi?"
+    },
+    {
+      "id": "uz_travel_kocha",
+      "term": "ko'cha",
+      "phonetic": "/kœˈtʃɑ/",
+      "meaning": "街道",
+      "example": "Muzey shu ko'chada joylashgan."
+    },
+    {
+      "id": "uz_travel_chap",
+      "term": "chap",
+      "phonetic": "/tʃɑp/",
+      "meaning": "左边",
+      "example": "Keyingi burilishda chapga buriling."
+    },
+    {
+      "id": "uz_travel_ong",
+      "term": "o'ng",
+      "phonetic": "/ɔŋ/",
+      "meaning": "右边",
+      "example": "Bank o'ng tomonda."
+    },
+    {
+      "id": "uz_travel_xona",
+      "term": "xona",
+      "phonetic": "/χɔˈnɑ/",
+      "meaning": "房间",
+      "example": "Xonamizdan dengiz ko'rinadi."
+    },
+    {
+      "id": "uz_travel_kalit",
+      "term": "kalit",
+      "phonetic": "/kɑˈlit/",
+      "meaning": "钥匙",
+      "example": "Xonamning kalitini yo'qotib qo'ydim."
+    },
+    {
+      "id": "uz_travel_nonushta",
+      "term": "nonushta",
+      "phonetic": "/nɔnuʃˈtɑ/",
+      "meaning": "早餐",
+      "example": "Nonushta soat yettidan beriladi."
+    },
+    {
+      "id": "uz_travel_qayerda",
+      "term": "…qayerda?",
+      "phonetic": "/qɑjɛrˈdɑ/",
+      "meaning": "…在哪儿？",
+      "example": "Eng yaqin avtobus bekati qayerda?"
+    },
+    {
+      "id": "uz_travel_qancha_turadi",
+      "term": "Qancha turadi?",
+      "phonetic": "/qɑnˈtʃɑ turɑˈdi/",
+      "meaning": "多少钱？",
+      "example": "Bu chipta qancha turadi?"
+    }
+  ]
+}

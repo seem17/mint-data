@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "fr",
+  "native": "ko",
+  "name": "필수 단어",
+  "level": "A1",
+  "items": [
+    {
+      "id": "fr_top300_salut",
+      "term": "salut",
+      "phonetic": "/sa.ly/",
+      "meaning": "안녕",
+      "example": "Salut ! Ça va aujourd'hui ?"
+    },
+    {
+      "id": "fr_top300_merci",
+      "term": "merci",
+      "phonetic": "/mɛʁ.si/",
+      "meaning": "감사합니다, 고마워요",
+      "example": "Merci pour ton aide."
+    },
+    {
+      "id": "fr_top300_bonjour",
+      "term": "bonjour",
+      "phonetic": "/bɔ̃.ʒuʁ/",
+      "meaning": "안녕하세요",
+      "example": "Bonjour à tous !"
+    },
+    {
+      "id": "fr_top300_sil_vous_plait",
+      "term": "s'il vous plaît",
+      "phonetic": "/sil vu plɛ/",
+      "meaning": "주세요, 부탁해요",
+      "example": "Un café, s'il vous plaît."
+    },
+    {
+      "id": "fr_top300_au_revoir",
+      "term": "au revoir",
+      "phonetic": "/o ʁə.vwaʁ/",
+      "meaning": "안녕히 가세요",
+      "example": "Au revoir, à demain !"
+    },
+    {
+      "id": "fr_top300_oui",
+      "term": "oui",
+      "phonetic": "/wi/",
+      "meaning": "네, 예",
+      "example": "Oui, je suis d'accord."
+    },
+    {
+      "id": "fr_top300_non",
+      "term": "non",
+      "phonetic": "/nɔ̃/",
+      "meaning": "아니요",
+      "example": "Non, je n'ai pas le temps maintenant."
+    },
+    {
+      "id": "fr_top300_ami",
+      "term": "l'ami",
+      "phonetic": "/la.mi/",
+      "meaning": "친구",
+      "example": "C'est mon meilleur ami."
+    },
+    {
+      "id": "fr_top300_temps",
+      "term": "le temps",
+      "phonetic": "/lə tɑ̃/",
+      "meaning": "시간, 날씨",
+      "example": "Le temps passe très vite."
+    },
+    {
+      "id": "fr_top300_vie",
+      "term": "la vie",
+      "phonetic": "/la vi/",
+      "meaning": "삶, 인생",
+      "example": "La vie est une aventure."
+    },
+    {
+      "id": "fr_top300_maison",
+      "term": "la maison",
+      "phonetic": "/la mɛ.zɔ̃/",
+      "meaning": "집",
+      "example": "Notre maison a un petit jardin."
+    },
+    {
+      "id": "fr_top300_eau",
+      "term": "l'eau",
+      "phonetic": "/lo/",
+      "meaning": "물",
+      "example": "Je bois un verre d'eau fraîche."
+    },
+    {
+      "id": "fr_top300_nourriture",
+      "term": "la nourriture",
+      "phonetic": "/la nu.ʁi.tyʁ/",
+      "meaning": "음식",
+      "example": "La nourriture ici est délicieuse."
+    },
+    {
+      "id": "fr_top300_travail",
+      "term": "le travail",
+      "phonetic": "/lə tʁa.vaj/",
+      "meaning": "일, 직업",
+      "example": "J'ai beaucoup de travail aujourd'hui."
+    },
+    {
+      "id": "fr_top300_nuit",
+      "term": "la nuit",
+      "phonetic": "/la nɥi/",
+      "meaning": "밤",
+      "example": "La nuit était très calme."
+    }
+  ]
+}

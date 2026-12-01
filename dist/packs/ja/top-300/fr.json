@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "ja",
+  "native": "fr",
+  "name": "L'essentiel",
+  "level": "A1",
+  "items": [
+    {
+      "id": "ja_top300_konnichiwa",
+      "term": "こんにちは",
+      "phonetic": "/koɴɲitɕiwa/",
+      "meaning": "bonjour, salut",
+      "example": "こんにちは！今日は元気ですか？"
+    },
+    {
+      "id": "ja_top300_arigatou",
+      "term": "ありがとう",
+      "phonetic": "/aɾiɡatoː/",
+      "meaning": "merci",
+      "example": "手伝ってくれてありがとう。"
+    },
+    {
+      "id": "ja_top300_ohayou_gozaimasu",
+      "term": "おはようございます",
+      "phonetic": "/ohajoː ɡozaimasɯ/",
+      "meaning": "bonjour",
+      "example": "皆さん、おはようございます。"
+    },
+    {
+      "id": "ja_top300_onegaishimasu",
+      "term": "お願いします",
+      "phonetic": "/oneɡaiɕimasɯ/",
+      "meaning": "s'il vous plaît",
+      "example": "コーヒーを一つお願いします。"
+    },
+    {
+      "id": "ja_top300_sayounara",
+      "term": "さようなら",
+      "phonetic": "/sajoːnaɾa/",
+      "meaning": "au revoir",
+      "example": "さようなら、また明日。"
+    },
+    {
+      "id": "ja_top300_hai",
+      "term": "はい",
+      "phonetic": "/hai/",
+      "meaning": "oui",
+      "example": "はい、賛成です。"
+    },
+    {
+      "id": "ja_top300_iie",
+      "term": "いいえ",
+      "phonetic": "/iːe/",
+      "meaning": "non",
+      "example": "いいえ、今は時間がありません。"
+    },
+    {
+      "id": "ja_top300_tomodachi",
+      "term": "友達",
+      "phonetic": "/tomodatɕi/",
+      "meaning": "ami",
+      "example": "彼は私の一番の友達です。"
+    },
+    {
+      "id": "ja_top300_jikan",
+      "term": "時間",
+      "phonetic": "/dʑikaɴ/",
+      "meaning": "temps",
+      "example": "時間がとても早く過ぎます。"
+    },
+    {
+      "id": "ja_top300_jinsei",
+      "term": "人生",
+      "phonetic": "/dʑiɴseː/",
+      "meaning": "vie",
+      "example": "人生は冒険です。"
+    },
+    {
+      "id": "ja_top300_ie",
+      "term": "家",
+      "phonetic": "/ie/",
+      "meaning": "maison",
+      "example": "私の家には小さな庭があります。"
+    },
+    {
+      "id": "ja_top300_mizu",
+      "term": "水",
+      "phonetic": "/mizɯ/",
+      "meaning": "eau",
+      "example": "冷たい水を一杯飲みます。"
+    },
+    {
+      "id": "ja_top300_tabemono",
+      "term": "食べ物",
+      "phonetic": "/tabemono/",
+      "meaning": "nourriture",
+      "example": "ここの食べ物はとてもおいしいです。"
+    },
+    {
+      "id": "ja_top300_shigoto",
+      "term": "仕事",
+      "phonetic": "/ɕiɡoto/",
+      "meaning": "travail",
+      "example": "今日は仕事がたくさんあります。"
+    },
+    {
+      "id": "ja_top300_yoru",
+      "term": "夜",
+      "phonetic": "/joɾɯ/",
+      "meaning": "nuit",
+      "example": "夜はとても静かでした。"
+    }
+  ]
+}

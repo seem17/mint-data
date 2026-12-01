@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "fr",
+  "native": "ja",
+  "name": "基本単語",
+  "level": "A1",
+  "items": [
+    {
+      "id": "fr_top300_salut",
+      "term": "salut",
+      "phonetic": "/sa.ly/",
+      "meaning": "やあ、こんにちは",
+      "example": "Salut ! Ça va aujourd'hui ?"
+    },
+    {
+      "id": "fr_top300_merci",
+      "term": "merci",
+      "phonetic": "/mɛʁ.si/",
+      "meaning": "ありがとう",
+      "example": "Merci pour ton aide."
+    },
+    {
+      "id": "fr_top300_bonjour",
+      "term": "bonjour",
+      "phonetic": "/bɔ̃.ʒuʁ/",
+      "meaning": "こんにちは、おはよう",
+      "example": "Bonjour à tous !"
+    },
+    {
+      "id": "fr_top300_sil_vous_plait",
+      "term": "s'il vous plaît",
+      "phonetic": "/sil vu plɛ/",
+      "meaning": "お願いします、どうぞ",
+      "example": "Un café, s'il vous plaît."
+    },
+    {
+      "id": "fr_top300_au_revoir",
+      "term": "au revoir",
+      "phonetic": "/o ʁə.vwaʁ/",
+      "meaning": "さようなら",
+      "example": "Au revoir, à demain !"
+    },
+    {
+      "id": "fr_top300_oui",
+      "term": "oui",
+      "phonetic": "/wi/",
+      "meaning": "はい",
+      "example": "Oui, je suis d'accord."
+    },
+    {
+      "id": "fr_top300_non",
+      "term": "non",
+      "phonetic": "/nɔ̃/",
+      "meaning": "いいえ",
+      "example": "Non, je n'ai pas le temps maintenant."
+    },
+    {
+      "id": "fr_top300_ami",
+      "term": "l'ami",
+      "phonetic": "/la.mi/",
+      "meaning": "友達",
+      "example": "C'est mon meilleur ami."
+    },
+    {
+      "id": "fr_top300_temps",
+      "term": "le temps",
+      "phonetic": "/lə tɑ̃/",
+      "meaning": "時間、天気",
+      "example": "Le temps passe très vite."
+    },
+    {
+      "id": "fr_top300_vie",
+      "term": "la vie",
+      "phonetic": "/la vi/",
+      "meaning": "人生、生活",
+      "example": "La vie est une aventure."
+    },
+    {
+      "id": "fr_top300_maison",
+      "term": "la maison",
+      "phonetic": "/la mɛ.zɔ̃/",
+      "meaning": "家、うち",
+      "example": "Notre maison a un petit jardin."
+    },
+    {
+      "id": "fr_top300_eau",
+      "term": "l'eau",
+      "phonetic": "/lo/",
+      "meaning": "水",
+      "example": "Je bois un verre d'eau fraîche."
+    },
+    {
+      "id": "fr_top300_nourriture",
+      "term": "la nourriture",
+      "phonetic": "/la nu.ʁi.tyʁ/",
+      "meaning": "食べ物",
+      "example": "La nourriture ici est délicieuse."
+    },
+    {
+      "id": "fr_top300_travail",
+      "term": "le travail",
+      "phonetic": "/lə tʁa.vaj/",
+      "meaning": "仕事",
+      "example": "J'ai beaucoup de travail aujourd'hui."
+    },
+    {
+      "id": "fr_top300_nuit",
+      "term": "la nuit",
+      "phonetic": "/la nɥi/",
+      "meaning": "夜",
+      "example": "La nuit était très calme."
+    }
+  ]
+}

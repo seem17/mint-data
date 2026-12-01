@@ -6,109 +6,109 @@
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "hello, hi",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "it_travel_aeroporto",
+      "term": "l'aeroporto",
+      "phonetic": "/la.e.roˈpɔr.to/",
+      "meaning": "airport",
+      "example": "Arriviamo all'aeroporto alle sei."
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "thank you, thanks",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "it_travel_passaporto",
+      "term": "il passaporto",
+      "phonetic": "/il pas.saˈpɔr.to/",
+      "meaning": "passport",
+      "example": "Non dimenticare il passaporto!"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "good morning",
-      "example": "Buenos días a todos."
+      "id": "it_travel_biglietto",
+      "term": "il biglietto",
+      "phonetic": "/il biʎˈʎet.to/",
+      "meaning": "ticket",
+      "example": "Ho comprato il biglietto del treno online."
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "please",
-      "example": "Un café solo, por favor."
+      "id": "it_travel_valigia",
+      "term": "la valigia",
+      "phonetic": "/la vaˈli.dʒa/",
+      "meaning": "suitcase",
+      "example": "La mia valigia è molto pesante."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "goodbye, bye",
-      "example": "Adiós, nos vemos mañana."
+      "id": "it_travel_volo",
+      "term": "il volo",
+      "phonetic": "/il ˈvo.lo/",
+      "meaning": "flight",
+      "example": "Il nostro volo ha un'ora di ritardo."
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "yes",
-      "example": "Sí, estoy de acuerdo."
+      "id": "it_travel_stazione",
+      "term": "la stazione",
+      "phonetic": "/la statˈtsjo.ne/",
+      "meaning": "station",
+      "example": "La stazione è vicino all'albergo."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "no",
-      "example": "No, no tengo tiempo ahora."
+      "id": "it_travel_mappa",
+      "term": "la mappa",
+      "phonetic": "/la ˈmap.pa/",
+      "meaning": "map",
+      "example": "Me lo può mostrare sulla mappa?"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "friend",
-      "example": "Él es mi mejor amigo."
+      "id": "it_travel_strada",
+      "term": "la strada",
+      "phonetic": "/la ˈstra.da/",
+      "meaning": "street",
+      "example": "Il museo è in questa strada."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "time, weather",
-      "example": "El tiempo pasa muy rápido."
+      "id": "it_travel_a_sinistra",
+      "term": "a sinistra",
+      "phonetic": "/a siˈni.stra/",
+      "meaning": "left, to the left",
+      "example": "Giri a sinistra al prossimo incrocio."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "life",
-      "example": "La vida es una aventura."
+      "id": "it_travel_a_destra",
+      "term": "a destra",
+      "phonetic": "/a ˈdɛ.stra/",
+      "meaning": "right, to the right",
+      "example": "La banca è a destra."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "house, home",
-      "example": "Mi casa tiene un jardín."
+      "id": "it_travel_camera",
+      "term": "la camera",
+      "phonetic": "/la ˈka.me.ra/",
+      "meaning": "room",
+      "example": "La nostra camera ha vista sul mare."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "water",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "it_travel_chiave",
+      "term": "la chiave",
+      "phonetic": "/la ˈkja.ve/",
+      "meaning": "key",
+      "example": "Ho perso la chiave della camera."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "food, meal",
-      "example": "La comida española es deliciosa."
+      "id": "it_travel_colazione",
+      "term": "la colazione",
+      "phonetic": "/la ko.latˈtsjo.ne/",
+      "meaning": "breakfast",
+      "example": "La colazione è servita dalle sette."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "work, job",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "it_travel_dove",
+      "term": "Dov'è…?",
+      "phonetic": "/doˈvɛ/",
+      "meaning": "Where is…?",
+      "example": "Dov'è la fermata dell'autobus più vicina?"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "night, evening",
-      "example": "Buenas noches, que descanses."
+      "id": "it_travel_quanto_costa",
+      "term": "Quanto costa?",
+      "phonetic": "/ˈkwan.to ˈkɔ.sta/",
+      "meaning": "How much is it?",
+      "example": "Quanto costa questo biglietto?"
     }
   ]
 }

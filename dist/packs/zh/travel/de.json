@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "zh",
+  "native": "de",
+  "name": "Reisen",
+  "level": "A2",
+  "items": [
+    {
+      "id": "zh_travel_jichang",
+      "term": "机场",
+      "phonetic": "/tɕi˥ tʂʰɑŋ˨˩˦/",
+      "meaning": "Flughafen",
+      "example": "我们六点到机场。"
+    },
+    {
+      "id": "zh_travel_huzhao",
+      "term": "护照",
+      "phonetic": "/xu˥˩ tʂɑʊ˥˩/",
+      "meaning": "Reisepass",
+      "example": "别忘了带护照！"
+    },
+    {
+      "id": "zh_travel_piao",
+      "term": "票",
+      "phonetic": "/pʰjɑʊ˥˩/",
+      "meaning": "Fahrkarte, Ticket",
+      "example": "我在网上买了火车票。"
+    },
+    {
+      "id": "zh_travel_xinglixiang",
+      "term": "行李箱",
+      "phonetic": "/ɕiŋ˧˥ li˨˩˦ ɕjɑŋ˥/",
+      "meaning": "Koffer",
+      "example": "我的行李箱很重。"
+    },
+    {
+      "id": "zh_travel_hangban",
+      "term": "航班",
+      "phonetic": "/xɑŋ˧˥ pan˥/",
+      "meaning": "Flug",
+      "example": "我们的航班晚点了一个小时。"
+    },
+    {
+      "id": "zh_travel_chezhan",
+      "term": "车站",
+      "phonetic": "/tʂʰɤ˥ tʂan˥˩/",
+      "meaning": "Bahnhof",
+      "example": "车站离酒店很近。"
+    },
+    {
+      "id": "zh_travel_ditu",
+      "term": "地图",
+      "phonetic": "/ti˥˩ tʰu˧˥/",
+      "meaning": "Karte, Stadtplan",
+      "example": "你能在地图上指给我看吗？"
+    },
+    {
+      "id": "zh_travel_jiedao",
+      "term": "街道",
+      "phonetic": "/tɕjɛ˥ tɑʊ˥˩/",
+      "meaning": "Straße",
+      "example": "这条街道很安静。"
+    },
+    {
+      "id": "zh_travel_zuobian",
+      "term": "左边",
+      "phonetic": "/tswɔ˨˩˦ pjɛn/",
+      "meaning": "links",
+      "example": "超市在左边。"
+    },
+    {
+      "id": "zh_travel_youbian",
+      "term": "右边",
+      "phonetic": "/joʊ˥˩ pjɛn/",
+      "meaning": "rechts",
+      "example": "银行在右边。"
+    },
+    {
+      "id": "zh_travel_fangjian",
+      "term": "房间",
+      "phonetic": "/fɑŋ˧˥ tɕjɛn˥/",
+      "meaning": "Zimmer",
+      "example": "我们的房间能看到大海。"
+    },
+    {
+      "id": "zh_travel_yaoshi",
+      "term": "钥匙",
+      "phonetic": "/jɑʊ˥˩ ʂʐ̩/",
+      "meaning": "Schlüssel",
+      "example": "我把房间钥匙丢了。"
+    },
+    {
+      "id": "zh_travel_zaocan",
+      "term": "早餐",
+      "phonetic": "/tsɑʊ˨˩˦ tsʰan˥/",
+      "meaning": "Frühstück",
+      "example": "早餐七点开始供应。"
+    },
+    {
+      "id": "zh_travel_zai_nar",
+      "term": "…在哪儿？",
+      "phonetic": "/tsaɪ˥˩ nɑɻ˨˩˦/",
+      "meaning": "Wo ist…?",
+      "example": "最近的公交车站在哪儿？"
+    },
+    {
+      "id": "zh_travel_duoshao_qian",
+      "term": "多少钱？",
+      "phonetic": "/twɔ˥ ʂɑʊ tɕʰjɛn˧˥/",
+      "meaning": "Was kostet das?",
+      "example": "这张票多少钱？"
+    }
+  ]
+}

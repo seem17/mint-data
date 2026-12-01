@@ -2,113 +2,113 @@
   "id": "travel",
   "learning": "ja",
   "native": "ru",
-  "name": "Travel",
+  "name": "Путешествия",
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "привет, здравствуйте",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "ja_travel_kuukou",
+      "term": "空港",
+      "phonetic": "/kɯːkoː/",
+      "meaning": "аэропорт",
+      "example": "六時に空港に着きます。"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "спасибо, благодарю",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "ja_travel_pasupooto",
+      "term": "パスポート",
+      "phonetic": "/pasɯpoːto/",
+      "meaning": "паспорт",
+      "example": "パスポートを忘れないでください。"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "доброе утро",
-      "example": "Buenos días a todos."
+      "id": "ja_travel_kippu",
+      "term": "切符",
+      "phonetic": "/kippɯ/",
+      "meaning": "билет",
+      "example": "駅で電車の切符を買いました。"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "пожалуйста",
-      "example": "Un café solo, por favor."
+      "id": "ja_travel_suutsukeesu",
+      "term": "スーツケース",
+      "phonetic": "/sɯːtsɯkeːsɯ/",
+      "meaning": "чемодан",
+      "example": "私のスーツケースはとても重いです。"
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "до свидания, пока",
-      "example": "Adiós, nos vemos mañana."
+      "id": "ja_travel_furaito",
+      "term": "フライト",
+      "phonetic": "/ɸɯɾaito/",
+      "meaning": "рейс, полёт",
+      "example": "フライトが一時間遅れています。"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "да",
-      "example": "Sí, estoy de acuerdo."
+      "id": "ja_travel_eki",
+      "term": "駅",
+      "phonetic": "/eki/",
+      "meaning": "вокзал, станция",
+      "example": "駅はホテルの近くにあります。"
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "нет",
-      "example": "No, no tengo tiempo ahora."
+      "id": "ja_travel_chizu",
+      "term": "地図",
+      "phonetic": "/tɕizɯ/",
+      "meaning": "карта",
+      "example": "地図で見せてもらえますか？"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "друг",
-      "example": "Él es mi mejor amigo."
+      "id": "ja_travel_toori",
+      "term": "通り",
+      "phonetic": "/toːɾi/",
+      "meaning": "улица",
+      "example": "博物館はこの通りにあります。"
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "время, погода",
-      "example": "El tiempo pasa muy rápido."
+      "id": "ja_travel_hidari",
+      "term": "左",
+      "phonetic": "/hidaɾi/",
+      "meaning": "налево, слева",
+      "example": "次の角を左に曲がってください。"
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "жизнь",
-      "example": "La vida es una aventura."
+      "id": "ja_travel_migi",
+      "term": "右",
+      "phonetic": "/miɡi/",
+      "meaning": "направо, справа",
+      "example": "銀行は右にあります。"
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "дом",
-      "example": "Mi casa tiene un jardín."
+      "id": "ja_travel_heya",
+      "term": "部屋",
+      "phonetic": "/heja/",
+      "meaning": "комната, номер",
+      "example": "部屋から海が見えます。"
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "вода",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "ja_travel_kagi",
+      "term": "鍵",
+      "phonetic": "/kaɡi/",
+      "meaning": "ключ",
+      "example": "部屋の鍵をなくしました。"
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "еда, пища",
-      "example": "La comida española es deliciosa."
+      "id": "ja_travel_asagohan",
+      "term": "朝ご飯",
+      "phonetic": "/asaɡohaɴ/",
+      "meaning": "завтрак",
+      "example": "朝ご飯は七時からです。"
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "работа",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "ja_travel_doko_desu_ka",
+      "term": "…はどこですか",
+      "phonetic": "/wa doko desɯ ka/",
+      "meaning": "Где…?",
+      "example": "一番近いバス停はどこですか？"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "ночь, вечер",
-      "example": "Buenas noches, que descanses."
+      "id": "ja_travel_ikura_desu_ka",
+      "term": "いくらですか",
+      "phonetic": "/ikɯɾa desɯ ka/",
+      "meaning": "Сколько стоит?",
+      "example": "この切符はいくらですか？"
     }
   ]
 }

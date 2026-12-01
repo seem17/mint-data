@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "fr",
+  "native": "zh",
+  "name": "基础词汇",
+  "level": "A1",
+  "items": [
+    {
+      "id": "fr_top300_salut",
+      "term": "salut",
+      "phonetic": "/sa.ly/",
+      "meaning": "嗨，你好",
+      "example": "Salut ! Ça va aujourd'hui ?"
+    },
+    {
+      "id": "fr_top300_merci",
+      "term": "merci",
+      "phonetic": "/mɛʁ.si/",
+      "meaning": "谢谢",
+      "example": "Merci pour ton aide."
+    },
+    {
+      "id": "fr_top300_bonjour",
+      "term": "bonjour",
+      "phonetic": "/bɔ̃.ʒuʁ/",
+      "meaning": "你好，早上好",
+      "example": "Bonjour à tous !"
+    },
+    {
+      "id": "fr_top300_sil_vous_plait",
+      "term": "s'il vous plaît",
+      "phonetic": "/sil vu plɛ/",
+      "meaning": "请",
+      "example": "Un café, s'il vous plaît."
+    },
+    {
+      "id": "fr_top300_au_revoir",
+      "term": "au revoir",
+      "phonetic": "/o ʁə.vwaʁ/",
+      "meaning": "再见",
+      "example": "Au revoir, à demain !"
+    },
+    {
+      "id": "fr_top300_oui",
+      "term": "oui",
+      "phonetic": "/wi/",
+      "meaning": "是的，对",
+      "example": "Oui, je suis d'accord."
+    },
+    {
+      "id": "fr_top300_non",
+      "term": "non",
+      "phonetic": "/nɔ̃/",
+      "meaning": "不，不是",
+      "example": "Non, je n'ai pas le temps maintenant."
+    },
+    {
+      "id": "fr_top300_ami",
+      "term": "l'ami",
+      "phonetic": "/la.mi/",
+      "meaning": "朋友",
+      "example": "C'est mon meilleur ami."
+    },
+    {
+      "id": "fr_top300_temps",
+      "term": "le temps",
+      "phonetic": "/lə tɑ̃/",
+      "meaning": "时间，天气",
+      "example": "Le temps passe très vite."
+    },
+    {
+      "id": "fr_top300_vie",
+      "term": "la vie",
+      "phonetic": "/la vi/",
+      "meaning": "生活，生命",
+      "example": "La vie est une aventure."
+    },
+    {
+      "id": "fr_top300_maison",
+      "term": "la maison",
+      "phonetic": "/la mɛ.zɔ̃/",
+      "meaning": "家，房子",
+      "example": "Notre maison a un petit jardin."
+    },
+    {
+      "id": "fr_top300_eau",
+      "term": "l'eau",
+      "phonetic": "/lo/",
+      "meaning": "水",
+      "example": "Je bois un verre d'eau fraîche."
+    },
+    {
+      "id": "fr_top300_nourriture",
+      "term": "la nourriture",
+      "phonetic": "/la nu.ʁi.tyʁ/",
+      "meaning": "食物",
+      "example": "La nourriture ici est délicieuse."
+    },
+    {
+      "id": "fr_top300_travail",
+      "term": "le travail",
+      "phonetic": "/lə tʁa.vaj/",
+      "meaning": "工作",
+      "example": "J'ai beaucoup de travail aujourd'hui."
+    },
+    {
+      "id": "fr_top300_nuit",
+      "term": "la nuit",
+      "phonetic": "/la nɥi/",
+      "meaning": "夜晚",
+      "example": "La nuit était très calme."
+    }
+  ]
+}

@@ -2,113 +2,113 @@
   "id": "top-300",
   "learning": "it",
   "native": "uz",
-  "name": "Essentials",
+  "name": "Asosiy so'zlar",
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "salom",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "it_top300_ciao",
+      "term": "ciao",
+      "phonetic": "/ˈtʃa.o/",
+      "meaning": "salom, xayr",
+      "example": "Ciao! Come stai oggi?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "it_top300_grazie",
+      "term": "grazie",
+      "phonetic": "/ˈɡrat.tsje/",
       "meaning": "rahmat, tashakkur",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "Grazie per il tuo aiuto."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
+      "id": "it_top300_buongiorno",
+      "term": "buongiorno",
+      "phonetic": "/bwonˈdʒor.no/",
       "meaning": "xayrli tong",
-      "example": "Buenos días a todos."
+      "example": "Buongiorno a tutti!"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "it_top300_per_favore",
+      "term": "per favore",
+      "phonetic": "/per faˈvo.re/",
       "meaning": "iltimos",
-      "example": "Un café solo, por favor."
+      "example": "Un caffè, per favore."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "it_top300_arrivederci",
+      "term": "arrivederci",
+      "phonetic": "/ar.ri.veˈder.tʃi/",
       "meaning": "xayr, ko'rishguncha",
-      "example": "Adiós, nos vemos mañana."
+      "example": "Arrivederci, a domani!"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
+      "id": "it_top300_si",
+      "term": "sì",
       "phonetic": "/si/",
       "meaning": "ha",
-      "example": "Sí, estoy de acuerdo."
+      "example": "Sì, sono d'accordo."
     },
     {
-      "id": "es_top300_no",
+      "id": "it_top300_no",
       "term": "no",
-      "phonetic": "/no/",
+      "phonetic": "/nɔ/",
       "meaning": "yo'q",
-      "example": "No, no tengo tiempo ahora."
+      "example": "No, adesso non ho tempo."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "it_top300_amico",
+      "term": "l'amico",
+      "phonetic": "/laˈmi.ko/",
       "meaning": "do'st",
-      "example": "Él es mi mejor amigo."
+      "example": "Lui è il mio migliore amico."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
+      "id": "it_top300_tempo",
+      "term": "il tempo",
+      "phonetic": "/il ˈtɛm.po/",
       "meaning": "vaqt, ob-havo",
-      "example": "El tiempo pasa muy rápido."
+      "example": "Il tempo passa molto in fretta."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "it_top300_vita",
+      "term": "la vita",
+      "phonetic": "/la ˈvi.ta/",
       "meaning": "hayot",
-      "example": "La vida es una aventura."
+      "example": "La vita è un'avventura."
     },
     {
-      "id": "es_top300_casa",
+      "id": "it_top300_casa",
       "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "phonetic": "/la ˈka.sa/",
       "meaning": "uy",
-      "example": "Mi casa tiene un jardín."
+      "example": "La nostra casa ha un piccolo giardino."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "it_top300_acqua",
+      "term": "l'acqua",
+      "phonetic": "/ˈlak.kwa/",
       "meaning": "suv",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "Bevo un bicchiere d'acqua fresca."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "ovqat, taom",
-      "example": "La comida española es deliciosa."
+      "id": "it_top300_cibo",
+      "term": "il cibo",
+      "phonetic": "/il ˈtʃi.bo/",
+      "meaning": "ovqat",
+      "example": "Il cibo qui è delizioso."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "it_top300_lavoro",
+      "term": "il lavoro",
+      "phonetic": "/il laˈvo.ro/",
       "meaning": "ish, mehnat",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "Oggi ho molto lavoro."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "tun, kecha",
-      "example": "Buenas noches, que descanses."
+      "id": "it_top300_notte",
+      "term": "la notte",
+      "phonetic": "/la ˈnɔt.te/",
+      "meaning": "tun",
+      "example": "La notte era molto tranquilla."
     }
   ]
 }

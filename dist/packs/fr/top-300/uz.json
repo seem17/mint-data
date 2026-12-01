@@ -2,113 +2,113 @@
   "id": "top-300",
   "learning": "fr",
   "native": "uz",
-  "name": "Essentials",
+  "name": "Asosiy so'zlar",
   "level": "A1",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
+      "id": "fr_top300_salut",
+      "term": "salut",
+      "phonetic": "/sa.ly/",
       "meaning": "salom",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "example": "Salut ! Ça va aujourd'hui ?"
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
+      "id": "fr_top300_merci",
+      "term": "merci",
+      "phonetic": "/mɛʁ.si/",
       "meaning": "rahmat, tashakkur",
-      "example": "Muchas gracias por tu ayuda."
+      "example": "Merci pour ton aide."
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "xayrli tong",
-      "example": "Buenos días a todos."
+      "id": "fr_top300_bonjour",
+      "term": "bonjour",
+      "phonetic": "/bɔ̃.ʒuʁ/",
+      "meaning": "salom, xayrli kun",
+      "example": "Bonjour à tous !"
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
+      "id": "fr_top300_sil_vous_plait",
+      "term": "s'il vous plaît",
+      "phonetic": "/sil vu plɛ/",
       "meaning": "iltimos",
-      "example": "Un café solo, por favor."
+      "example": "Un café, s'il vous plaît."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
+      "id": "fr_top300_au_revoir",
+      "term": "au revoir",
+      "phonetic": "/o ʁə.vwaʁ/",
       "meaning": "xayr, ko'rishguncha",
-      "example": "Adiós, nos vemos mañana."
+      "example": "Au revoir, à demain !"
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
+      "id": "fr_top300_oui",
+      "term": "oui",
+      "phonetic": "/wi/",
       "meaning": "ha",
-      "example": "Sí, estoy de acuerdo."
+      "example": "Oui, je suis d'accord."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
+      "id": "fr_top300_non",
+      "term": "non",
+      "phonetic": "/nɔ̃/",
       "meaning": "yo'q",
-      "example": "No, no tengo tiempo ahora."
+      "example": "Non, je n'ai pas le temps maintenant."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
+      "id": "fr_top300_ami",
+      "term": "l'ami",
+      "phonetic": "/la.mi/",
       "meaning": "do'st",
-      "example": "Él es mi mejor amigo."
+      "example": "C'est mon meilleur ami."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
+      "id": "fr_top300_temps",
+      "term": "le temps",
+      "phonetic": "/lə tɑ̃/",
       "meaning": "vaqt, ob-havo",
-      "example": "El tiempo pasa muy rápido."
+      "example": "Le temps passe très vite."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
+      "id": "fr_top300_vie",
+      "term": "la vie",
+      "phonetic": "/la vi/",
       "meaning": "hayot",
-      "example": "La vida es una aventura."
+      "example": "La vie est une aventure."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
+      "id": "fr_top300_maison",
+      "term": "la maison",
+      "phonetic": "/la mɛ.zɔ̃/",
       "meaning": "uy",
-      "example": "Mi casa tiene un jardín."
+      "example": "Notre maison a un petit jardin."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
+      "id": "fr_top300_eau",
+      "term": "l'eau",
+      "phonetic": "/lo/",
       "meaning": "suv",
-      "example": "Bebo un vaso de agua fresca."
+      "example": "Je bois un verre d'eau fraîche."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "ovqat, taom",
-      "example": "La comida española es deliciosa."
+      "id": "fr_top300_nourriture",
+      "term": "la nourriture",
+      "phonetic": "/la nu.ʁi.tyʁ/",
+      "meaning": "ovqat",
+      "example": "La nourriture ici est délicieuse."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
+      "id": "fr_top300_travail",
+      "term": "le travail",
+      "phonetic": "/lə tʁa.vaj/",
       "meaning": "ish, mehnat",
-      "example": "Tengo mucho trabajo hoy."
+      "example": "J'ai beaucoup de travail aujourd'hui."
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "tun, kecha",
-      "example": "Buenas noches, que descanses."
+      "id": "fr_top300_nuit",
+      "term": "la nuit",
+      "phonetic": "/la nɥi/",
+      "meaning": "tun",
+      "example": "La nuit était très calme."
     }
   ]
 }

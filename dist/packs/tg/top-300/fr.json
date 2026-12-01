@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "tg",
+  "native": "fr",
+  "name": "L'essentiel",
+  "level": "A1",
+  "items": [
+    {
+      "id": "tg_top300_salom",
+      "term": "салом",
+      "phonetic": "/sɑˈlɔm/",
+      "meaning": "bonjour, salut",
+      "example": "Салом! Имрӯз аҳволатон чӣ хел?"
+    },
+    {
+      "id": "tg_top300_tashakkur",
+      "term": "ташаккур",
+      "phonetic": "/tɑʃɑkˈkur/",
+      "meaning": "merci",
+      "example": "Барои ёриатон ташаккур."
+    },
+    {
+      "id": "tg_top300_subh_ba_khayr",
+      "term": "субҳ ба хайр",
+      "phonetic": "/subh bɑ χɑjr/",
+      "meaning": "bonjour",
+      "example": "Субҳ ба хайр, дӯстон!"
+    },
+    {
+      "id": "tg_top300_iltimos",
+      "term": "илтимос",
+      "phonetic": "/iltiˈmɔs/",
+      "meaning": "s'il vous plaît",
+      "example": "Як қаҳва, илтимос."
+    },
+    {
+      "id": "tg_top300_khayr",
+      "term": "хайр",
+      "phonetic": "/χɑjr/",
+      "meaning": "au revoir",
+      "example": "Хайр, то фардо!"
+    },
+    {
+      "id": "tg_top300_ha",
+      "term": "ҳа",
+      "phonetic": "/hɑ/",
+      "meaning": "oui",
+      "example": "Ҳа, ман розӣ ҳастам."
+    },
+    {
+      "id": "tg_top300_ne",
+      "term": "не",
+      "phonetic": "/nɛ/",
+      "meaning": "non",
+      "example": "Не, ҳозир вақт надорам."
+    },
+    {
+      "id": "tg_top300_dust",
+      "term": "дӯст",
+      "phonetic": "/dɵst/",
+      "meaning": "ami",
+      "example": "Ӯ дӯсти беҳтарини ман аст."
+    },
+    {
+      "id": "tg_top300_vaqt",
+      "term": "вақт",
+      "phonetic": "/vɑqt/",
+      "meaning": "temps",
+      "example": "Вақт хеле зуд мегузарад."
+    },
+    {
+      "id": "tg_top300_zindagi",
+      "term": "зиндагӣ",
+      "phonetic": "/zindɑˈɡi/",
+      "meaning": "vie",
+      "example": "Зиндагӣ зебост."
+    },
+    {
+      "id": "tg_top300_khona",
+      "term": "хона",
+      "phonetic": "/χɔˈnɑ/",
+      "meaning": "maison",
+      "example": "Хонаи мо боғчаи хурд дорад."
+    },
+    {
+      "id": "tg_top300_ob",
+      "term": "об",
+      "phonetic": "/ɔb/",
+      "meaning": "eau",
+      "example": "Ман як стакан оби хунук менӯшам."
+    },
+    {
+      "id": "tg_top300_khurok",
+      "term": "хӯрок",
+      "phonetic": "/χɵˈrɔk/",
+      "meaning": "nourriture",
+      "example": "Хӯроки ин ҷо хеле болаззат аст."
+    },
+    {
+      "id": "tg_top300_kor",
+      "term": "кор",
+      "phonetic": "/kɔr/",
+      "meaning": "travail",
+      "example": "Имрӯз кори ман бисёр аст."
+    },
+    {
+      "id": "tg_top300_shab",
+      "term": "шаб",
+      "phonetic": "/ʃɑb/",
+      "meaning": "nuit",
+      "example": "Шаб хеле ором буд."
+    }
+  ]
+}

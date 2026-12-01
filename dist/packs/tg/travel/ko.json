@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "tg",
+  "native": "ko",
+  "name": "여행",
+  "level": "A2",
+  "items": [
+    {
+      "id": "tg_travel_furudgoh",
+      "term": "фурудгоҳ",
+      "phonetic": "/furudˈɡɔh/",
+      "meaning": "공항",
+      "example": "Мо соати шаш ба фурудгоҳ мерасем."
+    },
+    {
+      "id": "tg_travel_shinosnoma",
+      "term": "шиноснома",
+      "phonetic": "/ʃinɔsnɔˈmɑ/",
+      "meaning": "여권",
+      "example": "Шиносномаатро фаромӯш накун!"
+    },
+    {
+      "id": "tg_travel_chipta",
+      "term": "чипта",
+      "phonetic": "/tʃipˈtɑ/",
+      "meaning": "표, 티켓",
+      "example": "Ман чиптаи қаторро онлайн харидам."
+    },
+    {
+      "id": "tg_travel_jomadon",
+      "term": "ҷомадон",
+      "phonetic": "/dʒɔmɑˈdɔn/",
+      "meaning": "여행 가방",
+      "example": "Ҷомадони ман хеле вазнин аст."
+    },
+    {
+      "id": "tg_travel_parvoz",
+      "term": "парвоз",
+      "phonetic": "/pɑrˈvɔz/",
+      "meaning": "항공편",
+      "example": "Парвози мо як соат дер мекунад."
+    },
+    {
+      "id": "tg_travel_istgoh",
+      "term": "истгоҳ",
+      "phonetic": "/istˈɡɔh/",
+      "meaning": "역",
+      "example": "Истгоҳ дар наздикии меҳмонхона аст."
+    },
+    {
+      "id": "tg_travel_kharita",
+      "term": "харита",
+      "phonetic": "/χɑriˈtɑ/",
+      "meaning": "지도",
+      "example": "Метавонед дар харита нишон диҳед?"
+    },
+    {
+      "id": "tg_travel_kucha",
+      "term": "кӯча",
+      "phonetic": "/kɵˈtʃɑ/",
+      "meaning": "거리, 길",
+      "example": "Осорхона дар ҳамин кӯча ҷойгир аст."
+    },
+    {
+      "id": "tg_travel_chap",
+      "term": "чап",
+      "phonetic": "/tʃɑp/",
+      "meaning": "왼쪽",
+      "example": "Дар чорроҳаи навбатӣ ба чап гардед."
+    },
+    {
+      "id": "tg_travel_rost",
+      "term": "рост",
+      "phonetic": "/rɔst/",
+      "meaning": "오른쪽",
+      "example": "Бонк дар тарафи рост аст."
+    },
+    {
+      "id": "tg_travel_hujra",
+      "term": "ҳуҷра",
+      "phonetic": "/hudʒˈrɑ/",
+      "meaning": "방",
+      "example": "Аз ҳуҷраи мо баҳр намоён аст."
+    },
+    {
+      "id": "tg_travel_kalid",
+      "term": "калид",
+      "phonetic": "/kɑˈlid/",
+      "meaning": "열쇠",
+      "example": "Ман калиди ҳуҷраамро гум кардам."
+    },
+    {
+      "id": "tg_travel_nahori",
+      "term": "наҳорӣ",
+      "phonetic": "/nɑhɔˈri/",
+      "meaning": "아침 식사",
+      "example": "Наҳорӣ аз соати ҳафт дода мешавад."
+    },
+    {
+      "id": "tg_travel_dar_kujost",
+      "term": "…дар куҷост?",
+      "phonetic": "/dɑr kuˈdʒɔst/",
+      "meaning": "…어디예요?",
+      "example": "Истгоҳи наздиктарини автобус дар куҷост?"
+    },
+    {
+      "id": "tg_travel_narkhash_chand",
+      "term": "Нархаш чанд?",
+      "phonetic": "/nɑrˈχɑʃ tʃɑnd/",
+      "meaning": "얼마예요?",
+      "example": "Нархи ин чипта чанд аст?"
+    }
+  ]
+}

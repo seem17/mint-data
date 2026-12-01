@@ -1,0 +1,114 @@
+{
+  "id": "top-300",
+  "learning": "fr",
+  "native": "ar",
+  "name": "الأساسيات",
+  "level": "A1",
+  "items": [
+    {
+      "id": "fr_top300_salut",
+      "term": "salut",
+      "phonetic": "/sa.ly/",
+      "meaning": "أهلًا، مرحبًا",
+      "example": "Salut ! Ça va aujourd'hui ?"
+    },
+    {
+      "id": "fr_top300_merci",
+      "term": "merci",
+      "phonetic": "/mɛʁ.si/",
+      "meaning": "شكرًا",
+      "example": "Merci pour ton aide."
+    },
+    {
+      "id": "fr_top300_bonjour",
+      "term": "bonjour",
+      "phonetic": "/bɔ̃.ʒuʁ/",
+      "meaning": "مرحبًا، صباح الخير",
+      "example": "Bonjour à tous !"
+    },
+    {
+      "id": "fr_top300_sil_vous_plait",
+      "term": "s'il vous plaît",
+      "phonetic": "/sil vu plɛ/",
+      "meaning": "من فضلك",
+      "example": "Un café, s'il vous plaît."
+    },
+    {
+      "id": "fr_top300_au_revoir",
+      "term": "au revoir",
+      "phonetic": "/o ʁə.vwaʁ/",
+      "meaning": "مع السلامة",
+      "example": "Au revoir, à demain !"
+    },
+    {
+      "id": "fr_top300_oui",
+      "term": "oui",
+      "phonetic": "/wi/",
+      "meaning": "نعم",
+      "example": "Oui, je suis d'accord."
+    },
+    {
+      "id": "fr_top300_non",
+      "term": "non",
+      "phonetic": "/nɔ̃/",
+      "meaning": "لا",
+      "example": "Non, je n'ai pas le temps maintenant."
+    },
+    {
+      "id": "fr_top300_ami",
+      "term": "l'ami",
+      "phonetic": "/la.mi/",
+      "meaning": "صديق",
+      "example": "C'est mon meilleur ami."
+    },
+    {
+      "id": "fr_top300_temps",
+      "term": "le temps",
+      "phonetic": "/lə tɑ̃/",
+      "meaning": "وقت، طقس",
+      "example": "Le temps passe très vite."
+    },
+    {
+      "id": "fr_top300_vie",
+      "term": "la vie",
+      "phonetic": "/la vi/",
+      "meaning": "حياة",
+      "example": "La vie est une aventure."
+    },
+    {
+      "id": "fr_top300_maison",
+      "term": "la maison",
+      "phonetic": "/la mɛ.zɔ̃/",
+      "meaning": "بيت، منزل",
+      "example": "Notre maison a un petit jardin."
+    },
+    {
+      "id": "fr_top300_eau",
+      "term": "l'eau",
+      "phonetic": "/lo/",
+      "meaning": "ماء",
+      "example": "Je bois un verre d'eau fraîche."
+    },
+    {
+      "id": "fr_top300_nourriture",
+      "term": "la nourriture",
+      "phonetic": "/la nu.ʁi.tyʁ/",
+      "meaning": "طعام",
+      "example": "La nourriture ici est délicieuse."
+    },
+    {
+      "id": "fr_top300_travail",
+      "term": "le travail",
+      "phonetic": "/lə tʁa.vaj/",
+      "meaning": "عمل، وظيفة",
+      "example": "J'ai beaucoup de travail aujourd'hui."
+    },
+    {
+      "id": "fr_top300_nuit",
+      "term": "la nuit",
+      "phonetic": "/la nɥi/",
+      "meaning": "ليل",
+      "example": "La nuit était très calme."
+    }
+  ]
+}

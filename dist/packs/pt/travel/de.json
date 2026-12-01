@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "pt",
+  "native": "de",
+  "name": "Reisen",
+  "level": "A2",
+  "items": [
+    {
+      "id": "pt_travel_aeroporto",
+      "term": "o aeroporto",
+      "phonetic": "/u a.e.ɾoˈpoʁ.tu/",
+      "meaning": "Flughafen",
+      "example": "Chegamos ao aeroporto às seis."
+    },
+    {
+      "id": "pt_travel_passaporte",
+      "term": "o passaporte",
+      "phonetic": "/u pa.saˈpɔʁ.tʃi/",
+      "meaning": "Reisepass",
+      "example": "Não esqueça o seu passaporte!"
+    },
+    {
+      "id": "pt_travel_passagem",
+      "term": "a passagem",
+      "phonetic": "/a paˈsa.ʒẽj̃/",
+      "meaning": "Fahrkarte, Ticket",
+      "example": "Comprei a passagem de trem pela internet."
+    },
+    {
+      "id": "pt_travel_mala",
+      "term": "a mala",
+      "phonetic": "/a ˈma.lɐ/",
+      "meaning": "Koffer",
+      "example": "Minha mala está muito pesada."
+    },
+    {
+      "id": "pt_travel_voo",
+      "term": "o voo",
+      "phonetic": "/u ˈvo.u/",
+      "meaning": "Flug",
+      "example": "Nosso voo está uma hora atrasado."
+    },
+    {
+      "id": "pt_travel_estacao",
+      "term": "a estação",
+      "phonetic": "/a is.taˈsɐ̃w̃/",
+      "meaning": "Bahnhof",
+      "example": "A estação fica perto do hotel."
+    },
+    {
+      "id": "pt_travel_mapa",
+      "term": "o mapa",
+      "phonetic": "/u ˈma.pɐ/",
+      "meaning": "Karte, Stadtplan",
+      "example": "Pode me mostrar no mapa?"
+    },
+    {
+      "id": "pt_travel_rua",
+      "term": "a rua",
+      "phonetic": "/a ˈʁu.ɐ/",
+      "meaning": "Straße",
+      "example": "O museu fica nesta rua."
+    },
+    {
+      "id": "pt_travel_a_esquerda",
+      "term": "à esquerda",
+      "phonetic": "/a isˈkeʁ.dɐ/",
+      "meaning": "links",
+      "example": "Vire à esquerda na próxima esquina."
+    },
+    {
+      "id": "pt_travel_a_direita",
+      "term": "à direita",
+      "phonetic": "/a dʒiˈɾej.tɐ/",
+      "meaning": "rechts",
+      "example": "O banco fica à direita."
+    },
+    {
+      "id": "pt_travel_quarto",
+      "term": "o quarto",
+      "phonetic": "/u ˈkwaʁ.tu/",
+      "meaning": "Zimmer",
+      "example": "Nosso quarto tem vista para o mar."
+    },
+    {
+      "id": "pt_travel_chave",
+      "term": "a chave",
+      "phonetic": "/a ˈʃa.vi/",
+      "meaning": "Schlüssel",
+      "example": "Perdi a chave do meu quarto."
+    },
+    {
+      "id": "pt_travel_cafe_da_manha",
+      "term": "o café da manhã",
+      "phonetic": "/u kaˈfɛ da mɐˈɲɐ̃/",
+      "meaning": "Frühstück",
+      "example": "O café da manhã é servido a partir das sete."
+    },
+    {
+      "id": "pt_travel_onde_fica",
+      "term": "Onde fica…?",
+      "phonetic": "/ˈõ.dʒi ˈfi.kɐ/",
+      "meaning": "Wo ist…?",
+      "example": "Onde fica o ponto de ônibus mais próximo?"
+    },
+    {
+      "id": "pt_travel_quanto_custa",
+      "term": "Quanto custa?",
+      "phonetic": "/ˈkwɐ̃.tu ˈkus.tɐ/",
+      "meaning": "Was kostet das?",
+      "example": "Quanto custa esta passagem?"
+    }
+  ]
+}

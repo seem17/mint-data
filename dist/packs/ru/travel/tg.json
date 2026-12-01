@@ -2,113 +2,113 @@
   "id": "travel",
   "learning": "ru",
   "native": "tg",
-  "name": "Travel",
+  "name": "Сафар",
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "салом",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "ru_travel_aeroport",
+      "term": "аэропорт",
+      "phonetic": "/ɐɛrɐˈport/",
+      "meaning": "фурудгоҳ",
+      "example": "Мы приедем в аэропорт в шесть."
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "ташаккур, раҳмат",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "ru_travel_pasport",
+      "term": "паспорт",
+      "phonetic": "/ˈpaspərt/",
+      "meaning": "шиноснома",
+      "example": "Не забудь свой паспорт!"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "субҳ ба хайр",
-      "example": "Buenos días a todos."
+      "id": "ru_travel_bilet",
+      "term": "билет",
+      "phonetic": "/bʲɪˈlʲet/",
+      "meaning": "чипта, билет",
+      "example": "Я купил билет на поезд онлайн."
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "марҳамат, илтимос",
-      "example": "Un café solo, por favor."
+      "id": "ru_travel_chemodan",
+      "term": "чемодан",
+      "phonetic": "/tɕɪmɐˈdan/",
+      "meaning": "ҷомадон",
+      "example": "Мой чемодан очень тяжёлый."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "хайр, то боздид",
-      "example": "Adiós, nos vemos mañana."
+      "id": "ru_travel_reys",
+      "term": "рейс",
+      "phonetic": "/rʲejs/",
+      "meaning": "парвоз",
+      "example": "Наш рейс задерживается на час."
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "ҳа, бале",
-      "example": "Sí, estoy de acuerdo."
+      "id": "ru_travel_vokzal",
+      "term": "вокзал",
+      "phonetic": "/vɐˈkzal/",
+      "meaning": "истгоҳ, вокзал",
+      "example": "Вокзал находится рядом с гостиницей."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "не, на",
-      "example": "No, no tengo tiempo ahora."
+      "id": "ru_travel_karta",
+      "term": "карта",
+      "phonetic": "/ˈkartə/",
+      "meaning": "харита",
+      "example": "Покажите мне, пожалуйста, на карте."
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "дӯст",
-      "example": "Él es mi mejor amigo."
+      "id": "ru_travel_ulitsa",
+      "term": "улица",
+      "phonetic": "/ˈulʲɪtsə/",
+      "meaning": "кӯча",
+      "example": "Музей находится на этой улице."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "вақт, ҳаво",
-      "example": "El tiempo pasa muy rápido."
+      "id": "ru_travel_nalevo",
+      "term": "налево",
+      "phonetic": "/nɐˈlʲevə/",
+      "meaning": "чап, ба чап",
+      "example": "На следующем углу поверните налево."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "зиндагӣ, ҳаёт",
-      "example": "La vida es una aventura."
+      "id": "ru_travel_napravo",
+      "term": "направо",
+      "phonetic": "/nɐˈpravə/",
+      "meaning": "рост, ба рост",
+      "example": "Идите прямо, а потом направо."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "хона, манзил",
-      "example": "Mi casa tiene un jardín."
+      "id": "ru_travel_komnata",
+      "term": "комната",
+      "phonetic": "/ˈkomnətə/",
+      "meaning": "ҳуҷра, утоқ",
+      "example": "Из нашей комнаты видно море."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "об",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "ru_travel_klyuch",
+      "term": "ключ",
+      "phonetic": "/klʲutɕ/",
+      "meaning": "калид",
+      "example": "Я потерял ключ от комнаты."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "хӯрок, ғизо",
-      "example": "La comida española es deliciosa."
+      "id": "ru_travel_zavtrak",
+      "term": "завтрак",
+      "phonetic": "/ˈzaftrək/",
+      "meaning": "наҳорӣ",
+      "example": "Завтрак подают с семи часов."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "кор, фаъолият",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "ru_travel_gde",
+      "term": "Где…?",
+      "phonetic": "/ɡdʲe/",
+      "meaning": "…дар куҷост?",
+      "example": "Где ближайшая автобусная остановка?"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "шаб",
-      "example": "Buenas noches, que descanses."
+      "id": "ru_travel_skolko_stoit",
+      "term": "Сколько стоит?",
+      "phonetic": "/ˈskolʲkə ˈstoɪt/",
+      "meaning": "Нархаш чанд?",
+      "example": "Сколько стоит этот билет?"
     }
   ]
 }

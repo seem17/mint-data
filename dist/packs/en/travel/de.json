@@ -1,0 +1,114 @@
+{
+  "id": "travel",
+  "learning": "en",
+  "native": "de",
+  "name": "Reisen",
+  "level": "A2",
+  "items": [
+    {
+      "id": "en_travel_airport",
+      "term": "airport",
+      "phonetic": "/ˈɛrpɔːrt/",
+      "meaning": "Flughafen",
+      "example": "We arrive at the airport at six."
+    },
+    {
+      "id": "en_travel_passport",
+      "term": "passport",
+      "phonetic": "/ˈpæspɔːrt/",
+      "meaning": "Reisepass",
+      "example": "Don't forget your passport!"
+    },
+    {
+      "id": "en_travel_ticket",
+      "term": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "meaning": "Fahrkarte, Ticket",
+      "example": "I bought a train ticket online."
+    },
+    {
+      "id": "en_travel_suitcase",
+      "term": "suitcase",
+      "phonetic": "/ˈsuːtkeɪs/",
+      "meaning": "Koffer",
+      "example": "My suitcase is very heavy."
+    },
+    {
+      "id": "en_travel_flight",
+      "term": "flight",
+      "phonetic": "/flaɪt/",
+      "meaning": "Flug",
+      "example": "Our flight is an hour late."
+    },
+    {
+      "id": "en_travel_station",
+      "term": "station",
+      "phonetic": "/ˈsteɪʃən/",
+      "meaning": "Bahnhof",
+      "example": "The station is near the hotel."
+    },
+    {
+      "id": "en_travel_map",
+      "term": "map",
+      "phonetic": "/mæp/",
+      "meaning": "Karte, Stadtplan",
+      "example": "Can you show me on the map?"
+    },
+    {
+      "id": "en_travel_street",
+      "term": "street",
+      "phonetic": "/striːt/",
+      "meaning": "Straße",
+      "example": "The museum is on this street."
+    },
+    {
+      "id": "en_travel_left",
+      "term": "left",
+      "phonetic": "/lɛft/",
+      "meaning": "links",
+      "example": "Turn left at the next corner."
+    },
+    {
+      "id": "en_travel_right",
+      "term": "right",
+      "phonetic": "/raɪt/",
+      "meaning": "rechts",
+      "example": "The bank is on the right."
+    },
+    {
+      "id": "en_travel_room",
+      "term": "room",
+      "phonetic": "/ruːm/",
+      "meaning": "Zimmer",
+      "example": "Our room has a view of the sea."
+    },
+    {
+      "id": "en_travel_key",
+      "term": "key",
+      "phonetic": "/kiː/",
+      "meaning": "Schlüssel",
+      "example": "I lost the key to my room."
+    },
+    {
+      "id": "en_travel_breakfast",
+      "term": "breakfast",
+      "phonetic": "/ˈbrɛkfəst/",
+      "meaning": "Frühstück",
+      "example": "Breakfast is served from seven."
+    },
+    {
+      "id": "en_travel_where_is",
+      "term": "Where is…?",
+      "phonetic": "/wɛr ɪz/",
+      "meaning": "Wo ist…?",
+      "example": "Where is the nearest bus stop?"
+    },
+    {
+      "id": "en_travel_how_much",
+      "term": "How much is it?",
+      "phonetic": "/haʊ ˈmʌtʃ ɪz ɪt/",
+      "meaning": "Was kostet das?",
+      "example": "How much is this ticket?"
+    }
+  ]
+}

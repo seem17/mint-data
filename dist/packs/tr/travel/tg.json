@@ -2,113 +2,113 @@
   "id": "travel",
   "learning": "tr",
   "native": "tg",
-  "name": "Travel",
+  "name": "Сафар",
   "level": "A2",
   "items": [
     {
-      "id": "es_top300_hola",
-      "term": "hola",
-      "phonetic": "/ˈo.la/",
-      "meaning": "салом",
-      "example": "¡Hola! ¿Cómo estás hoy?"
+      "id": "tr_travel_havalimani",
+      "term": "havalimanı",
+      "phonetic": "/havaˈlimanɯ/",
+      "meaning": "фурудгоҳ",
+      "example": "Havalimanına saat altıda varıyoruz."
     },
     {
-      "id": "es_top300_gracias",
-      "term": "gracias",
-      "phonetic": "/ˈɡɾa.θjas/",
-      "meaning": "ташаккур, раҳмат",
-      "example": "Muchas gracias por tu ayuda."
+      "id": "tr_travel_pasaport",
+      "term": "pasaport",
+      "phonetic": "/pasaˈpoɾt/",
+      "meaning": "шиноснома",
+      "example": "Pasaportunu unutma!"
     },
     {
-      "id": "es_top300_buenos_dias",
-      "term": "buenos días",
-      "phonetic": "/ˈbwe.noz ˈði.as/",
-      "meaning": "субҳ ба хайр",
-      "example": "Buenos días a todos."
+      "id": "tr_travel_bilet",
+      "term": "bilet",
+      "phonetic": "/biˈlet/",
+      "meaning": "чипта, билет",
+      "example": "Tren biletini internetten aldım."
     },
     {
-      "id": "es_top300_por_favor",
-      "term": "por favor",
-      "phonetic": "/poɾ faˈβoɾ/",
-      "meaning": "марҳамат, илтимос",
-      "example": "Un café solo, por favor."
+      "id": "tr_travel_bavul",
+      "term": "bavul",
+      "phonetic": "/baˈvul/",
+      "meaning": "ҷомадон",
+      "example": "Bavulum çok ağır."
     },
     {
-      "id": "es_top300_adios",
-      "term": "adiós",
-      "phonetic": "/aˈðjos/",
-      "meaning": "хайр, то боздид",
-      "example": "Adiós, nos vemos mañana."
+      "id": "tr_travel_ucus",
+      "term": "uçuş",
+      "phonetic": "/uˈtʃuʃ/",
+      "meaning": "парвоз",
+      "example": "Uçuşumuz bir saat rötarlı."
     },
     {
-      "id": "es_top300_si",
-      "term": "sí",
-      "phonetic": "/si/",
-      "meaning": "ҳа, бале",
-      "example": "Sí, estoy de acuerdo."
+      "id": "tr_travel_istasyon",
+      "term": "istasyon",
+      "phonetic": "/istasˈjon/",
+      "meaning": "истгоҳ, вокзал",
+      "example": "İstasyon otelin yakınında."
     },
     {
-      "id": "es_top300_no",
-      "term": "no",
-      "phonetic": "/no/",
-      "meaning": "не, на",
-      "example": "No, no tengo tiempo ahora."
+      "id": "tr_travel_harita",
+      "term": "harita",
+      "phonetic": "/haˈɾita/",
+      "meaning": "харита",
+      "example": "Bana haritada gösterebilir misiniz?"
     },
     {
-      "id": "es_top300_amigo",
-      "term": "el amigo",
-      "phonetic": "/aˈmi.ɣo/",
-      "meaning": "дӯст",
-      "example": "Él es mi mejor amigo."
+      "id": "tr_travel_sokak",
+      "term": "sokak",
+      "phonetic": "/soˈkak/",
+      "meaning": "кӯча",
+      "example": "Müze bu sokakta."
     },
     {
-      "id": "es_top300_tiempo",
-      "term": "el tiempo",
-      "phonetic": "/ˈtjem.po/",
-      "meaning": "вақт, ҳаво",
-      "example": "El tiempo pasa muy rápido."
+      "id": "tr_travel_sol",
+      "term": "sol",
+      "phonetic": "/sol/",
+      "meaning": "чап, ба чап",
+      "example": "Bir sonraki köşeden sola dönün."
     },
     {
-      "id": "es_top300_vida",
-      "term": "la vida",
-      "phonetic": "/ˈbi.ða/",
-      "meaning": "зиндагӣ, ҳаёт",
-      "example": "La vida es una aventura."
+      "id": "tr_travel_sag",
+      "term": "sağ",
+      "phonetic": "/saː/",
+      "meaning": "рост, ба рост",
+      "example": "Banka sağ tarafta."
     },
     {
-      "id": "es_top300_casa",
-      "term": "la casa",
-      "phonetic": "/ˈka.sa/",
-      "meaning": "хона, манзил",
-      "example": "Mi casa tiene un jardín."
+      "id": "tr_travel_oda",
+      "term": "oda",
+      "phonetic": "/oˈda/",
+      "meaning": "ҳуҷра, утоқ",
+      "example": "Odamız deniz manzaralı."
     },
     {
-      "id": "es_top300_agua",
-      "term": "el agua",
-      "phonetic": "/ˈa.ɣwa/",
-      "meaning": "об",
-      "example": "Bebo un vaso de agua fresca."
+      "id": "tr_travel_anahtar",
+      "term": "anahtar",
+      "phonetic": "/anahˈtaɾ/",
+      "meaning": "калид",
+      "example": "Odamın anahtarını kaybettim."
     },
     {
-      "id": "es_top300_comida",
-      "term": "la comida",
-      "phonetic": "/koˈmi.ða/",
-      "meaning": "хӯрок, ғизо",
-      "example": "La comida española es deliciosa."
+      "id": "tr_travel_kahvalti",
+      "term": "kahvaltı",
+      "phonetic": "/kahvalˈtɯ/",
+      "meaning": "наҳорӣ",
+      "example": "Kahvaltı saat yediden itibaren veriliyor."
     },
     {
-      "id": "es_top300_trabajo",
-      "term": "el trabajo",
-      "phonetic": "/tɾaˈβa.xo/",
-      "meaning": "кор, фаъолият",
-      "example": "Tengo mucho trabajo hoy."
+      "id": "tr_travel_nerede",
+      "term": "…nerede?",
+      "phonetic": "/ˈneɾede/",
+      "meaning": "…дар куҷост?",
+      "example": "En yakın otobüs durağı nerede?"
     },
     {
-      "id": "es_top300_noche",
-      "term": "la noche",
-      "phonetic": "/ˈno.tʃe/",
-      "meaning": "шаб",
-      "example": "Buenas noches, que descanses."
+      "id": "tr_travel_ne_kadar",
+      "term": "Ne kadar?",
+      "phonetic": "/ne kaˈdaɾ/",
+      "meaning": "Нархаш чанд?",
+      "example": "Bu bilet ne kadar?"
     }
   ]
 }
